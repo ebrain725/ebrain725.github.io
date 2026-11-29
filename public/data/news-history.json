@@ -1,17 +1,41 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-11-29T22:43:06+09:00",
+  "generatedAt": "2026-11-30T03:11:26+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2669,
+  "itemCount": 2670,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-11-29",
+  "latestPublishedAt": "2026-11-30",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "9b471e9b9fc389a4",
+      "publishedAt": "2026-11-30",
+      "title": "[르포] 저 탄소 철강 늘리는 포스코 광양제철소 | 전기로 생산 철강, 탄소 ...",
+      "category": "제도",
+      "summary": "CBAM은 EU로 수입되는 철강 제품의 탄소 배출량만큼 탄소 배출권 인증서를 구매하는 형식으로 일종의 탄소세를 내도록 하는 제도다. 전체 탄소 배출량 중에서 기업이 실제로 돈을 주고 인증서를 구매해 부담해야 하는...",
+      "source": "economychosun.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://economychosun.com/site/data/html_dir/2026/11/23/2026112300021.html",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "economychosun.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
     {
       "id": "eb86f195350ff54c",
       "publishedAt": "2026-11-29",
@@ -11762,7 +11786,6 @@
       ],
       "duplicateSources": [
         "냉동공조저널",
-        "대한일보",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
@@ -11775,6 +11798,7 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
+        "대한일보",
         "ESG경제",
         "지디넷코리아",
         "투데이에너지",
@@ -15981,8 +16005,8 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "매일경제 마켓",
         "매일경제",
+        "매일경제 마켓",
         "mk.co.kr"
       ],
       "searchProviders": [
