@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-11-29T13:16:30+09:00",
+  "lastSync": "2026-11-29T15:16:17+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료의 직접적인 수급 변수는 유상경매입니다. 최근 경매가 높은 낙찰가로 소화돼 공급보다 이행수요가 강하다는 신호입니다.",
-    "generatedAt": "2026-11-29T13:16:30+09:00",
+    "generatedAt": "2026-11-29T15:16:17+09:00",
     "basisLatestDate": "2026-11-26",
     "basisCount": 10,
     "source": "fallback",
@@ -966,6 +966,31 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "aee78cd5bc3d0313",
+      "publishedAt": "2026-11-29",
+      "title": "제주도 산림 복원 탄소 배출권 확보 추진",
+      "category": "제도",
+      "summary": "서귀포시 제공 제주도가 산림 복원으로 탄소 배출권 확보를 추진한다. 제주특별자치도는 제주시 해안동... 산정한 흡수량을 검증 받고 정부 인증을 신청하게 되고 인증 실적은 한국거래소 배출권 시장 에서 거래할 수 있다....",
+      "source": "samdailbo.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.samdailbo.com/news/articleView.html?idxno=273279",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "kmib.co.kr",
+        "samdailbo.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -3685,7 +3710,8 @@
       "matchedKeywords": [
         "배출권",
         "탄소배출권",
-        "배출권거래제"
+        "배출권거래제",
+        "유상할당"
       ],
       "duplicateSources": [
         "hankyung.com",
@@ -299561,10 +299587,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-11-29T13:16:37+09:00",
-    "itemCount": 2666,
+    "lastMergedAt": "2026-11-29T15:16:24+09:00",
+    "itemCount": 2667,
     "archiveBefore": 2666,
-    "currentBefore": 2467,
+    "currentBefore": 2468,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
