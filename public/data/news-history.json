@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-11-30T03:11:26+09:00",
+  "generatedAt": "2026-11-30T08:15:41+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2670,
+  "itemCount": 2675,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-11-30",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,54 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "2a0affd8338e7534",
+      "publishedAt": "2026-11-30",
+      "title": "탄소크레딧 거래 한곳에서⋯정부, 크레딧 거래시장 개설 추진 [신뢰 없...",
+      "category": "상쇄·외부사업",
+      "summary": "정부가 추진하는 자발적 탄소시장과 기존 배출권 거래제(ETS) 간에는 정부 규제 등에서 차이가 있다.... 탄소중립 목표 달성이나 국제항공 탄소 상쇄 ·감축제도(CORSIA) 등 국제 규제에 대응하려는 기업은 크레딧을 구매해...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2654126",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소시장"
+      ],
+      "duplicateSources": [
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "0d0c93df0709c76c",
+      "publishedAt": "2026-11-30",
+      "title": "추가성 입증·사후 책임…'믿고 사는 크레딧' 조건은 [신뢰 없는 자발적...",
+      "category": "제도",
+      "summary": "이투데이=박민석 기자 | 전문가들 \"추가성 입증 및 측정 체계 갖춰야 자발적 탄소시장 안착 가능\" \"수익성 자료로 추가성 가리고 IoT·블록체인으로 감축량 조작 차단해야\" 정부 20만t 구매 과정 첫 시험대⋯'최소 품질 기준...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2654133",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateSources": [
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "9b471e9b9fc389a4",
       "publishedAt": "2026-11-30",
@@ -35,6 +83,52 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "c0b8eac9d6d2ae3b",
+      "publishedAt": "2026-11-30",
+      "title": "1위 인증기관도 못 피한 '실적 부풀리기'⋯ 탄소 크레딧 '품질' 논란 [신뢰...",
+      "category": "제도",
+      "summary": "자발적 탄소시장 조성을 추진 중인 우리나라 역시 이 같은 문제에서 자유롭지 않다. 앞선 사례들 모두 외부 검증을 거쳤음에도 부풀린 감축이 걸러지지 않았다는 측면에서다. 정부는 상장 단계에서 '크레딧 부풀리기...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2654129",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "18e66674af5694b0",
+      "publishedAt": "2026-11-30",
+      "title": "\"크레딧 없이 팔리는 품목도 혜택?\"⋯감축 인증 실효성 공방 [신뢰 없는...",
+      "category": "제도",
+      "summary": "5 \"32개 사업 모두 경제적 추가성 분석 빠져\" 정부 상장 심사·내년 20만t 직접 구매 기준도 쟁점 정부가 추진 중인 자발적 탄소시장 운영과 관련해 시행 전부터 실효성 논란이 불거지고 있다. 국내 기관이 발급한...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2654067",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
     },
     {
       "id": "eb86f195350ff54c",
@@ -185,6 +279,30 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "d90c2cf2ec6c557b",
+      "publishedAt": "2026-11-29",
+      "title": "김원기 의정부시장, 한·중·일 저탄소 청년포럼서 지방정부 역할 강조",
+      "category": "제도",
+      "summary": "참가자들은 동아시아 지역의 저탄소 발전 협력을 비롯해 탄소 다배출 산업의 탈탄소화, 배출권 거래제(ETS) 연계 방안, 기후변화 대응을 위한 저탄소 건설기술 등을 논의했다. 김 시장은 축사를 통해 \"탄소중립을 실현하기...",
+      "source": "shinailbo.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088886",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "shinailbo.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -18487,7 +18605,6 @@
         "fetv.co.kr",
         "todayeconomic.com",
         "sentv.co.kr",
-        "서울경제TV",
         "consumernews.co.kr",
         "nongmin.com",
         "ftoday.co.kr",
@@ -18504,6 +18621,7 @@
         "ddaily.co.kr",
         "디지털데일리",
         "smarttoday.co.kr",
+        "서울경제TV",
         "뉴시스",
         "wsobi.com",
         "newsian.co.kr",
