@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-11-29T15:16:24+09:00",
+  "generatedAt": "2026-11-29T16:57:20+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2667,
+  "itemCount": 2668,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-11-29",
   "sourceCommitsScanned": 0,
@@ -104,12 +104,14 @@
       ],
       "duplicateSources": [
         "kmib.co.kr",
-        "samdailbo.com"
+        "samdailbo.com",
+        "삼다일보"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -184,6 +186,31 @@
         "Google News RSS",
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "ffeaa27594d9a3d0",
+      "publishedAt": "2026-11-29",
+      "title": "[전북일보ㆍ우석대 공동기획] ‘탄소배출 제로’만이 살길...전북, ‘그...",
+      "category": "시장·가격",
+      "summary": "향후 확정될 탄소 배출권 유상할당 확대 및 탄소가격 상승 속도, 그리고 RE100 이행용 재생에너지 전력 계약(PPA 등) 단가에 따라 그린수소의 경제성을 확보할 수 있는 여지도 있다. 이와 함께 새만금 일대의 전력계통 확충과...",
+      "source": "jjan.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.jjan.kr/article/20261129500416",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "jjan.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -11711,11 +11738,12 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
-        "냉동공조저널",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
+        "ESG경제",
+        "냉동공조저널",
         "hansbiz.co.kr",
         "동아일보",
         "donga.com",
@@ -11724,7 +11752,6 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
-        "ESG경제",
         "대한일보",
         "지디넷코리아",
         "투데이에너지",
@@ -12268,9 +12295,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
+        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
-        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -18410,7 +18437,6 @@
         "fetv.co.kr",
         "todayeconomic.com",
         "sentv.co.kr",
-        "서울경제TV",
         "consumernews.co.kr",
         "nongmin.com",
         "ftoday.co.kr",
@@ -18425,8 +18451,9 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "디지털데일리",
         "smarttoday.co.kr",
+        "서울경제TV",
+        "디지털데일리",
         "뉴시스",
         "wsobi.com",
         "newsian.co.kr",

@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-11-29T15:16:17+09:00",
+  "lastSync": "2026-11-29T16:57:12+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료의 직접적인 수급 변수는 유상경매입니다. 최근 경매가 높은 낙찰가로 소화돼 공급보다 이행수요가 강하다는 신호입니다.",
-    "generatedAt": "2026-11-29T15:16:17+09:00",
+    "generatedAt": "2026-11-29T16:57:12+09:00",
     "basisLatestDate": "2026-11-26",
     "basisCount": 10,
     "source": "fallback",
@@ -98,6 +98,37 @@
       "duplicateCount": 2,
       "contentFingerprint": "9255a58031518a61ed9e836de93e9f46a4db8283",
       "contentSignature": "기후에너지환경부가12월3일서울중구한국프레스센터에서한국형시장안정화예비분kmsr운영방안을공개한다정부가온실가스배출권의경매물량을어떤기준으로조절할지가관심사다배출권할당대상기업과시장참여자뿐아니라일반국민도설명회참석대상이다배출허용총량안에따로둔물량배출권거래제에서할당대상기업은실제배출량에해당하는배출권을제출한다부족한배출권은시장에서사거나경매등을통해확보하고남는물량은거래할수있다시장안정화예비분은배출권수급을조절하기위해정부가별도로확보해두는물량이다정부는제4차할당계획기간인20262030년에는이예비분을배출허용총량안에두도록했다시장상황에따라예비분을경매로공급하거나시장에나갈물량을줄이는방식이다경매공급량을바꾸는것이배출허용총량자체를늘리는조치는아니다"
+    },
+    {
+      "id": "57ddf3e0e0036b97",
+      "title": "배출권 예비분 어떻게 쓰나…기후부, 12월 3일 공개설명회",
+      "sourceTitle": "배출권 예비분 어떻게 쓰나…기후부, 12월 3일 공개설명회",
+      "eventType": "설명회",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "dateInference": "yearless",
+      "startTime": "",
+      "timezone": "Asia/Seoul",
+      "organizer": "기후에너지환경부",
+      "location": "",
+      "status": "confirmed",
+      "evidence": "배출권 예비분 어떻게 쓰나…기후부, 12월 3일 공개설명회.",
+      "publishedAt": "2026-11-28",
+      "source": "vegannews.co.kr",
+      "sourceType": "news",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=412508",
+      "sourceItemIds": [
+        "8dd46393c3f6205c"
+      ],
+      "sourceUrls": [
+        "https://www.vegannews.co.kr/news/article.html?no=412508"
+      ],
+      "sources": [
+        "vegannews.co.kr"
+      ],
+      "duplicateCount": 2,
+      "contentFingerprint": "ad0df1df2bc212c981e19d254fc6f0194773ce4f",
+      "contentSignature": "배출권예비분어떻게쓰나기후부12월3일공개설명회정부가온실가스배출권의경매물량을어떤기준으로조절할지가관심사다배출권할당대상기업과시장참여자뿐아니라일반국민도설명회참석대상이다배출허용총량안에따로둔물량배출권거래제에서"
     },
     {
       "id": "cb8265bdfe3c64ff",
@@ -985,12 +1016,14 @@
       ],
       "duplicateSources": [
         "kmib.co.kr",
-        "samdailbo.com"
+        "samdailbo.com",
+        "삼다일보"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -1065,6 +1098,31 @@
         "Google News RSS",
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "ffeaa27594d9a3d0",
+      "publishedAt": "2026-11-29",
+      "title": "[전북일보ㆍ우석대 공동기획] ‘탄소배출 제로’만이 살길...전북, ‘그...",
+      "category": "시장·가격",
+      "summary": "향후 확정될 탄소 배출권 유상할당 확대 및 탄소가격 상승 속도, 그리고 RE100 이행용 재생에너지 전력 계약(PPA 등) 단가에 따라 그린수소의 경제성을 확보할 수 있는 여지도 있다. 이와 함께 새만금 일대의 전력계통 확충과...",
+      "source": "jjan.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.jjan.kr/article/20261129500416",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "jjan.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -13084,11 +13142,12 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
-        "냉동공조저널",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
+        "ESG경제",
+        "냉동공조저널",
         "hansbiz.co.kr",
         "동아일보",
         "donga.com",
@@ -13097,7 +13156,6 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
-        "ESG경제",
         "대한일보",
         "지디넷코리아",
         "투데이에너지",
@@ -13641,9 +13699,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
+        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
-        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -20283,7 +20341,6 @@
         "fetv.co.kr",
         "todayeconomic.com",
         "sentv.co.kr",
-        "서울경제TV",
         "consumernews.co.kr",
         "nongmin.com",
         "ftoday.co.kr",
@@ -20298,8 +20355,9 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "디지털데일리",
         "smarttoday.co.kr",
+        "서울경제TV",
+        "디지털데일리",
         "뉴시스",
         "wsobi.com",
         "newsian.co.kr",
@@ -299583,14 +299641,14 @@
     "generatedNonNewsCount": 4575,
     "finalNonNewsCount": 4575,
     "previousScheduleCount": 26,
-    "finalScheduleCount": 26
+    "finalScheduleCount": 27
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-11-29T15:16:24+09:00",
-    "itemCount": 2667,
-    "archiveBefore": 2666,
-    "currentBefore": 2468,
+    "lastMergedAt": "2026-11-29T16:57:20+09:00",
+    "itemCount": 2668,
+    "archiveBefore": 2667,
+    "currentBefore": 2467,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
