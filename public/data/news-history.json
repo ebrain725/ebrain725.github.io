@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-11-29T10:16:44+09:00",
+  "generatedAt": "2026-11-29T12:56:04+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2661,
+  "itemCount": 2666,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-11-29",
   "sourceCommitsScanned": 0,
@@ -54,12 +54,13 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "shinailbo.co.kr"
+        "shinailbo.co.kr",
+        "socialvalue.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "해외"
     },
     {
@@ -136,6 +137,31 @@
       "region": "국내"
     },
     {
+      "id": "67c8a1bf33b6c2ef",
+      "publishedAt": "2026-11-29",
+      "title": "국제 탄소시장 확대와 기후테크 사업화…“시너지효과 거둘 수 있어”",
+      "category": "상쇄·외부사업",
+      "summary": "국제 탄소시장 이 국가 간 온실가스 감축실적 거래와 고품질 탄소크레딧 확보를 중심으로 재편되면서 탄소시장 이 기후기술(기후테크)의 시험대인 동시에 시장 진입을 촉진할 무대가 될 수 있다는 지적이 나오고 있다....",
+      "source": "ekn.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ekn.kr/web/view.php?key=20261129021376083",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 2,
+      "duplicateSources": [
+        "기후에너지데이터뱅크",
+        "ekn.kr"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "dc6e80174441e4e7",
       "publishedAt": "2026-11-29",
       "title": "[인터뷰] 이상미 슈나이더 일렉트릭 팀장 “항공사, 노선 늘릴 때 탄소 ...",
@@ -156,6 +182,32 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "f5a3ede587180327",
+      "publishedAt": "2026-11-29",
+      "title": "[신경제용어] 탄소시장 연합",
+      "category": "제도",
+      "summary": "탄소시장 연합의 공식명칭은 ‘의무 탄소시장 개방연합(OCCCM)’으로 온실가스 배출권거래제·탄소세 등에 관한 국제 협력체이다. 지난해 ‘제30차 유엔기후변화협약 당사국총회(COP30)’ 개최국인 브라질의 제안으로...",
+      "source": "sedaily.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.sedaily.com/article/20120203?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장",
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "sedaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -181,6 +233,30 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "b0538f46280b8f7b",
+      "publishedAt": "2026-11-29",
+      "title": "[김성우 시평] K-GX 이행, 시장과 연결되야",
+      "category": "상쇄·외부사업",
+      "summary": "뿐만 아니라, 2026년까지 배출권 거래제 외부사업의 활성화 방안을 마련하고, 2027년 상반기까지 전기화 전환 기업의 배출권 부담 완화 및 온실가스 감축 활성화를 위한 제도개선 방안을 마련해 기업의 의무감축 부담을...",
+      "source": "ekn.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ekn.kr/web/view.php?key=20261128029008702",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "ekn.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "7a636c25a72c0516",
@@ -595,6 +671,33 @@
       "region": "국내"
     },
     {
+      "id": "3851ece50bbbe306",
+      "publishedAt": "2026-11-27",
+      "title": "제주도, 숲 복원으로 탄소 배출권 확보 추진",
+      "category": "상쇄·외부사업",
+      "summary": "제주도가 제주시 해안동 일대의 숲을 복원하고 있는 가운데 이에 따른 온실가스 흡수량을 정부로부터 인증받기 위한 절차에 돌입했다. 도는 산림 부문 배출권 거래제 외부사업 등록을 처음으로 신청했다고 27일 밝혔다....",
+      "source": "jejumaeil.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.jejumaeil.net/news/articleView.html?idxno=407192",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "제주매일",
+        "jejumaeil.net"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
       "id": "186dbbd72fd92ce0",
       "publishedAt": "2026-11-27",
       "title": "제주도 산림 복원사업, '탄소 배출권 거래제' 첫 등록 신청",
@@ -640,9 +743,9 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "제주도민일보",
         "제주매일",
         "jejumaeil.net",
-        "제주도민일보",
         "jejudomin.co.kr"
       ],
       "searchProviders": [
@@ -820,19 +923,19 @@
       ],
       "duplicateCount": 9,
       "duplicateSources": [
-        "dt.co.kr",
         "바이오타임즈",
-        "biotimes.co.kr",
         "세계일보",
         "시선뉴스",
+        "dt.co.kr",
+        "biotimes.co.kr",
         "enetnews.co.kr",
         "dailian.co.kr",
         "segye.com",
         "sisunnews.co.kr"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "region": "국내"
     },
@@ -877,6 +980,30 @@
       ],
       "duplicateSources": [
         "financialpost.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "d98ed61784269907",
+      "publishedAt": "2026-11-27",
+      "title": "[의정부 소식] 의정부시, 기습 강설에도 시민 안전 빈틈없이 챙긴다 외",
+      "category": "제도",
+      "summary": "11월 25일부터 27일까지 3일간 진행되는 이번 포럼은 동아시아 지역의 녹색·저탄소 발전 협력을 강화하고, 다배출 산업의 탈탄소화 경로와 배출권 거래제(ETS) 연계 방안 등을 논의하는 국제 행사다. (사)...",
+      "source": "enewstoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498204",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "enewstoday.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
