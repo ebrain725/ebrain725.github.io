@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-11-29T16:57:20+09:00",
+  "generatedAt": "2026-11-29T18:14:40+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2668,
+  "itemCount": 2669,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-11-29",
   "sourceCommitsScanned": 0,
@@ -303,6 +303,29 @@
       ],
       "duplicateSources": [
         "ekn.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "81495f768cfeb91d",
+      "publishedAt": "2026-11-29",
+      "title": "[기고] '무 탄소 미래 전력' SMR 키우자",
+      "category": "제도",
+      "summary": "AI발 전력 수요 급증 상황 탄소배출 감축요구는 커져 SMR 육성해 탄소시장 개척 인공지능(AI)이 전력 지형을 바꾸고 있다. 생성형 AI와 초대형 데이터센터는 24시간 막대한 전기를 소비한다. 전력 수요는 치솟지만 탄소...",
+      "source": "mk.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.mk.co.kr/article/12221109",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateSources": [
+        "mk.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -11738,12 +11761,12 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "냉동공조저널",
+        "대한일보",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
-        "ESG경제",
-        "냉동공조저널",
         "hansbiz.co.kr",
         "동아일보",
         "donga.com",
@@ -11752,7 +11775,7 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
-        "대한일보",
+        "ESG경제",
         "지디넷코리아",
         "투데이에너지",
         "비건뉴스",
@@ -12295,9 +12318,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
-        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
+        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -18437,6 +18460,7 @@
         "fetv.co.kr",
         "todayeconomic.com",
         "sentv.co.kr",
+        "서울경제TV",
         "consumernews.co.kr",
         "nongmin.com",
         "ftoday.co.kr",
@@ -18451,9 +18475,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "smarttoday.co.kr",
-        "서울경제TV",
         "디지털데일리",
+        "smarttoday.co.kr",
         "뉴시스",
         "wsobi.com",
         "newsian.co.kr",
