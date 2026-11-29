@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-11-29T18:14:40+09:00",
+  "generatedAt": "2026-11-29T22:43:06+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 2669,
@@ -12517,11 +12517,14 @@
       ],
       "duplicateCount": 8,
       "duplicateSources": [
+        "연합뉴스",
         "newsis.com",
         "yna.co.kr",
-        "news1.kr"
+        "news1.kr",
+        "뉴스1"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
       "region": "국내"
@@ -15978,8 +15981,8 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "매일경제",
         "매일경제 마켓",
+        "매일경제",
         "mk.co.kr"
       ],
       "searchProviders": [
