@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-11-30T15:15:03+09:00",
+  "generatedAt": "2026-11-30T17:57:56+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2696,
+  "itemCount": 2701,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-11-30",
   "sourceCommitsScanned": 0,
@@ -26,15 +26,40 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "duplicateSources": [
         "뉴스1",
-        "news1.kr"
+        "news1.kr",
+        "뉴시스"
       ],
       "searchProviders": [
         "Google News RSS",
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "33fde5389f99aed9",
+      "publishedAt": "2026-11-30",
+      "title": "하나증권, 260만 그루 조림 목표 달성…ESG 금융사업 실행력에 지속가능...",
+      "category": "제도",
+      "summary": "ESG 연계 채권선도거래와 국내외 탄소 배출권 시장조성을 통해 지속가능금융의 사업영역을 넓힌 데 이어 인도... 탄소 배출권 시장에서 사업 경험을 축적하며 증권업의 전문성을 활용한 지속가능금융의 사업적 활용 범위를...",
+      "source": "upkoreanews.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101466",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "upkoreanews.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -56,6 +81,32 @@
       "duplicateSources": [
         "이투데이",
         "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "04e9273762625153",
+      "publishedAt": "2026-11-30",
+      "title": "탄소 배출권 줄고 값은 뛰고…정유·석화업계 탄소비용 부담 가중",
+      "category": "시장·가격",
+      "summary": "정부가 올해부터 무상으로 나눠주는 탄소 배출권 을 줄였기 때문이다. 부족한 배출권 은 사들여야 하는데, 배출권 가격은 올해 들어 3배 가까이 뛰었다. 무상 배출권 은 2030년까지 해마다 줄어들 예정이어서 기업...",
+      "source": "asiatoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011674",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "아시아투데이",
+        "asiatoday.co.kr"
       ],
       "searchProviders": [
         "Google News RSS",
@@ -214,6 +265,34 @@
       "region": "국내"
     },
     {
+      "id": "13b23f1cccb6d386",
+      "publishedAt": "2026-11-30",
+      "title": "산림청, 해외산림투자 민관협력 강화",
+      "category": "시장·가격",
+      "summary": "주요 논의 사항으로는 세계 탄소시장 동향 및 전망, 국외산림탄소축적증진(REDD+) 사업 타당성 조사 결과, 기업지원 제도 등이 다뤄졌다. 참석자들은 특히 '2030 탄소가격 전망'과 '과테말라 사업 타당성 조사 결과'에 높은...",
+      "source": "businesskorea.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282518",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 5,
+      "duplicateSources": [
+        "biz.heraldcorp.com",
+        "imwood.co.kr",
+        "businesskorea.co.kr",
+        "팍스경제TV",
+        "paxetv.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB",
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "8be7f851f3ba8482",
       "publishedAt": "2026-11-30",
       "title": "버려진 땅에 나무 심어 8㏊ 숲 복원… 탄소 배출권 확보 실적 첫 시도",
@@ -227,7 +306,8 @@
       "matchedKeywords": [
         "배출권",
         "탄소배출권",
-        "상쇄배출권"
+        "상쇄배출권",
+        "배출권거래제"
       ],
       "duplicateSources": [
         "seoul.co.kr"
@@ -348,11 +428,15 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 4,
       "duplicateSources": [
-        "thepowernews.co.kr"
+        "국제뉴스",
+        "gukjenews.com",
+        "thepowernews.co.kr",
+        "megaeconomy.co.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
       "region": "국내"
@@ -548,6 +632,31 @@
       "region": "국내"
     },
     {
+      "id": "2ec4cfa19ea8f613",
+      "publishedAt": "2026-11-30",
+      "title": "NH투자증권, ESG '핵심 사업 모델'로…기후금융·농업 상생으로 질적 성...",
+      "category": "제도",
+      "summary": "지난해 11월에는 국내 증권사 최초로 증권 계좌를 통한 탄소 배출권 위탁매매 서비스 'NHIS K-ETS HTS'를... 탄소 배출권 을 활용해 현지 친환경 설비 비용을 조달하는 ‘ 배출권 연계 금융’ 모델을 설계하기로 했다....",
+      "source": "futurechosun.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://futurechosun.com/?p=168096",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "K-ETS"
+      ],
+      "duplicateSources": [
+        "futurechosun.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "1774797c3113347e",
       "publishedAt": "2026-11-30",
       "title": "EU, 탄소 배출권 비축 한도 4억→7억개…소각 물량 줄여 가격 급등 대비",
@@ -573,6 +682,30 @@
       ],
       "duplicateCount": 2,
       "region": "해외"
+    },
+    {
+      "id": "22169b65a6fbafcc",
+      "publishedAt": "2026-11-30",
+      "title": "2028년 ESG 공시 의무화…에코아이·에코프로에이치엔 수혜 기대 커지나",
+      "category": "제도",
+      "summary": "탄소 배출권 사업과 온실가스 감축 프로젝트를 수행하는 만큼 기업들의 탄소 데이터 관리와 감축 수요 확대가 사업 환경에 영향을 줄 수 있다. 다만 공시 의무화 자체가 에코아이의 실적 증가로 직결되는 것은 아니며...",
+      "source": "pinpointnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509562",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "pinpointnews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "c0b8eac9d6d2ae3b",
