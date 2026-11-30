@@ -1,30 +1,30 @@
 {
   "schemaVersion": "1.0",
-  "lastSync": "2026-11-27T14:45:57+09:00",
+  "lastSync": "2026-11-30T18:27:06+09:00",
   "item": {
-    "tradeDate": "2026-11-27",
-    "publishedDate": "2026-11-27",
-    "boardRn": 646,
-    "bbsSeq": "715",
+    "tradeDate": "2026-11-30",
+    "publishedDate": "2026-11-30",
+    "boardRn": 647,
+    "bbsSeq": "716",
     "attachFileSeq": "1",
-    "title": "배출권 거래시장 일일동향(장내) 26.11.27",
-    "sourceKey": "krx:715:1",
-    "sourceRevisionId": "krx:715:1:165cadd3046e",
-    "sourcePageUrl": "https://ets.krx.co.kr/contents/ETS/97/97010000/ETS97010000S2.jsp?bbstype=5&bbs_seq=715",
-    "filename": "배출권 거래시장 일일동향_261127.pdf",
-    "sha256": "165cadd3046e861b2fcebdfb1e7b1685e6cbb06b7777861012f847fea4e05501",
-    "fileSize": 120029,
+    "title": "배출권 거래시장 일일동향(장내) 26.11.30",
+    "sourceKey": "krx:716:1",
+    "sourceRevisionId": "krx:716:1:7593bce74b47",
+    "sourcePageUrl": "https://ets.krx.co.kr/contents/ETS/97/97010000/ETS97010000S2.jsp?bbstype=5&bbs_seq=716",
+    "filename": "배출권 거래시장 일일동향_261130.pdf",
+    "sha256": "7593bce74b478a6f5e06c77f470b2302549e80cdbe6278e4ea4e5a8b460f9555",
+    "fileSize": 119707,
     "pages": 1,
     "parserVersion": "1.3.0",
     "participantScope": "all_instruments",
     "taxonomyVersion": "financial_institutions_and_others",
     "market": {
-      "totalVolume": 87069,
+      "totalVolume": 79474,
       "representativeInstrument": {
         "symbol": "KAU26",
         "close": 29400,
         "change": 0,
-        "volume": 87069
+        "volume": 79474
       }
     },
     "participantFlows": [
@@ -32,30 +32,30 @@
         "categoryKey": "liable_entities",
         "label": "할당대상업체",
         "netByMethod": {
-          "competitive": 25469,
+          "competitive": 10257,
           "negotiated": 0,
           "auction": 0,
-          "total": 25469
+          "total": 10257
         }
       },
       {
         "categoryKey": "market_makers",
         "label": "시장조성자",
         "netByMethod": {
-          "competitive": -25469,
+          "competitive": -13757,
           "negotiated": 0,
           "auction": 0,
-          "total": -25469
+          "total": -13757
         }
       },
       {
         "categoryKey": "financial_institutions",
         "label": "금융기관",
         "netByMethod": {
-          "competitive": 0,
+          "competitive": 3500,
           "negotiated": 0,
           "auction": 0,
-          "total": 0
+          "total": 3500
         }
       },
       {
@@ -83,6 +83,6 @@
       "netTotal": 0,
       "balanced": true
     },
-    "pdfUrl": "data/krx-daily/pdfs/2026-11/2026-11-27.pdf"
+    "pdfUrl": "data/krx-daily/pdfs/2026-11/2026-11-30.pdf"
   }
 }
