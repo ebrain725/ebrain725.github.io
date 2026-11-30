@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-11-30T10:14:52+09:00",
+  "generatedAt": "2026-11-30T13:16:43+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2681,
+  "itemCount": 2692,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-11-30",
   "sourceCommitsScanned": 0,
@@ -26,11 +26,13 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
+        "뉴스1",
         "news1.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
       "region": "국내"
@@ -52,12 +54,14 @@
         "탄소시장"
       ],
       "duplicateSources": [
+        "이투데이",
         "etoday.co.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -72,10 +76,136 @@
       "url": "https://www.etoday.co.kr/news/view/2654133",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "탄소시장"
+        "탄소시장",
+        "배출권",
+        "탄소배출권"
       ],
       "duplicateSources": [
-        "etoday.co.kr"
+        "etoday.co.kr",
+        "이투데이"
+      ],
+      "searchProviders": [
+        "NAVER API HUB",
+        "Google News RSS"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "ab35bf7b35ca56df",
+      "publishedAt": "2026-11-30",
+      "title": "중국 상하이, 탄소배출량 시설별 산정 의무화…보조 계량기 설치·증빙...",
+      "category": "제도",
+      "summary": "중국 상하이시가 배출권 거래제 참여 기업의 온실가스 배출량 산정체계를 개편했다. 기존 기업 단위 산정... 시설별 탄소집약도 보고·증빙자료 5년 보관… 배출권 거래제 편입 기준은 완화 개정 기준에 따라 기업은 연간...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=30899",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "7fa800ec20901462",
+      "publishedAt": "2026-11-30",
+      "title": "이제 시장은 ‘값싼 철’을 찾지 않는다.",
+      "category": "시장·가격",
+      "summary": "EU가 역내 철강사에 주던 무상 배출권 을 2034년까지 단계적으로 없애면서, 수입품에 붙는 가격도 그만큼... K-스틸법으로 저탄소 철강 기술에 돈을 대고 저탄소 제품을 우선 구매하겠다고 했지만, 4차 배출권 ...",
+      "source": "slownews.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://slownews.kr/170379",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "slownews.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "해외"
+    },
+    {
+      "id": "8b53d0d8db2131b5",
+      "publishedAt": "2026-11-30",
+      "title": "속초시, 2027년도 예산 5,864억 원 편성…“민선 9기 결실로 성공시대 완...",
+      "category": "제도",
+      "summary": "다회용기 및 무인회수기 보급 확대, 공동주택 음식물쓰레기 감량 지원으로 생활 속 자원순환을 정착시키고 온실가스 배출권 거래제 에도 체계적으로 대응한다. 시민 일상의 편의를 높이는 체감형 행정도 뒷받침된다....",
+      "source": "g-enews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.g-enews.com/view.php?ud=20261130085418123120ae620e86_1",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "g-enews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "63314f1e874a247e",
+      "publishedAt": "2026-11-30",
+      "title": "속초시 전부서 업무추진비 20% 감액",
+      "category": "제도",
+      "summary": "공공·민간 부문의 탄소중립 생활 실천과 온실가스 배출권 거래제 대응도 이어간다. 시민 체감형 행정 구현을 위해 동서고속화철도와 동해북부선의 적기 완공, 역세권 개발, 2차 공공기관 유치에 행정력을 집중한다....",
+      "source": "biz.heraldcorp.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://biz.heraldcorp.com/article/10953888?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "biz.heraldcorp.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "8be7f851f3ba8482",
+      "publishedAt": "2026-11-30",
+      "title": "버려진 땅에 나무 심어 8㏊ 숲 복원… 탄소 배출권 확보 실적 첫 시도",
+      "category": "상쇄·외부사업",
+      "summary": "버려진 땅에 나무 2만 5000그루를 심어 숲을 만들고, 여기서 흡수하는 온실가스를 탄소 배출권으로... 인증 실적은 한국거래소 배출권 시장 에서 거래할 수 있다. 도내 배출권 할당 대상 업체는 이를 상쇄배출권(KCU)으로...",
+      "source": "seoul.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.seoul.co.kr/news/society/enviroment/2026/11/30/20261130500132?wlog_tag3=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "상쇄배출권"
+      ],
+      "duplicateSources": [
+        "seoul.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -108,6 +238,30 @@
       "region": "국내"
     },
     {
+      "id": "4b61f5295772b274",
+      "publishedAt": "2026-11-30",
+      "title": "국가녹색기술연구소, 탄소 크레딧 공동세미나 성료",
+      "category": "제도",
+      "summary": "' 탄소시장 은 기후기술을 어떻게 바라보는가'를 주제로 열린 이번 세미나에서는 기업의 자발적 온실가스 감축과 공급망 대응, 국제감축사업, 기후기술 사업화 등으로 활용 범위가 확대되고 있는 탄소크레딧의 역할과...",
+      "source": "ekn.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ekn.kr/web/view.php?key=20261130022356509",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 2,
+      "duplicateSources": [
+        "nbntv.co.kr",
+        "ekn.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "8dbc575a48c4dfaa",
       "publishedAt": "2026-11-30",
       "title": "국가녹색기술연구소, 산·학·연 전문가와 기후기술 탄소시장 진입 전략...",
@@ -128,6 +282,53 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "8e2404381cce4624",
+      "publishedAt": "2026-11-30",
+      "title": "국가녹색기술연구소, ‘ 탄소시장 은 기후기술을 어떻게 바라보는가’ 세...",
+      "category": "제도",
+      "summary": "국가녹색기술연구소는 지난 27일 영등포 코트야드 메리어트 호텔에서 (사)온실가스국제감축산업협회와 ‘ 탄소시장 은 기후기술을 어떻게 바라보는가’를 주제로 공동세미나를 개최했다고 30일 밝혔다. ▲ 이미지...",
+      "source": "megaeconomy.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574343398957",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "megaeconomy.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "f2f77800c89dcad7",
+      "publishedAt": "2026-11-30",
+      "title": "공정위·기후부, '그린워싱' 판단기준 통합…환경성 표시·광고 가이드...",
+      "category": "상쇄·외부사업",
+      "summary": "탄소 배출권 이나 탄소크레딧 구매 등을 활용한 경우에는 실제 배출량 감축과 상쇄 를 구분해야 한다. 기업이 탄소중립 등 미래 환경목표를 광고할 때도 구체적인 이행계획과 인력, 예산, 설비 등 자원 확보 방안을 갖춰야...",
+      "source": "newspim.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspim.com/news/view/20261130000407",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "newspim.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -179,6 +380,29 @@
       "region": "해외"
     },
     {
+      "id": "b93f526ba5007a28",
+      "publishedAt": "2026-11-30",
+      "title": "[정치家] 강금실 국가정보원장 후보자 ㅣ '친중 논란' 해명…외교·안보...",
+      "category": "제도",
+      "summary": "회의 기간 동안 강금실 특사는 루이스 이나시우 룰라 다시우바 브라질 대통령, 사이먼 스틸 유엔기후변화협약 사무총장, 우르줄라 폰데어라이언 유럽연합 집행위원장, 류전민 중국 기후특사 등과 만나 탄소시장 과...",
+      "source": "cbci.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631834",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "cbci.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "해외"
+    },
+    {
       "id": "aaa2a4275479cce5",
       "publishedAt": "2026-11-30",
       "title": "[미르의 알기쉬운 비즈니스]아프리카서 탄소 줄여 돈 버는 길…한국이 ...",
@@ -227,6 +451,55 @@
       "region": "해외"
     },
     {
+      "id": "16ee5f8dd14c8acc",
+      "publishedAt": "2026-11-30",
+      "title": "[기획] 한전, 수소부터 초전도까지···에너지 대전환 길 연다",
+      "category": "상쇄·외부사업",
+      "summary": "한전은 올해 정부로부터 감축방법론을 승인받아 분해한 만큼을 공식 실적으로 인정받고 탄소 배출권 으로 연결할 수 있게 됐다. 2027년에는 감축사업을 맡을 전문법인(SPC) 설립을 추진하고, 국내기업 기술이전을 통해 해외...",
+      "source": "todayenergy.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306231",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "todayenergy.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "1774797c3113347e",
+      "publishedAt": "2026-11-30",
+      "title": "EU, 탄소 배출권 비축 한도 4억→7억개…소각 물량 줄여 가격 급등 대비",
+      "category": "시장안정",
+      "summary": "유럽연합(EU)이 배출권 거래제(EU ETS)의 시장안정준비제도(MSR) 내 배출권 보유 한도를 기존 4억개에서 7억개로 늘린다. 온실가스 배출허용총량이 해마다 줄어드는 가운데 장기적인 배출권 공급 부족과 가격 급등을...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=30902",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
       "id": "c0b8eac9d6d2ae3b",
       "publishedAt": "2026-11-30",
       "title": "1위 인증기관도 못 피한 '실적 부풀리기'⋯ 탄소 크레딧 '품질' 논란 [신뢰...",
@@ -240,11 +513,13 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
+        "이투데이",
         "etoday.co.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
       "region": "국내"
@@ -263,12 +538,14 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
-        "etoday.co.kr"
+        "etoday.co.kr",
+        "이투데이"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "region": "국내"
     },
@@ -12047,11 +12324,12 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
-        "냉동공조저널",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
+        "ESG경제",
+        "냉동공조저널",
         "hansbiz.co.kr",
         "동아일보",
         "donga.com",
@@ -12061,7 +12339,6 @@
         "newstree.kr",
         "파인드비",
         "대한일보",
-        "ESG경제",
         "지디넷코리아",
         "투데이에너지",
         "비건뉴스",
@@ -12604,9 +12881,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
+        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
-        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -18749,7 +19026,6 @@
         "fetv.co.kr",
         "todayeconomic.com",
         "sentv.co.kr",
-        "서울경제TV",
         "consumernews.co.kr",
         "nongmin.com",
         "ftoday.co.kr",
@@ -18764,8 +19040,9 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "디지털데일리",
         "smarttoday.co.kr",
+        "서울경제TV",
+        "디지털데일리",
         "뉴시스",
         "wsobi.com",
         "newsian.co.kr",
