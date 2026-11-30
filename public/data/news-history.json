@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-11-30T17:57:56+09:00",
+  "generatedAt": "2026-11-30T18:16:37+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2701,
+  "itemCount": 2702,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-11-30",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,30 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "5d2ebc9d6b37696f",
+      "publishedAt": "2026-11-30",
+      "title": "현대차증권, ESG 평가 2년 연속 업계 최고 등급…지배구조 A등급 획득",
+      "category": "제도",
+      "summary": "올해부터 시행되는 제4차 배출권거래제 계획에 맞춰 탄소 금융 시장 에서 사업 기반을 강화하려는 움직임으로 풀이된다. 사회 부문에서는 2년 연속 A+등급을 받았다. 안전보건과 불공정거래, 정보보호·개인정보보호 등...",
+      "source": "intn.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000624",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "intn.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "246ee1774debf012",
       "publishedAt": "2026-11-30",
@@ -430,14 +454,14 @@
       ],
       "duplicateCount": 4,
       "duplicateSources": [
-        "국제뉴스",
         "gukjenews.com",
+        "국제뉴스",
         "thepowernews.co.kr",
         "megaeconomy.co.kr"
       ],
       "searchProviders": [
-        "Google News RSS",
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "region": "국내"
     },
@@ -12556,12 +12580,11 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "냉동공조저널",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
-        "ESG경제",
-        "냉동공조저널",
         "hansbiz.co.kr",
         "동아일보",
         "donga.com",
@@ -12570,6 +12593,7 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
+        "ESG경제",
         "대한일보",
         "지디넷코리아",
         "투데이에너지",
@@ -13113,9 +13137,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
-        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
+        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -19258,6 +19282,7 @@
         "fetv.co.kr",
         "todayeconomic.com",
         "sentv.co.kr",
+        "서울경제TV",
         "consumernews.co.kr",
         "nongmin.com",
         "ftoday.co.kr",
@@ -19272,9 +19297,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "smarttoday.co.kr",
-        "서울경제TV",
         "디지털데일리",
+        "smarttoday.co.kr",
         "뉴시스",
         "wsobi.com",
         "newsian.co.kr",
