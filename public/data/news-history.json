@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-01T07:54:14+09:00",
+  "generatedAt": "2026-12-01T08:14:23+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 2708,
@@ -531,14 +531,14 @@
       ],
       "duplicateCount": 4,
       "duplicateSources": [
-        "gukjenews.com",
         "국제뉴스",
+        "gukjenews.com",
         "thepowernews.co.kr",
         "megaeconomy.co.kr"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "region": "국내"
     },
@@ -12728,12 +12728,13 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
-        "냉동공조저널",
-        "대한일보",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
+        "ESG경제",
+        "냉동공조저널",
+        "대한일보",
         "hansbiz.co.kr",
         "동아일보",
         "donga.com",
@@ -12742,7 +12743,6 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
-        "ESG경제",
         "지디넷코리아",
         "투데이에너지",
         "비건뉴스",
@@ -13285,9 +13285,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
+        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
-        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -19430,7 +19430,6 @@
         "fetv.co.kr",
         "todayeconomic.com",
         "sentv.co.kr",
-        "서울경제TV",
         "consumernews.co.kr",
         "nongmin.com",
         "ftoday.co.kr",
@@ -19445,8 +19444,9 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "디지털데일리",
         "smarttoday.co.kr",
+        "서울경제TV",
+        "디지털데일리",
         "뉴시스",
         "wsobi.com",
         "newsian.co.kr",
