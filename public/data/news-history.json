@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-01T13:50:05+09:00",
+  "generatedAt": "2026-12-01T15:14:18+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2719,
+  "itemCount": 2720,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-01",
   "sourceCommitsScanned": 0,
@@ -156,6 +156,30 @@
       "region": "국내"
     },
     {
+      "id": "87427ac8298bb0f8",
+      "publishedAt": "2026-12-01",
+      "title": "[파워인터뷰] 김원경 경기창조경제혁신센터 대표 “창업의 문턱 낮추고...",
+      "category": "제도",
+      "summary": "기후기술 인증과 탄소 배출권 거래 등을 실제 비즈니스 모델로 연결할 수 있도록 초기부터 체계적인 준비가... 탄소국경조정제도(CBAM) 등 글로벌 환경규제 대응과 국제협력을 통한 탄소 배출권 확보를 실제 기업 비즈니스와...",
+      "source": "etnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etnews.com/20261201000338",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "etnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "c5eda557a4cdeddc",
       "publishedAt": "2026-12-01",
       "title": "[온실가스 배출권] 12월 1일 KAU26, 4거래일 연속 2만9400원 유지",
@@ -219,12 +243,14 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "ESG경제",
         "esgeconomy.com"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "해외"
     },
     {
@@ -12995,12 +13021,13 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
-        "냉동공조저널",
-        "대한일보",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
+        "ESG경제",
+        "냉동공조저널",
+        "대한일보",
         "hansbiz.co.kr",
         "동아일보",
         "donga.com",
@@ -13009,7 +13036,6 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
-        "ESG경제",
         "지디넷코리아",
         "투데이에너지",
         "비건뉴스",
@@ -13552,9 +13578,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
+        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
-        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -19697,7 +19723,6 @@
         "fetv.co.kr",
         "todayeconomic.com",
         "sentv.co.kr",
-        "서울경제TV",
         "consumernews.co.kr",
         "nongmin.com",
         "ftoday.co.kr",
@@ -19712,8 +19737,9 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "디지털데일리",
         "smarttoday.co.kr",
+        "서울경제TV",
+        "디지털데일리",
         "뉴시스",
         "wsobi.com",
         "newsian.co.kr",
