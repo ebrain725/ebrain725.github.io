@@ -1,7 +1,7 @@
 {
   "version": "krx-market-refresh-2",
   "trade_date": "2026-12-01",
-  "status": "same_day_collected",
+  "status": "source_not_current",
   "coverage": "representative_close_volume",
   "source_type": "official_daily_pdf",
   "full_quotes": {
@@ -29,13 +29,13 @@
     "full_quote_comparison": "unavailable"
   },
   "last_quote_attempt": {
-    "status": "collected",
-    "requested_trade_date": "2026-11-30",
-    "observed_trade_date": "2026-11-30",
+    "status": "no_matching_rows",
+    "requested_trade_date": "2026-12-02",
+    "observed_trade_date": null,
     "source_type": "authorized_open_api",
-    "detail": null,
-    "attempted_at": "2026-12-01T21:15:33+09:00",
-    "workflow_run_id": "46643059356"
+    "detail": "HTTP_200_EMPTY_PRICE_LIST; site=HTTP_403",
+    "attempted_at": "2026-12-02T05:54:23+09:00",
+    "workflow_run_id": "46742691816"
   },
-  "collected_at": "2026-12-01T21:15:33+09:00"
+  "collected_at": "2026-12-02T05:54:24+09:00"
 }
