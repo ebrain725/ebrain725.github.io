@@ -1,7 +1,7 @@
 {
   "version": "krx-market-refresh-2",
-  "trade_date": "2026-11-30",
-  "status": "source_not_current",
+  "trade_date": "2026-12-01",
+  "status": "same_day_collected",
   "coverage": "representative_close_volume",
   "source_type": "official_daily_pdf",
   "full_quotes": {
@@ -13,19 +13,19 @@
     "symbol_count": 5
   },
   "representative_report": {
-    "trade_date": "2026-11-30",
-    "published_date": "2026-11-30",
+    "trade_date": "2026-12-01",
+    "published_date": "2026-12-01",
     "source_type": "official_daily_pdf",
-    "source_url": "https://ets.krx.co.kr/contents/ETS/97/97010000/ETS97010000S2.jsp?bbstype=5&bbs_seq=716",
-    "revision_id": "krx:716:1:7593bce74b47",
-    "pdf_url": "data/krx-daily/pdfs/2026-11/2026-11-30.pdf",
-    "pdf_sha256": "7593bce74b478a6f5e06c77f470b2302549e80cdbe6278e4ea4e5a8b460f9555",
-    "index_sha256": "c1e571fb42b0b84eb92e84fe13b5a7257c7bb6d97086e71a6ce1a2ed29d69829",
+    "source_url": "https://ets.krx.co.kr/contents/ETS/97/97010000/ETS97010000S2.jsp?bbstype=5&bbs_seq=717",
+    "revision_id": "krx:717:1:daa1b8afc029",
+    "pdf_url": "data/krx-daily/pdfs/2026-12/2026-12-01.pdf",
+    "pdf_sha256": "daa1b8afc029b1e9b27df6b2f414ffe6409da1af3b11a6b4863fede80f7275a9",
+    "index_sha256": "405686451e18011d53a1c0ddd94a10f330178c3e06c094a93d04017a101cd85b",
     "symbol": "KAU26",
     "close": 29400,
     "change": 0,
-    "volume": 79474,
-    "market_volume": 79474,
+    "volume": 92044,
+    "market_volume": 92044,
     "full_quote_comparison": "unavailable"
   },
   "last_quote_attempt": {
@@ -37,5 +37,5 @@
     "attempted_at": "2026-12-01T12:06:06+09:00",
     "workflow_run_id": "46565916600"
   },
-  "collected_at": "2026-12-01T12:06:07+09:00"
+  "collected_at": "2026-12-01T18:29:02+09:00"
 }
