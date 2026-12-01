@@ -202,7 +202,7 @@
     "motie_notice": 955,
     "motie_press": 1898,
     "notice": 443,
-    "press": 963
+    "press": 964
   },
   "previousSectionCounts": {
     "krx_notice": 316,
@@ -216,7 +216,7 @@
     "motie_notice": 0,
     "motie_press": 0,
     "notice": 0,
-    "press": 0
+    "press": 1
   },
   "scopeCounts": {
     "krx_notice": {
@@ -237,7 +237,7 @@
     },
     "press": {
       "direct": 441,
-      "related": 516
+      "related": 517
     }
   },
   "eventCounts": {
@@ -257,8 +257,8 @@
     "낙찰가·응찰배수": 96,
     "수소발전·청정수소": 84,
     "탄소국경조정·CBAM": 75,
+    "석탄발전": 63,
     "전력수급기본계획·전원구성": 63,
-    "석탄발전": 62,
     "증설·상업가동": 59,
     "전력시장·급전(포괄)": 55,
     "시장참여자 확대·시장조성": 49,
@@ -402,12 +402,12 @@
       }
     },
     "press": {
-      "records": 963,
+      "records": 964,
       "earliest": "2015-01-08",
-      "latest": "2026-11-25",
+      "latest": "2026-11-30",
       "scopeCounts": {
         "direct": 441,
-        "related": 516
+        "related": 517
       },
       "eventCounts": {
         "배출권·배출권거래제·ETS": 299,
@@ -429,7 +429,7 @@
         "거래량·거래대금": 16,
         "추가할당·할당취소": 15,
         "NDC·국가 감축목표": 13,
-        "석탄발전": 12,
+        "석탄발전": 13,
         "이월·차입 한도": 12,
         "EU ETS·EUA": 11,
         "수소발전·청정수소": 8,
@@ -448,14 +448,14 @@
     }
   },
   "validation": {
-    "officialItemCount": 4575,
-    "dashboardOfficialCount": 4575,
+    "officialItemCount": 4576,
+    "dashboardOfficialCount": 4576,
     "sectionCounts": {
       "krx_notice": 316,
       "motie_notice": 955,
       "motie_press": 1898,
       "notice": 443,
-      "press": 963
+      "press": 964
     },
     "scopeCounts": {
       "krx_notice": {
@@ -476,7 +476,7 @@
       },
       "press": {
         "direct": 441,
-        "related": 516
+        "related": 517
       }
     },
     "eventCounts": {
@@ -496,8 +496,8 @@
       "낙찰가·응찰배수": 96,
       "수소발전·청정수소": 84,
       "탄소국경조정·CBAM": 75,
+      "석탄발전": 63,
       "전력수급기본계획·전원구성": 63,
-      "석탄발전": 62,
       "증설·상업가동": 59,
       "전력시장·급전(포괄)": 55,
       "시장참여자 확대·시장조성": 49,
@@ -520,7 +520,7 @@
       "대량 매도·보유물량 출회": 1
     },
     "duplicateKeys": 0,
-    "taxonomyMatchedItemCount": 4561,
+    "taxonomyMatchedItemCount": 4562,
     "retainedUnmatchedItemCount": 14,
     "retainedUnmatchedKeys": [
       "climate|1882780",
@@ -542,13 +542,13 @@
   },
   "lastRunDateKst": "2026-11-30",
   "lastRunSlot": "2026-11-30-AM",
-  "publicationVerifiedAt": "2026-12-01T10:21:34+09:00",
+  "publicationVerifiedAt": "2026-12-01T13:02:16+09:00",
   "policySource": {
     "file": "data/policies.json",
-    "sha256": "be191de806591fdbfad84c59346ebea6af802d043cb591ef8c5010968961d384",
+    "sha256": "bd3af2874ff920b57faa0e3570c059ccba7125a1585b4c28df32ff20b30d08bd",
     "lastSync": "2026-12-01T10:15:00+09:00",
     "taxonomyVersion": "2026-09-11-v1-user-38-events",
-    "officialItemCount": 4575,
-    "latestOfficialPublishedAt": "2026-11-27"
+    "officialItemCount": 4576,
+    "latestOfficialPublishedAt": "2026-11-30"
   }
 }
