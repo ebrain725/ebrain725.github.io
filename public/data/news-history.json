@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-01T15:14:18+09:00",
+  "generatedAt": "2026-12-01T18:16:44+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2720,
+  "itemCount": 2730,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-01",
   "sourceCommitsScanned": 0,
@@ -28,12 +28,13 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "whitepaper.co.kr"
+        "whitepaper.co.kr",
+        "sedaily.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -85,6 +86,54 @@
       "region": "국내"
     },
     {
+      "id": "d76e0167854a901d",
+      "publishedAt": "2026-12-01",
+      "title": "치솟은 국제유가 반영 못한 정유사…정부는 원가로 정산",
+      "category": "제도",
+      "summary": "반면 온실가스 배출권 구매비와 실적 호조에 따른 임원·본사 직원 성과급, 지주사 브랜드 사용료, 광고선전비, 종합부동산세 등은 원가로 인정하지 않았다. 손실에 얹어 추가 지급하는 ‘적정 마진’은 정부가 기준율을...",
+      "source": "hankyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hankyung.com/article/2026120126101",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "hankyung.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "06190af20699db83",
+      "publishedAt": "2026-12-01",
+      "title": "정부 기후대응기금 8조5천억으로 확대 추진, 기금 절반 '차입'에 의존 '...",
+      "category": "제도",
+      "summary": "정부는 발전 부문의 배출권 유상 할당 비율을 올해 15%에서 내년 20%, 2030년 50%까지 단계적으로 높여 추가 수입을 기업의 탈 탄소 전환 지원에 활용한다는 방침을 정했다. 다만 유상 할당 비율을 높이더라도 배출권 시장 가...",
+      "source": "businesspost.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453398",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "businesspost.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "dda489a1069d1b3b",
       "publishedAt": "2026-12-01",
       "title": "스페인 보수정권 기후에너지 정책 개편 예고, 유럽 기후 대응의 발목 잡...",
@@ -101,6 +150,79 @@
       ],
       "duplicateSources": [
         "businesspost.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "1c14696e5f6c48a2",
+      "publishedAt": "2026-12-01",
+      "title": "송옥주 의원, 국정감사 최우수 의원 선정…7년 연속 수상",
+      "category": "제도",
+      "summary": "배출권 거래 촉진 등이 꼽혔다. 이와 함께 부산항 보안체계 개선과 수리조선 인프라 구축, 피지컬 AI 항만 실증체계 효율화, 수입 수산물 안전관리 강화 등 해양·수산 분야에서도 정책 개선과 대안을 제시했다. 탄소 배출권 ...",
+      "source": "pressian.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.pressian.com/pages/articles/2026120116072031725?utm_source=naver&utm_medium=search",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "shinailbo.co.kr",
+        "pressian.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "943b62911aef337c",
+      "publishedAt": "2026-12-01",
+      "title": "석유 최고가격제 1차 보전액 1조674억…정유업계 '고심'",
+      "category": "시장·가격",
+      "summary": "정부는 직영주유소 공급분과 공장 직원의 정기 성과급 등은 원가로 인정하면서도 공장 가동 과정에서 불가피하게 발생하는 온실가스 배출권 매이비와 본사·임원 성과급, 지주사 브랜드 사용료, 광고선전비...",
+      "source": "ebn.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733632",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "ebn.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "490f9f5bfdbc3cc3",
+      "publishedAt": "2026-12-01",
+      "title": "상하이항 LNG 벙커링 월간 최대 실적…속도내는 中 친환경 해운",
+      "category": "제도",
+      "summary": "국제해사기구(IMO)는 2030년까지 온실가스 배출량을 20~30%, 2040년까지 70~80% 감축하는 목표를 제시했다. 유럽연합(EU)도 2024년부터 해운업을 배출권 거래제(ETS)에 포함하고 2025년 1월부터 FuelEU Maritime을 시행했다....",
+      "source": "energy-news.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230236",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "energy-news.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -131,6 +253,56 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "3b44a88d680490be",
+      "publishedAt": "2026-12-01",
+      "title": "산림경영지도 우수사례 '횡성군산림조합' 대상 수상",
+      "category": "상쇄·외부사업",
+      "summary": "최우수상은 산불 피해지 복구조림과 배출권 거래제 외부사업을 연계해 지원한 장영우 안동시산림조합 지도원과 산딸기를 활용한 가공식품 개발 및 연중 유통을 지원한 박민혜 포항시산림조합 지도원이 각각 수상했다....",
+      "source": "newsfarm.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103167",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "newsfarm.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "abc0f9abac1f446f",
+      "publishedAt": "2026-12-01",
+      "title": "英 배출권 거래제 개편…해운 규제 반대·친환경 항공유 찬성",
+      "category": "제도",
+      "summary": "영국 정부가 배출권 거래제(ETS) 개편을 추진하는 가운데 국제해운 규제 확대에는 반대 의견이, 지속가능항공유 인정 범위 확대에는 찬성 의견이 우세했다. 사진=EU집행위원회 영국 정부가 배출권 거래제(ETS) 적용 범위...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17609",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "ESG경제",
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "해외"
     },
     {
       "id": "fe24193fc05e0593",
@@ -172,6 +344,32 @@
       ],
       "duplicateSources": [
         "etnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "a7770f48c42f26fe",
+      "publishedAt": "2026-12-01",
+      "title": "[초점] 글로벌 LNG 시장, 메탄 관리가 새로운 경쟁력…환경규제 넘어 무...",
+      "category": "시장·가격",
+      "summary": "우리나라의 온실가스 배출권 거래제(K-ETS)는 가격·재정적 규제, 한국가스공사가 참여하는 LNG 메탄감축... 국내 배출권 거래제와 국제 메탄 관리기준 간 정합성 확보 등이 검토 가능한 대안으로 꼽힌다. 이에 따라...",
+      "source": "energydaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205681",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권",
+        "K-ETS"
+      ],
+      "duplicateSources": [
+        "energydaily.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -270,6 +468,53 @@
       ],
       "duplicateSources": [
         "ajunews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "8c869383b15be2a2",
+      "publishedAt": "2026-12-01",
+      "title": "\"무탄소 전환 흐름 역행\" 해수부 LNG 선박 지원 도마",
+      "category": "시장·가격",
+      "summary": "국제해사기구(IMO)가 국제해운의 온실가스 감축 규제를 논의하는 가운데, 우리나라 해양수산부는 LNG 추진... 선박의 배출권 을 구매하도록 하는 방식이다. 기후솔루션은 탄소가격이 사라지면 무탄소연료 투자를 유도할...",
+      "source": "newspenguin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22520",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "newspenguin.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "fedf1809167a542b",
+      "publishedAt": "2026-12-01",
+      "title": "\"3.6조 날렸는데 1조?\" 부글부글…정유사들 결국 터졌다",
+      "category": "상쇄·외부사업",
+      "summary": "정부는 영업비밀 보호를 이유로 회사별 지급액을 비공개했지만, 실제 보전 비율은 각사의 국내 시장 점유율... 공장을 돌리며 나온 탄소 를 상쇄하려고 산 온실가스 배출권 구매 비용과 실적 호조에 따른 임원·본사 직원의...",
+      "source": "hankyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hankyung.com/article/202612011632i",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "hankyung.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -650,12 +895,14 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "서울신문",
         "seoul.co.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -3074,6 +3321,7 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "sports.hankooki.com",
         "sisaon.co.kr",
         "dailian.co.kr",
         "discoverynews.kr",
@@ -3081,7 +3329,6 @@
         "betanews.net",
         "lawissue.co.kr",
         "newscj.com",
-        "sports.hankooki.com",
         "e-platform.net"
       ],
       "searchProviders": [
@@ -3591,12 +3838,12 @@
       "duplicateSources": [
         "thefirstmedia.net",
         "thefairnews.co.kr",
-        "enetnews.co.kr",
-        "hbnpress.com",
         "ajunews.com",
         "view.asiae.co.kr",
         "inthenews.co.kr",
         "newslock.co.kr",
+        "enetnews.co.kr",
+        "hbnpress.com",
         "뉴스락",
         "newsian.co.kr",
         "newsmap.co.kr",
@@ -19737,9 +19984,9 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
+        "디지털데일리",
         "smarttoday.co.kr",
         "서울경제TV",
-        "디지털데일리",
         "뉴시스",
         "wsobi.com",
         "newsian.co.kr",
