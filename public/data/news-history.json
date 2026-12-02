@@ -1,17 +1,40 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-02T20:06:50+09:00",
+  "generatedAt": "2026-12-03T06:59:12+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2789,
+  "itemCount": 2796,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-02",
+  "latestPublishedAt": "2026-12-03",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "791a149687f6be68",
+      "publishedAt": "2026-12-03",
+      "title": "[울산형 블루카본 구축, 블루이코노미 중심도시로 도약하라]바다숲…해...",
+      "category": "제도",
+      "summary": "해양수산부의 '제4차 수산자원관리기본계획(2026~2030년)'은 올해 시범운영을 거쳐 2028~2029년 관련 법령을 정비하고, 2030년 배출권 거래를 시행하는 일정을 제시했다. 울산은 기업 참여 기반을 일부 갖추고 있다. 울산시에...",
+      "source": "ksilbo.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074241",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "ksilbo.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "fd1e39c859552ee3",
       "publishedAt": "2026-12-02",
@@ -236,6 +259,30 @@
       "region": "국내"
     },
     {
+      "id": "f305ccdc8111639a",
+      "publishedAt": "2026-12-02",
+      "title": "탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다",
+      "category": "제도",
+      "summary": "탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다 기후에너지경제",
+      "source": "기후에너지경제",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94MTJCOG14dWlWT2xYbVNQM3VNLW9YTkZpS0lFb201cWhRNldwdEttRWg5bWFqX182MFpORGp4RWR6c2diRl90Tl93c2hSQmhxM3N3UGxVN05WckpnU1h0YzdJamM?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "기후에너지경제"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "fcfb66690d2e2eed",
       "publishedAt": "2026-12-02",
       "title": "탄소 포집·제거 실적도 배출권으로…정부, 신기술 투자 유도",
@@ -247,7 +294,9 @@
       "url": "https://www.newsis.com/view/NISX20261202_0003892291",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
       ],
       "duplicateSources": [
         "뉴시스",
@@ -273,7 +322,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "탄소시장"
+        "탄소시장",
+        "배출권거래제"
       ],
       "duplicateSources": [
         "이투데이",
@@ -493,6 +543,29 @@
       "region": "국내"
     },
     {
+      "id": "2a46ed09263453da",
+      "publishedAt": "2026-12-02",
+      "title": "제주탄소중립지원센터-국가녹색기술연구소, ‘2026 탄소시장 정책 세미나’개최",
+      "category": "제도",
+      "summary": "제주탄소중립지원센터-국가녹색기술연구소, ‘2026 탄소시장 정책 세미나’개최 제주환경일보",
+      "source": "제주환경일보",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wdDBaa1YxdFdRQlh4dFl5NG5UaGh1Rm1maUE3eTZwSGpUU0R3U1NoQUxMaUhlVGNXa2k2dEdGZVpiMDNISW9SZ1dxMGt6TF9sWE9mSldRbjAzT3RwYVhXeEVnMHA4QzUt?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "제주환경일보"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "9ea7aee68afece5d",
       "publishedAt": "2026-12-02",
       "title": "정유사 3.6조 손실에 보전금은 1조?…정유사, 결국 법정 가나",
@@ -541,6 +614,30 @@
       "region": "국내"
     },
     {
+      "id": "f2a5062aaa31d99d",
+      "publishedAt": "2026-12-02",
+      "title": "전기차 타고 돈 버는 시대 오나…주식처럼 사고파는 '탄소 재테크'",
+      "category": "제도",
+      "summary": "국내 배출권 시장에서 정식으로 거래될 길이 열렸다. 올해부터 기업의 탄소 감축 의무가 한층 빡빡해지는 제4차 배출권 거래제 계획기간(2026~2030년)이 시작되자, 정부가 내년 말 국제 기준 확정을 기다리지 않고...",
+      "source": "hankyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hankyung.com/article/202612024489i",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "hankyung.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "65e6926904c0f341",
       "publishedAt": "2026-12-02",
       "title": "인천환경공단, 올해 10월까지 온실가스 1만4,626톤 감축하며 탄소중립 이...",
@@ -567,27 +664,30 @@
       "region": "국내"
     },
     {
-      "id": "adbd7d83f1ef7cfe",
+      "id": "6c7eef0c0766b135",
       "publishedAt": "2026-12-02",
       "title": "인천환경공단, 올해 10월까지 온실가스 1만 4천 톤 감축",
-      "category": "상쇄·외부사업",
-      "summary": "이날 1부 온실가스 감축위원회에서는 공단의 온실가스 배출 및 감축실적, 배출권 거래제 대응 현황, 2027년도 에너지 분야 국비지원사업 등을 점검했다. 또한 국제사회의 기후정책 변화에 대응하기 위한 에너지 효율화...",
-      "source": "jasm.co.kr",
+      "category": "제도",
+      "summary": "온실가스 감축위원회는 온실가스 배출·감축 실적과 배출권 거래제 대응 현황, 2027년도 에너지 분야 국비 지원사업을 점검했다. 에너지 효율 개선과 메탄 감축, 바이오 가스 활용, 자원순환 확대 등 중장기 감축 방향도...",
+      "source": "globalepic.co.kr",
       "sourceType": "news",
       "section": "news",
-      "url": "https://www.jasm.co.kr/news/view/327224/?sc=Naver",
+      "url": "https://www.globalepic.co.kr/view.php?ud=2026120216470337176e1e092a28_29",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
         "배출권거래제"
       ],
       "duplicateSources": [
-        "jasm.co.kr"
+        "jasm.co.kr",
+        "globalepic.co.kr",
+        "fnnews.com",
+        "cstimes.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 4,
       "region": "국내"
     },
     {
@@ -639,6 +739,30 @@
       "region": "국내"
     },
     {
+      "id": "28763e7d900a3b93",
+      "publishedAt": "2026-12-02",
+      "title": "온실가스 배출권 가격 급등락 막는다···‘K-MSR’ 운영안 공개",
+      "category": "시장안정",
+      "summary": "온실가스 배출권 가격 급등락 막는다···‘K-MSR’ 운영안 공개 ebiznews",
+      "source": "ebiznews",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4clpvdzNuZUdHRTI0YzZmdXhyMUVHLW1ON2pDZFpyQ295aUJMcURGZXVlalZxaFNteVZiOVRiTlZRamtyeERJUWlMWWxFVWNKTGJUYTMzZHJsR0o2cG1keTM5bU9MaW5zVTRv?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "ebiznews"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "d909dae0a1c61f73",
       "publishedAt": "2026-12-02",
       "title": "선박 굴뚝서 탄소 잡는다…K조선·해운, 선상 탄소포집 상용화 경쟁",
@@ -659,6 +783,29 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "61811d33eef118c2",
+      "publishedAt": "2026-12-02",
+      "title": "산림청, 해외산림투자 기업과 탄소시장 대응·민관협력 논의",
+      "category": "상쇄·외부사업",
+      "summary": "산림청이 온실가스 국제감축실적 확보와 해외산림투자 활성화를 위해 기업들과 세계 탄소시장 동향을 공유하고 민관협력 방안을 논의했다. 산림청(청장 박은식)은 서울 중구에서 '탄소중립 실현을 위한 해외산림투자...",
+      "source": "youngnong.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72426",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "youngnong.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -818,6 +965,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 7,
+      "region": "국내"
+    },
+    {
+      "id": "553ea16dc9df1b45",
+      "publishedAt": "2026-12-02",
+      "title": "기후부, CCUS·CDR 감축실적 배출권거래제 외부사업서 인정…광물탄산화·바이오차 등 4건 신규 등록",
+      "category": "상쇄·외부사업",
+      "summary": "기후부, CCUS·CDR 감축실적 배출권거래제 외부사업서 인정…광물탄산화·바이오차 등 4건 신규 등록 kjtimes",
+      "source": "kjtimes",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ycUFLV1E1Wkt6VkFQcjR4dEQ5eG5MZmctQ3BUNzE4ZDBueXNfZGdUUllkUTQ5b3BGMkZzTTlBUEFVN1BvZ0x6a2V1SGJVY09vUVBkZHJHTVZqUVdLODlJ?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "kjtimes"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
       "region": "국내"
     },
     {
@@ -1323,7 +1494,8 @@
       "matchedKeywords": [
         "배출권",
         "배출권거래제",
-        "탄소시장"
+        "탄소시장",
+        "상쇄배출권"
       ],
       "duplicateSources": [
         "전기신문",
@@ -14742,16 +14914,16 @@
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
-        "ESG경제",
+        "hansbiz.co.kr",
         "동아일보",
         "donga.com",
-        "냉동공조저널",
-        "대한일보",
-        "hansbiz.co.kr",
         "포쓰저널",
         "4th.kr",
         "뉴스;트리",
         "newstree.kr",
+        "ESG경제",
+        "냉동공조저널",
+        "대한일보",
         "파인드비",
         "지디넷코리아",
         "투데이에너지",
