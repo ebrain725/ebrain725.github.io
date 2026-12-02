@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-02T10:20:10+09:00",
+  "generatedAt": "2026-12-02T13:17:11+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2742,
+  "itemCount": 2750,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-02",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,104 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "d8858a084ec9955c",
+      "publishedAt": "2026-12-02",
+      "title": "현대제철·한수원, 제철·발전설비 탄소포집 기술 공동 개발…정부 실증...",
+      "category": "제도",
+      "summary": "양사는 이를 국내 온실가스 감축 관련 제도 및 배출권 거래 등과 연계하는 방안을 검토하는 한편, 정부가 추진하는 CCUS 실증 사업에 공동으로 참여해 포집한 이산화탄소를 고부가가치 자원으로 활용하는 신규 사업모델을...",
+      "source": "widedaily.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=305331",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "widedaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "1d60aeb327e0d0da",
+      "publishedAt": "2026-12-02",
+      "title": "탄소 배출권 공급량 탄력 조절…온실가스 감축투자 불확실성 줄인다",
+      "category": "시장안정",
+      "summary": "기후에너지환경부는 3일 서울 중구 한국프레스센터에서 배출권 시장 협의회와 함께 '제4차 계획기간(2026~2030년) 한국형 시장 안정화예비분(K-MSR) 운영방안' 공개 설명회를 개최한다고 2일 밝혔다. 시장 안정화예비분(MSR)은...",
+      "source": "news1.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.news1.kr/economy/env-policy/6373132",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "news1.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "90b1e25ed30623fa",
+      "publishedAt": "2026-12-02",
+      "title": "탄소 배출권 가격 급등시 정부 예비분 공급…세부기준 3일 공개",
+      "category": "시장안정",
+      "summary": "정부 재량에서 사전에 정한 준칙에 따라 운영하는 방식으로 전환 온실가스 배출권 시장 을 안정시키기 위해 정부가 보유한 예비 배출권의 공급 기준이 3일 공개된다. 기후에너지환경부와 배출권 시장 협의회는 3일 오전...",
+      "source": "yna.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.yna.co.kr/view/AKR20261202073700530?input=1195m",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "연합뉴스",
+        "yna.co.kr"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "7e41f80d7806f66b",
+      "publishedAt": "2026-12-02",
+      "title": "탄소 배출권 가격 급등 땐 정부가 물량 푼다…공급 기준 3일 공개",
+      "category": "시장·가격",
+      "summary": "탄소 배출권 가격이 급등할 경우 정부가 보유한 예비 물량을 시장에 공급하는 기준이 내일(3일) 공개됩니다.... 기후에너지환경부와 배출권 시장협의회는 내일 오전 서울 중구 프레스센터에서 '제4차 계획기간 한국형 시장...",
+      "source": "biz.sbs.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://biz.sbs.co.kr/article_hub/20000350313?division=NAVER",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "biz.sbs.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "9ea7aee68afece5d",
       "publishedAt": "2026-12-02",
@@ -37,6 +135,30 @@
       "region": "국내"
     },
     {
+      "id": "b15def17f69d7b3a",
+      "publishedAt": "2026-12-02",
+      "title": "인천환경공단, 온실가스 1만4626t 줄였다…전기료 4억8000만원 절감",
+      "category": "제도",
+      "summary": "이날 회의에서는 온실가스 배출·감축 실적과 배출권 거래제 대응 현황, 2027년 에너지 분야 국비지원사업 등을 점검했다. 메탄 감축과 바이오 가스 활용, 에너지 효율 개선, 자원순환 확대 등 중장기 감축 방안도...",
+      "source": "fnnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.fnnews.com/news/202612021055198931",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "fnnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "f3f918030ee83589",
       "publishedAt": "2026-12-02",
       "title": "인천환경공단, 10월까지 온실가스 1만 4,626톤 감축",
@@ -53,6 +175,54 @@
       ],
       "duplicateSources": [
         "gukjenews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "c6d0f03546dede37",
+      "publishedAt": "2026-12-02",
+      "title": "배출권 가격 예측가능성 높인다…기후부, 한국형 시장안정화예비분 설...",
+      "category": "시장안정",
+      "summary": "정부가 온실가스 배출권 가격의 급등락을 막고 예측가능성 높이기 위한 한국형 시장안정화예비분(K-MSR)의 운영방안을 마련한다. 기후에너지환경부는 오는 3일 서울 중구 한국프레스센터에서 '제4차 계획기간(2026~2030)...",
+      "source": "newsis.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newsis.com/view/NISX20261202_0003891916",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "newsis.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "1a2b326a3fefd4dd",
+      "publishedAt": "2026-12-02",
+      "title": "배출권 가격 급등락 막는 '한국형 MSR' 윤곽…예비분 8527만t",
+      "category": "시장안정",
+      "summary": "온실가스 배출권 가격이 크게 오르면 예비분을 풀고, 크게 떨어지면 경매 물량을 줄이는 '한국형 시장안정화예비분(K-MSR)'의 운영방안이 공개된다. 기후에너지환경부는 배출권 시장협의회와 함께 3일 오전 10시 서울...",
+      "source": "fnnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.fnnews.com/news/202612021001091579",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "fnnews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -174,6 +344,30 @@
         "NAVER API HUB"
       ],
       "region": "국내"
+    },
+    {
+      "id": "4c6d5357d92b57fc",
+      "publishedAt": "2026-12-02",
+      "title": "EU, 해운 배출권 제출 의무 완화 추진…환적화물 탄소비용 줄어들 전망",
+      "category": "유상경매",
+      "summary": "유럽 환경단체는 해당 조치가 시행될 경우 해운 부문의 배출권거래제 (EU ETS) 적용 대상이 14% 줄고, EU의 연간 배출권 경매 수입도 최대 11억유로(약 1조5926억원) 감소할 것으로 분석했다. 지난달 30일 환경단체...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=30941",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "354cc0dd4f38bd33",
@@ -2735,12 +2929,13 @@
       ],
       "duplicateSources": [
         "newspim.com",
-        "gukjenews.com"
+        "gukjenews.com",
+        "m-i.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -4118,10 +4313,10 @@
       ],
       "duplicateSources": [
         "thefirstmedia.net",
-        "thefairnews.co.kr",
         "ajunews.com",
-        "view.asiae.co.kr",
         "newslock.co.kr",
+        "thefairnews.co.kr",
+        "view.asiae.co.kr",
         "inthenews.co.kr",
         "enetnews.co.kr",
         "hbnpress.com",
@@ -13549,6 +13744,8 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "냉동공조저널",
+        "대한일보",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
@@ -13560,8 +13757,6 @@
         "4th.kr",
         "뉴스;트리",
         "newstree.kr",
-        "냉동공조저널",
-        "대한일보",
         "파인드비",
         "ESG경제",
         "지디넷코리아",
@@ -14106,9 +14301,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
-        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
+        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -20251,6 +20446,7 @@
         "fetv.co.kr",
         "todayeconomic.com",
         "sentv.co.kr",
+        "서울경제TV",
         "consumernews.co.kr",
         "nongmin.com",
         "ftoday.co.kr",
@@ -20267,7 +20463,6 @@
         "ddaily.co.kr",
         "디지털데일리",
         "smarttoday.co.kr",
-        "서울경제TV",
         "뉴시스",
         "wsobi.com",
         "newsian.co.kr",
