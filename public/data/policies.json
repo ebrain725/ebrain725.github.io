@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-02T13:16:58+09:00",
+  "lastSync": "2026-12-02T15:16:51+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-02T13:16:58+09:00",
+    "generatedAt": "2026-12-02T15:16:51+09:00",
     "basisLatestDate": "2026-12-02",
     "basisCount": 10,
     "source": "fallback",
@@ -1018,6 +1018,31 @@
   ],
   "items": [
     {
+      "id": "f5a7042a23bfccdc",
+      "publishedAt": "2026-12-02",
+      "title": "현대제철·한수원, 탄소중립 협력 가속⋯CCUS·청정수소 공동 개발 착수",
+      "category": "제도",
+      "summary": "양사는 탄소 감축 효과를 정량적으로 측정·검증할 수 있는 체계를 마련해 국내 탄소 배출권 등 관련 제도와의 연계 방안을 검토하기로 했다. 이와 함께 정부가 추진하는 CCUS 실증 사업에 공동 참여하고, 포집된 CO2를...",
+      "source": "inews24.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.inews24.com/view/2032754",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "inews24.com",
+        "widedaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
       "id": "d8858a084ec9955c",
       "publishedAt": "2026-12-02",
       "title": "현대제철·한수원, 제철·발전설비 탄소포집 기술 공동 개발…정부 실증...",
@@ -1140,6 +1165,55 @@
       "region": "국내"
     },
     {
+      "id": "1c40fe8a9d582f63",
+      "publishedAt": "2026-12-02",
+      "title": "정부, 정유사에 1조674억 보전···손실 산정 놓고 온도차",
+      "category": "제도",
+      "summary": "온실가스 배출권 구매비와 본사 성과급, 지주사 브랜드 사용료 등은 원가에서 제외했다. 적정 마진은 윤활유·석유화학을 포함한 정유사 전체의 최근 10년 평균 영업이익률인 2.79%를 기준으로 삼았다. 정유 부문만...",
+      "source": "seoulfn.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644634",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "seoulfn.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "65e6926904c0f341",
+      "publishedAt": "2026-12-02",
+      "title": "인천환경공단, 올해 10월까지 온실가스 1만4,626톤 감축하며 탄소중립 이...",
+      "category": "상쇄·외부사업",
+      "summary": "이날 1부 온실가스 감축위원회에서는 공단의 온실가스 배출 및 감축실적과 배출권 거래제 대응 현황, 2027년도 에너지 분야 국비지원사업 등을 점검했다. 국제사회의 기후정책 변화에 대응하기 위한 에너지 효율화와 메탄...",
+      "source": "kmaeil.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.kmaeil.com/news/articleView.html?idxno=660666",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "kgnews.co.kr",
+        "kmaeil.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
       "id": "b15def17f69d7b3a",
       "publishedAt": "2026-12-02",
       "title": "인천환경공단, 온실가스 1만4626t 줄였다…전기료 4억8000만원 절감",
@@ -1225,7 +1299,8 @@
             "유상 할당"
           ],
           "matchedFields": [
-            "content"
+            "content",
+            "evidence"
           ]
         },
         {
@@ -1266,7 +1341,8 @@
             "할당대상업체"
           ],
           "matchedFields": [
-            "content"
+            "content",
+            "evidence"
           ]
         },
         {
@@ -1278,7 +1354,8 @@
             "시장 참여자"
           ],
           "matchedFields": [
-            "content"
+            "content",
+            "evidence"
           ]
         },
         {
@@ -1292,7 +1369,8 @@
           ],
           "matchedFields": [
             "title",
-            "content"
+            "content",
+            "evidence"
           ]
         }
       ],
@@ -1316,8 +1394,8 @@
       "keywordScope": "direct",
       "matchedFields": [
         "content",
-        "title",
-        "evidence"
+        "evidence",
+        "title"
       ],
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
@@ -1416,6 +1494,30 @@
       "region": "국내"
     },
     {
+      "id": "65c2908adf97ed76",
+      "publishedAt": "2026-12-02",
+      "title": "日은 출구 예고했는데…韓은 9개월째 첫 손실보전부터 '원가' 공방",
+      "category": "제도",
+      "summary": "정부는 국제 시세 기준 기대이익을 배제하고 원유 도입비에 재고일수 역산 통관단가를 적용했으며, 온실가스 배출권 구매비와 본사·임원 성과급, 지주사 브랜드 사용료, 광고선전비, 종합부동산세 등은 원가에서...",
+      "source": "dailian.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dailian.co.kr/news/view/1722496/?sc=Naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "dailian.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "aed3d56170a18c30",
       "publishedAt": "2026-12-02",
       "title": "[해외브리핑] EU, CBAM 대상 417개 품목 추가…'28년부터 확대 시행",
@@ -1459,6 +1561,53 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "688cb8151346dbe8",
+      "publishedAt": "2026-12-02",
+      "title": "[물류판도라②] CJ대한통운, 탄소 중립 선언했지만…재생에너지 사용률 ...",
+      "category": "제도",
+      "summary": "▲ 액화수소 운송 매출 57억원, 저 탄소 시장 공략 CJ대한통운은 자체 온실가스 감축 활동과 별개로 에너지 전환 관련 운송 서비스를 다각화하고 있다. 2022년 산업통상자원부로부터 액화수소 운송시스템 실증...",
+      "source": "hansbiz.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889488",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "hansbiz.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "719df434ade8751a",
+      "publishedAt": "2026-12-02",
+      "title": "[2026 ESG] “기업들 ESG 공시 준비 막막…내년 상반기까지 인증기준 확...",
+      "category": "제도",
+      "summary": "권성식 한국표준협회 지속가능성센터장은 기존 배출권 거래제와 국제표준(ISO 14064)에 따른 온실가스 검증 결과를 법정 인증에 활용할 수 있다고 봤다. 다만 기존 검증이 사업장이나 개별 법인 단위로 이뤄지는 만큼...",
+      "source": "biz.chosun.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/02/R2VXKC7IVBE6RAMERDOLRXUN2Q/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "biz.chosun.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -301914,18 +302063,18 @@
   "policyRetention": {
     "policy": "append-only",
     "status": "verified",
-    "previousNonNewsCount": 4576,
+    "previousNonNewsCount": 4577,
     "generatedNonNewsCount": 4577,
     "finalNonNewsCount": 4577,
-    "previousScheduleCount": 27,
+    "previousScheduleCount": 30,
     "finalScheduleCount": 30
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-02T13:17:11+09:00",
-    "itemCount": 2750,
-    "archiveBefore": 2742,
-    "currentBefore": 2552,
+    "lastMergedAt": "2026-12-02T15:17:04+09:00",
+    "itemCount": 2756,
+    "archiveBefore": 2750,
+    "currentBefore": 2556,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
