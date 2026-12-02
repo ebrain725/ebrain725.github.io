@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-03T06:59:05+09:00",
+  "lastSync": "2026-12-03T08:14:54+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-03T06:59:05+09:00",
+    "generatedAt": "2026-12-03T08:14:54+09:00",
     "basisLatestDate": "2026-12-02",
     "basisCount": 10,
     "source": "fallback",
@@ -1138,12 +1138,13 @@
       ],
       "duplicateSources": [
         "inews24.com",
-        "widedaily.com"
+        "widedaily.com",
+        "ttlnews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -1499,7 +1500,8 @@
       "url": "https://www.edaily.co.kr/News/Read?newsId=03634246645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "배출권거래제"
       ],
       "duplicateSources": [
         "이데일리",
@@ -1510,6 +1512,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "7c8a8d3486d0898a",
+      "publishedAt": "2026-12-02",
+      "title": "탄소 포집·저장·활용·제거도 ‘감축 실적’ 인정…신규 방법론 9건 등...",
+      "category": "상쇄·외부사업",
+      "summary": "정부가 탄소 포집·저장·활용(CCUS)과 탄소 제거(CDR) 기술을 배출권 거래제 외부 사업으로 인정하기로 했다.... 2일 기후에너지환경부는 전날부터 열린 제72차 배출량 인증위원회에서 이같은 내용의 ‘ 배출권 거래제...",
+      "source": "sedaily.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.sedaily.com/article/20121811?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "sedaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -2054,6 +2080,29 @@
       "region": "국내"
     },
     {
+      "id": "cf4ba14b9f066853",
+      "publishedAt": "2026-12-02",
+      "title": "예측 불가능했던 배출권 시장, ‘준칙’으로 잡는다",
+      "category": "제도",
+      "summary": "예측 불가능했던 배출권 시장, ‘준칙’으로 잡는다 SDG뉴스",
+      "source": "SDG뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2Nkxmb0tYSlM0aXdUQkR4WFRzQkY1MkRfUmZpWVNxMkpYOHZEV2NsdGFwZ2ZtX3RVdVRzSWxCclFrdWI3Nkk4OE9hTzJGVHViWEZ1UC1iQ3FROHh5N0Jwa2RTOXB6OEnSAWtBVV95cUxQYV80WG5fMjVWYklDa01oZHBrMEV6WnpmdGVkQ2VGUEJsd0M4bjNyMU45ZXlnY0RXb3pyekZQNHpSNFBTdGMtZWZXcldtMWwxbG50bUxqeVhMUmFuVXd4UFZyeUZ5UGl0TXJESQ?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "SDG뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "d909dae0a1c61f73",
       "publishedAt": "2026-12-02",
       "title": "선박 굴뚝서 탄소 잡는다…K조선·해운, 선상 탄소포집 상용화 경쟁",
@@ -2243,17 +2292,17 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
+        "newsis.com",
+        "kyeonggi.com",
         "https://www.2news.co.kr/",
         "뉴시스",
-        "newsis.com",
         "투데이에너지",
         "todayenergy.kr",
-        "경기일보",
-        "kyeonggi.com"
+        "경기일보"
       ],
       "searchProviders": [
-        "Google News RSS",
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "duplicateCount": 7,
       "region": "국내"
@@ -16870,6 +16919,7 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "냉동공조저널",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
@@ -16881,10 +16931,9 @@
         "4th.kr",
         "뉴스;트리",
         "newstree.kr",
-        "ESG경제",
-        "냉동공조저널",
-        "대한일보",
         "파인드비",
+        "ESG경제",
+        "대한일보",
         "지디넷코리아",
         "투데이에너지",
         "비건뉴스",
@@ -17427,9 +17476,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
-        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
+        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -20828,8 +20877,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "기후에너지데이터뱅크",
         "에너지경제신문",
+        "기후에너지데이터뱅크",
         "ekn.kr"
       ],
       "searchProviders": [
@@ -24086,9 +24135,9 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
+        "디지털데일리",
         "smarttoday.co.kr",
         "서울경제TV",
-        "디지털데일리",
         "뉴시스",
         "wsobi.com",
         "newsian.co.kr",
@@ -303376,10 +303425,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-03T06:59:12+09:00",
-    "itemCount": 2796,
-    "archiveBefore": 2789,
-    "currentBefore": 2594,
+    "lastMergedAt": "2026-12-03T08:15:02+09:00",
+    "itemCount": 2798,
+    "archiveBefore": 2796,
+    "currentBefore": 2598,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
