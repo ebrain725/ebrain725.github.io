@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-02T18:17:42+09:00",
+  "lastSync": "2026-12-02T20:06:42+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-02T18:17:42+09:00",
+    "generatedAt": "2026-12-02T20:06:42+09:00",
     "basisLatestDate": "2026-12-02",
     "basisCount": 10,
     "source": "fallback",
@@ -1199,6 +1199,29 @@
       "region": "국내"
     },
     {
+      "id": "f41796f70e632c9c",
+      "publishedAt": "2026-12-02",
+      "title": "탄소포집 실적 배출권으로 판다…공공조달 단가·ESG 공시도 직격",
+      "category": "제도",
+      "summary": "탄소포집 실적 배출권으로 판다…공공조달 단가·ESG 공시도 직격 조달경제신문",
+      "source": "조달경제신문",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2Wm41c0Vuck1ENldXcmlDQzFrSUFwX1lxekRfTzh0QTk4SEhGQWYxeFVGbEpPYjZqNFRrY1pJdjhNWE5lQnhUSmI0Wm94RkNqWVNXQUxDSmZ3dHpwLVNMLTZ6RTN6TG9jbWtaeTRR?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "조달경제신문"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "775c3dc87261b851",
       "publishedAt": "2026-12-02",
       "title": "탄소 포집부터 갯벌 복원까지…배출권 인정 범위 확대",
@@ -1281,7 +1304,8 @@
             "감축실적"
           ],
           "matchedFields": [
-            "content"
+            "content",
+            "evidence"
           ]
         },
         {
@@ -1292,7 +1316,8 @@
             "배출량 인증"
           ],
           "matchedFields": [
-            "content"
+            "content",
+            "evidence"
           ]
         },
         {
@@ -1303,7 +1328,8 @@
             "할당대상업체"
           ],
           "matchedFields": [
-            "content"
+            "content",
+            "evidence"
           ]
         },
         {
@@ -1338,8 +1364,8 @@
       "keywordScope": "direct",
       "matchedFields": [
         "content",
-        "title",
-        "evidence"
+        "evidence",
+        "title"
       ],
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
@@ -1437,6 +1463,32 @@
       "duplicateSources": [
         "아시아경제",
         "view.asiae.co.kr"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "e1327d15ceb50564",
+      "publishedAt": "2026-12-02",
+      "title": "탄소 포집 배출권 실적 인정…AI 시대 화력발전 탄소 감축 대안 부상",
+      "category": "제도",
+      "summary": "적극 투자하고 감축 노력을 산업 전반으로 넓혀갈 수 있도록 유도하겠다\"고 말했다. 이원희 기자 wonhee4544@ekn.kr 기후부, CCUS· 탄소 제거 기술 배출권 거래제 연계 AI발 전력수요 급증…석탄·LNG 발전 활용 가능성 확대",
+      "source": "ekn.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ekn.kr/web/view.php?key=20261202028167819",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "기후에너지데이터뱅크",
+        "ekn.kr"
       ],
       "searchProviders": [
         "Google News RSS",
@@ -1897,12 +1949,14 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "kukinews.com"
+        "kukinews.com",
+        "쿠키뉴스"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -1997,12 +2051,14 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
-        "fnnews.com"
+        "fnnews.com",
+        "파이낸셜뉴스"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -2161,6 +2217,30 @@
       "region": "국내"
     },
     {
+      "id": "e931cbcf26b8c85f",
+      "publishedAt": "2026-12-02",
+      "title": "“엔비디아 주가 65%↓ AI가 물가 잡는다” 2027년 파격 전망",
+      "category": "시장·가격",
+      "summary": "이 경우 유럽의 탄소 배출권 가격이 급락하고 천연가스 수요가 반등하는 한편 에너지 집약적 제조업의 경쟁력이 회복될 수 있다고 분석했다. 원자력과 우주항공 기술 관련 기업도 새로운 투자 수요를 확보할 것으로...",
+      "source": "hellot.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hellot.net/news/article.html?no=116840",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "hellot.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
       "id": "aed3d56170a18c30",
       "publishedAt": "2026-12-02",
       "title": "[해외브리핑] EU, CBAM 대상 417개 품목 추가…'28년부터 확대 시행",
@@ -2255,6 +2335,55 @@
       "region": "국내"
     },
     {
+      "id": "a03384e8950446dc",
+      "publishedAt": "2026-12-02",
+      "title": "[남도일보 기후·에너지 탐사기획]스웨덴에서 찾은 호남형 지산지소 해...",
+      "category": "제도",
+      "summary": "유럽연합(EU)의 탄소 배출권 거래제에 따라 탄소배출에 따른 비용 부담도 커질 수 있다. 이번 투자는 SSAB가 지금까지 진행한 투자 가운데 가장 큰 규모다. 앞으로도 기업 경쟁력을 유지하기 위한 투자다. -전기로 제철소가...",
+      "source": "namdonews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.namdonews.com/news/articleView.html?idxno=931104",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "namdonews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "52b75df19b4350e6",
+      "publishedAt": "2026-12-02",
+      "title": "[2026 글로벌 ESG경영포럼] \"짙어지는 양극화…사회안전망 재설계해야\"",
+      "category": "제도",
+      "summary": "이영호 전 대통령비서실 해양수산비서관 \"양식해조류 탄소배출권 확보…투자 연결\" 2일 인천 연수구 송도컨벤시아에서 열린 '2026 제5회 글로벌 ESG 경영 포럼 및 제6회 인천일보 ESG 경영 대상 시상식'에서 이영호 전...",
+      "source": "incheonilbo.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338427",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "incheonilbo.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "719df434ade8751a",
       "publishedAt": "2026-12-02",
       "title": "[2026 ESG] “기업들 ESG 공시 준비 막막…내년 상반기까지 인증기준 확...",
@@ -2336,7 +2465,8 @@
       "url": "https://www.donga.com/news/Economy/article/all/20261202/135129997/1",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "탄소시장"
+        "탄소시장",
+        "배출권"
       ],
       "duplicateSources": [
         "donga.com"
@@ -2508,7 +2638,8 @@
             "추가 할당"
           ],
           "matchedFields": [
-            "content"
+            "content",
+            "evidence"
           ]
         },
         {
@@ -2521,7 +2652,8 @@
           ],
           "matchedFields": [
             "title",
-            "content"
+            "content",
+            "evidence"
           ]
         },
         {
@@ -2547,7 +2679,8 @@
           ],
           "matchedFields": [
             "title",
-            "content"
+            "content",
+            "evidence"
           ]
         }
       ],
@@ -2567,8 +2700,8 @@
       "keywordScope": "direct",
       "matchedFields": [
         "content",
-        "title",
-        "evidence"
+        "evidence",
+        "title"
       ],
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
@@ -16511,9 +16644,9 @@
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
+        "ESG경제",
         "동아일보",
         "donga.com",
-        "ESG경제",
         "냉동공조저널",
         "대한일보",
         "hansbiz.co.kr",
@@ -20465,8 +20598,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "에너지경제신문",
         "기후에너지데이터뱅크",
+        "에너지경제신문",
         "ekn.kr"
       ],
       "searchProviders": [
@@ -303005,18 +303138,18 @@
   "policyRetention": {
     "policy": "append-only",
     "status": "verified",
-    "previousNonNewsCount": 4577,
+    "previousNonNewsCount": 4579,
     "generatedNonNewsCount": 4579,
     "finalNonNewsCount": 4579,
-    "previousScheduleCount": 30,
+    "previousScheduleCount": 31,
     "finalScheduleCount": 31
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-02T18:17:50+09:00",
-    "itemCount": 2784,
-    "archiveBefore": 2756,
-    "currentBefore": 2582,
+    "lastMergedAt": "2026-12-02T20:06:50+09:00",
+    "itemCount": 2789,
+    "archiveBefore": 2784,
+    "currentBefore": 2587,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
