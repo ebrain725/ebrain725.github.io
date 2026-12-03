@@ -201,7 +201,7 @@
     "krx_notice": 316,
     "motie_notice": 955,
     "motie_press": 1898,
-    "notice": 444,
+    "notice": 445,
     "press": 967
   },
   "previousSectionCounts": {
@@ -215,7 +215,7 @@
     "krx_notice": 0,
     "motie_notice": 0,
     "motie_press": 0,
-    "notice": 0,
+    "notice": 1,
     "press": 0
   },
   "scopeCounts": {
@@ -233,7 +233,7 @@
     },
     "notice": {
       "direct": 223,
-      "related": 215
+      "related": 216
     },
     "press": {
       "direct": 443,
@@ -241,7 +241,7 @@
     }
   },
   "eventCounts": {
-    "재생에너지·RPS": 921,
+    "재생에너지·RPS": 922,
     "배출권·배출권거래제·ETS": 899,
     "원자력발전·원전": 828,
     "온실가스·배출량·명세서": 731,
@@ -367,12 +367,12 @@
       }
     },
     "notice": {
-      "records": 444,
+      "records": 445,
       "earliest": "2015-01-07",
-      "latest": "2026-12-02",
+      "latest": "2026-12-03",
       "scopeCounts": {
         "direct": 223,
-        "related": 215
+        "related": 216
       },
       "eventCounts": {
         "배출권·배출권거래제·ETS": 211,
@@ -382,7 +382,7 @@
         "추가할당·할당취소": 111,
         "탄소중립 선언·기본계획": 64,
         "할당계획·할당량": 50,
-        "재생에너지·RPS": 37,
+        "재생에너지·RPS": 38,
         "국제감축·외부사업·감축실적": 23,
         "유상경매 물량·일정": 17,
         "원자력발전·원전": 13,
@@ -448,13 +448,13 @@
     }
   },
   "validation": {
-    "officialItemCount": 4580,
-    "dashboardOfficialCount": 4580,
+    "officialItemCount": 4581,
+    "dashboardOfficialCount": 4581,
     "sectionCounts": {
       "krx_notice": 316,
       "motie_notice": 955,
       "motie_press": 1898,
-      "notice": 444,
+      "notice": 445,
       "press": 967
     },
     "scopeCounts": {
@@ -472,7 +472,7 @@
       },
       "notice": {
         "direct": 223,
-        "related": 215
+        "related": 216
       },
       "press": {
         "direct": 443,
@@ -480,7 +480,7 @@
       }
     },
     "eventCounts": {
-      "재생에너지·RPS": 921,
+      "재생에너지·RPS": 922,
       "배출권·배출권거래제·ETS": 899,
       "원자력발전·원전": 828,
       "온실가스·배출량·명세서": 731,
@@ -520,7 +520,7 @@
       "대량 매도·보유물량 출회": 1
     },
     "duplicateKeys": 0,
-    "taxonomyMatchedItemCount": 4566,
+    "taxonomyMatchedItemCount": 4567,
     "retainedUnmatchedItemCount": 14,
     "retainedUnmatchedKeys": [
       "climate|1882780",
@@ -542,13 +542,13 @@
   },
   "lastRunDateKst": "2026-12-02",
   "lastRunSlot": "2026-12-02-PM",
-  "publicationVerifiedAt": "2026-12-04T00:25:48+09:00",
+  "publicationVerifiedAt": "2026-12-04T01:00:46+09:00",
   "policySource": {
     "file": "data/policies.json",
-    "sha256": "f0bfdec2bb77f36b37d8a3b5a3301c0dd68661abef1a5de08040f591198a79ef",
+    "sha256": "e7bf5504fe7dd44155ea894165bc5de7bbccf0bee6030154f9cfbf3a835517a1",
     "lastSync": "2026-12-04T00:17:12+09:00",
     "taxonomyVersion": "2026-09-11-v1-user-38-events",
-    "officialItemCount": 4580,
-    "latestOfficialPublishedAt": "2026-12-02"
+    "officialItemCount": 4581,
+    "latestOfficialPublishedAt": "2026-12-03"
   }
 }
