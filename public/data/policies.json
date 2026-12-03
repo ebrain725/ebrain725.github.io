@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-03T10:19:33+09:00",
+  "lastSync": "2026-12-03T13:17:01+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-03T10:19:33+09:00",
+    "generatedAt": "2026-12-03T13:17:01+09:00",
     "basisLatestDate": "2026-12-02",
     "basisCount": 10,
     "source": "fallback",
@@ -1156,7 +1156,8 @@
       "url": "http://www.e-platform.net/news/articleView.html?idxno=107558",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "배출권거래제"
       ],
       "duplicateSources": [
         "e-platform.net"
@@ -1165,6 +1166,32 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "02f15821e5217e60",
+      "publishedAt": "2026-12-03",
+      "title": "탄소 배출권 '급등락'하면 정부 시장 개입한다",
+      "category": "시장안정",
+      "summary": "탄소 배출권 가격이 급등락하면 정부가 시장 에 개입해 공급량을 조절한다. 기후에너지환경부는 3일 서울 중구 한국프레스센터에서 배출권 시장 협의회와 함께 제4차 계획기간(2026~2030년) 한국형 시장 안정화예비분...",
+      "source": "safetimes.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248190",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "세이프타임즈",
+        "safetimes.co.kr"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -1191,6 +1218,57 @@
       "region": "국내"
     },
     {
+      "id": "10791226c56d9676",
+      "publishedAt": "2026-12-03",
+      "title": "유럽의회 배출권 거래제 개편안 합의, 배출 허용 총량 감소율 축소해",
+      "category": "제도",
+      "summary": "이와 함께 기존에는 허용되지 않았던 국제 탄소 배출권 활용을 인정하기로 했다. 다만 집행위 원안에서 제시된 최대 2억6천만 톤에서 한도를 대폭 줄여 최대 1억4천만 톤까지만 허용하고 이 가운데 4천만 톤은 시장...",
+      "source": "businesspost.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453565",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "비즈니스포스트",
+        "businesspost.co.kr"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "해외"
+    },
+    {
+      "id": "c430444e156f406b",
+      "publishedAt": "2026-12-03",
+      "title": "온실가스 배출권 시장 안정화 추진…한국형 K-MSR 운영안 의견수렴",
+      "category": "시장안정",
+      "summary": "온실가스 배출권 시장 안정화 추진…한국형 K-MSR 운영안 의견수렴 한국공공정책신문",
+      "source": "한국공공정책신문",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5mR0I3MkdyQmdsV0tUTnhWOEI2Y3cwdk9OZWlBRGc5WXNXME41dWxlQjJhTXVOTnd1d3dMcU5ZUnJrV3M?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "한국공공정책신문"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "6839f36cb886ab09",
       "publishedAt": "2026-12-03",
       "title": "배출권 시장 안정장치 도입 추진",
@@ -1211,6 +1289,32 @@
       "searchProviders": [
         "Google News RSS"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "cc8be2c45edddc7b",
+      "publishedAt": "2026-12-03",
+      "title": "광물탄산화·바이오차 등 신기술로 얻은 감축 실적, 배출권 거래제에 활...",
+      "category": "상쇄·외부사업",
+      "summary": "실적을 배출권 거래제에서 활용할 수 있게 된다. 발전소 탈황설비의 석회석을 대체하는 기술과 갯벌 식생... 기후에너지환경부는 1~2일 열린 제72차 배출량 인증위원회에 이 같은 내용을 담은 ‘ 배출권 거래제 외부사업...",
+      "source": "m-economynews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.m-economynews.com/news/article.html?no=73910",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "M이코노미뉴스",
+        "m-economynews.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -1357,6 +1461,77 @@
         "Google News RSS"
       ],
       "region": "국내"
+    },
+    {
+      "id": "43ac0f68383ab4ac",
+      "publishedAt": "2026-12-03",
+      "title": "ICVCM, 탄소 크레딧 과다 발행 막는다…재생전력 조달 인정기준 5개 요건...",
+      "category": "제도",
+      "summary": "자발적 탄소시장 무결성위원회(ICVCM)가 탄소크레딧 발행사업의 전력 배출량 산정기준 개편에 나섰다. 재생전력 조달을 근거로 사업 운영 과정의 배출량을 실제보다 낮게 산정해 탄소크레딧이 과다 발행되는 것을 막기...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=30964",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "355cf2e032e6f4c8",
+      "publishedAt": "2026-12-03",
+      "title": "AI 전력 수요 급증…미국, 에너지 인허가 대수술 [ESG 뉴스 5]",
+      "category": "제도",
+      "summary": "국제 탄소배출권 활용 한도는 2억6000만 개에서 1억4000만 개로 줄인다. 배출허용총량은 2031~2033년 연 3.8%, 2034~2035년 3.7%, 2036~2038년 2.7%, 2039~2040년 1.7%씩 감축하는 방안을 마련했다. EU 순회의장국인 아일랜드는 회원국의...",
+      "source": "magazine.hankyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://magazine.hankyung.com/business/article/202612036800b",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "magazine.hankyung.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "89675e44a955692a",
+      "publishedAt": "2026-12-03",
+      "title": "11월 4주차 해외 ESG 핫클립",
+      "category": "제도",
+      "summary": "EU 배출권 거래제(ETS2) 시행을 연기를 원하는 회원국에 한해 2028년에서 2030년으로 늦추자는 공동 서한을... 기존 NZF 초안은 총톤수 5000톤 이상 선박에 연료의 온실가스 배출집약도 기준을 적용하고, 기준 미충족분을...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=30968",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "fd1e39c859552ee3",
@@ -5917,9 +6092,9 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "g-enews.com",
         "ikld.kr",
         "yna.co.kr",
-        "g-enews.com",
         "epj.co.kr"
       ],
       "searchProviders": [
@@ -303714,10 +303889,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-03T10:19:41+09:00",
-    "itemCount": 2810,
-    "archiveBefore": 2798,
-    "currentBefore": 2608,
+    "lastMergedAt": "2026-12-03T13:17:10+09:00",
+    "itemCount": 2817,
+    "archiveBefore": 2810,
+    "currentBefore": 2616,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
