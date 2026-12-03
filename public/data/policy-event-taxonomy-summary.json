@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "taxonomyVersion": "2026-09-11-v1-user-38-events",
-  "generatedAt": "2026-12-02T21:59:51+09:00",
+  "generatedAt": "2026-12-04T02:03:04+09:00",
   "requestedStartDate": "2015-01-01",
   "collectionMode": "incremental",
   "eventCount": 38,
@@ -202,21 +202,21 @@
     "motie_notice": 955,
     "motie_press": 1898,
     "notice": 445,
-    "press": 967
+    "press": 968
   },
   "previousSectionCounts": {
     "krx_notice": 316,
     "motie_notice": 955,
     "motie_press": 1898,
-    "notice": 444,
+    "notice": 445,
     "press": 967
   },
   "addedCounts": {
     "krx_notice": 0,
     "motie_notice": 0,
     "motie_press": 0,
-    "notice": 1,
-    "press": 0
+    "notice": 0,
+    "press": 1
   },
   "scopeCounts": {
     "krx_notice": {
@@ -236,7 +236,7 @@
       "related": 216
     },
     "press": {
-      "direct": 443,
+      "direct": 444,
       "related": 518
     }
   },
@@ -253,7 +253,7 @@
     "할당계획·할당량": 200,
     "국제감축·외부사업·감축실적": 197,
     "폭염·한파·전력수요": 114,
-    "이행·정산·제출기한": 104,
+    "이행·정산·제출기한": 105,
     "낙찰가·응찰배수": 96,
     "수소발전·청정수소": 84,
     "탄소국경조정·CBAM": 75,
@@ -402,11 +402,11 @@
       }
     },
     "press": {
-      "records": 967,
+      "records": 968,
       "earliest": "2015-01-08",
-      "latest": "2026-12-02",
+      "latest": "2026-12-03",
       "scopeCounts": {
-        "direct": 443,
+        "direct": 444,
         "related": 518
       },
       "eventCounts": {
@@ -415,7 +415,7 @@
         "탄소중립 선언·기본계획": 237,
         "할당계획·할당량": 119,
         "국제감축·외부사업·감축실적": 99,
-        "이행·정산·제출기한": 91,
+        "이행·정산·제출기한": 92,
         "재생에너지·RPS": 56,
         "시장안정화·MSR": 49,
         "원자력발전·원전": 47,
@@ -448,14 +448,14 @@
     }
   },
   "validation": {
-    "officialItemCount": 4581,
-    "dashboardOfficialCount": 4581,
+    "officialItemCount": 4582,
+    "dashboardOfficialCount": 4582,
     "sectionCounts": {
       "krx_notice": 316,
       "motie_notice": 955,
       "motie_press": 1898,
       "notice": 445,
-      "press": 967
+      "press": 968
     },
     "scopeCounts": {
       "krx_notice": {
@@ -475,7 +475,7 @@
         "related": 216
       },
       "press": {
-        "direct": 443,
+        "direct": 444,
         "related": 518
       }
     },
@@ -492,7 +492,7 @@
       "할당계획·할당량": 200,
       "국제감축·외부사업·감축실적": 197,
       "폭염·한파·전력수요": 114,
-      "이행·정산·제출기한": 104,
+      "이행·정산·제출기한": 105,
       "낙찰가·응찰배수": 96,
       "수소발전·청정수소": 84,
       "탄소국경조정·CBAM": 75,
@@ -520,7 +520,7 @@
       "대량 매도·보유물량 출회": 1
     },
     "duplicateKeys": 0,
-    "taxonomyMatchedItemCount": 4567,
+    "taxonomyMatchedItemCount": 4568,
     "retainedUnmatchedItemCount": 14,
     "retainedUnmatchedKeys": [
       "climate|1882780",
@@ -540,15 +540,15 @@
     ],
     "unclassified": 0
   },
-  "lastRunDateKst": "2026-12-02",
-  "lastRunSlot": "2026-12-02-PM",
-  "publicationVerifiedAt": "2026-12-04T01:41:29+09:00",
+  "lastRunDateKst": "2026-12-04",
+  "lastRunSlot": "2026-12-04-AM",
+  "publicationVerifiedAt": "2026-12-04T02:03:55+09:00",
   "policySource": {
     "file": "data/policies.json",
-    "sha256": "7fed4eb0ee603eb6c33ca21fc18c37944b7947d9a84d9151fa5a7be607c77df2",
+    "sha256": "eb1107a77b28059940c44a96a292fafe23e47699086eeb7f249fb65e3b10c9da",
     "lastSync": "2026-12-04T00:17:12+09:00",
     "taxonomyVersion": "2026-09-11-v1-user-38-events",
-    "officialItemCount": 4581,
+    "officialItemCount": 4582,
     "latestOfficialPublishedAt": "2026-12-03"
   }
 }
