@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-04T00:17:19+09:00",
+  "generatedAt": "2026-12-04T08:17:04+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2839,
+  "itemCount": 2841,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-04",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,32 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "8946ff50ac338102",
+      "publishedAt": "2026-12-04",
+      "title": "널뛰던 탄소 배출권, 정부가 '가격 울타리' 친다",
+      "category": "유상경매",
+      "summary": "3일 '한국형 시장 안정화예비분(K-MSR)' 운영방안을 공개하고 설명회를 열었다. 이달 10일까지 의견을 받아 이달 중 확정하고, 내년 1월 배출권 경매부터 적용하는 것이 목표다. 배출권은 기업이 이산화 탄소 1톤 또는...",
+      "source": "seoulfn.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644900",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "서울파이낸스",
+        "seoulfn.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
     {
       "id": "612ba3dc0f5f93bc",
       "publishedAt": "2026-12-04",
@@ -29,6 +55,30 @@
       ],
       "duplicateSources": [
         "vegannews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "5c53fe258e757400",
+      "publishedAt": "2026-12-04",
+      "title": "\"대기환경개선 성과 인정\" 서부발전, '대한민국 환경·자원·에너지 대상...",
+      "category": "제도",
+      "summary": "현재까지 전국 농가 219곳에 저탄소 영농기술을 보급해 확보한 탄소 배출권 은 42만 톤에 달하며, 이를 통해 농가가 거둔 배출권 판매 수익은 84억 원으로 집계됐다. 또한 2020년 시작한 '기후위기 안심마을 조성사업'으로...",
+      "source": "cstimes.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=730642",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "cstimes.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1290,9 +1340,10 @@
         "배출권거래제"
       ],
       "section": "news",
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
-        "기후에너지경제"
+        "기후에너지경제",
+        "리더스타임즈"
       ],
       "searchProviders": [
         "Google News RSS"
@@ -6614,51 +6665,55 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "thefirstmedia.net",
+        "enetnews.co.kr",
+        "mediaus.co.kr",
+        "더페어",
         "thefairnews.co.kr",
-        "ajunews.com",
         "view.asiae.co.kr",
         "inthenews.co.kr",
-        "newslock.co.kr",
         "newsmap.co.kr",
+        "newsdream.kr",
+        "jasm.co.kr",
+        "ziksir.com",
+        "서울경제TV",
+        "sentv.co.kr",
+        "metroseoul.co.kr",
+        "sateconomy.co.kr",
+        "e-science.co.kr",
+        "srtimes.kr",
+        "ttlnews.com",
+        "thefirstmedia.net",
+        "ajunews.com",
+        "newslock.co.kr",
         "economist.co.kr",
         "핀포인트뉴스",
         "pinpointnews.co.kr",
         "hankyung.com",
         "fetv.co.kr",
-        "ttlnews.com",
-        "newsdream.kr",
         "tf.co.kr",
         "asiaa.co.kr",
-        "jasm.co.kr",
         "megaeconomy.co.kr",
         "joongangenews.com",
-        "mediaus.co.kr",
         "popcornnews.net",
-        "ziksir.com",
         "투데이e코노믹",
         "todayeconomic.com",
         "파이낸셜투데이",
         "ftoday.co.kr",
-        "서울경제TV",
-        "sentv.co.kr",
-        "metroseoul.co.kr",
         "whitepaper.co.kr",
-        "더페어",
-        "sateconomy.co.kr",
-        "e-science.co.kr",
-        "srtimes.kr",
         "뉴스로드",
         "newsroad.co.kr",
         "SR타임스",
         "newsis.com",
-        "hbnpress.com"
+        "hbnpress.com",
+        "뉴스락",
+        "newsian.co.kr",
+        "시장경제신문"
       ],
       "searchProviders": [
         "NAVER API HUB",
         "Google News RSS"
       ],
-      "duplicateCount": 39,
+      "duplicateCount": 43,
       "region": "국내"
     },
     {
