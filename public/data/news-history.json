@@ -1,17 +1,41 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-03T18:14:46+09:00",
+  "generatedAt": "2026-12-04T00:17:19+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2836,
+  "itemCount": 2839,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-03",
+  "latestPublishedAt": "2026-12-04",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "612ba3dc0f5f93bc",
+      "publishedAt": "2026-12-04",
+      "title": "갯벌 식생·바이오차, 배출권 거래제 감축량 산정 기준 마련",
+      "category": "상쇄·외부사업",
+      "summary": "국내 배출권 거래제의 감축량 산정 기준이 생겼다. 기준이 등록됐다고 개별 사업이 승인되거나 감축 실적이... 외부사업은 배출권 을 할당받은 기업의 배출시설 밖에서 온실가스를 줄이거나 흡수·제거하고, 인증받은...",
+      "source": "vegannews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=415835",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "vegannews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "bb61d5527689a2e6",
       "publishedAt": "2026-12-03",
@@ -298,9 +322,10 @@
         "온실가스 배출권"
       ],
       "section": "news",
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
-        "한국공공정책신문"
+        "한국공공정책신문",
+        "유스연합"
       ],
       "searchProviders": [
         "Google News RSS"
@@ -348,13 +373,15 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "e-platform.net",
+        "paxetv.com",
         "newsprime.co.kr",
         "thetracker.co.kr",
         "pinpointnews.co.kr",
         "hansbiz.co.kr",
         "newscj.com",
+        "thebigdata.co.kr",
         "businesskorea.co.kr",
+        "e-platform.net",
         "bizwork.co.kr",
         "dailian.co.kr",
         "the-biz.co.kr"
@@ -362,7 +389,7 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 10,
+      "duplicateCount": 12,
       "region": "국내"
     },
     {
@@ -505,12 +532,14 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
-        "news1.kr"
+        "news1.kr",
+        "뉴스1"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "region": "국내"
     },
@@ -879,6 +908,29 @@
       "region": "해외"
     },
     {
+      "id": "d726f1d88f541a14",
+      "publishedAt": "2026-12-03",
+      "title": "CCUS·CDR 실적 배출권 인정···외부사업 판 커진다",
+      "category": "상쇄·외부사업",
+      "summary": "CCUS·CDR 실적 배출권 인정···외부사업 판 커진다 ebiznews",
+      "source": "ebiznews",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTOGZ3TmpFVk5mbWF1S3ZCYzg1MS03R3JwdXdlSWtXX3ZMV2NSOFAxclJVSUtSc3hMaVg5cGJydVJiRktoSnVxaXJHT1pwaTgtbkRTZEx5UnlDQTI2eE1OZFl5MVp0OV9KY1RN?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "ebiznews"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "355cf2e032e6f4c8",
       "publishedAt": "2026-12-03",
       "title": "AI 전력 수요 급증…미국, 에너지 인허가 대수술 [ESG 뉴스 5]",
@@ -919,6 +971,29 @@
       ],
       "duplicateSources": [
         "pressman.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "c185cb9c94c75aff",
+      "publishedAt": "2026-12-03",
+      "title": "12월에 25도를 넘긴 제주, 우리는 기후변화 시대를 준비하고 있는가?",
+      "category": "제도",
+      "summary": "온실가스 감축에는 배출권 거래와 같은 경제적 수단이 작동하고 새로운 산업과 수익 창출의 기회가 생기기 때문에 이러한 경향이 더욱 강해지는 것 같다. 그런데 기후변화...",
+      "source": "breaknews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.breaknews.com/1256455",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "breaknews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -19596,8 +19671,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "기후에너지데이터뱅크",
         "에너지경제신문",
+        "기후에너지데이터뱅크",
         "ekn.kr"
       ],
       "searchProviders": [

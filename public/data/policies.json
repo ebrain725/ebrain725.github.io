@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-03T18:14:36+09:00",
+  "lastSync": "2026-12-04T00:17:12+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-03T18:14:36+09:00",
+    "generatedAt": "2026-12-04T00:17:12+09:00",
     "basisLatestDate": "2026-12-02",
     "basisCount": 10,
     "source": "fallback",
@@ -1049,6 +1049,30 @@
   ],
   "items": [
     {
+      "id": "612ba3dc0f5f93bc",
+      "publishedAt": "2026-12-04",
+      "title": "갯벌 식생·바이오차, 배출권 거래제 감축량 산정 기준 마련",
+      "category": "상쇄·외부사업",
+      "summary": "국내 배출권 거래제의 감축량 산정 기준이 생겼다. 기준이 등록됐다고 개별 사업이 승인되거나 감축 실적이... 외부사업은 배출권 을 할당받은 기업의 배출시설 밖에서 온실가스를 줄이거나 흡수·제거하고, 인증받은...",
+      "source": "vegannews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=415835",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "vegannews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "bb61d5527689a2e6",
       "publishedAt": "2026-12-03",
       "title": "현대글로비스, 국내 물류기업 첫 ‘ESG 우수기업’ 선정",
@@ -1334,9 +1358,10 @@
         "온실가스 배출권"
       ],
       "section": "news",
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
-        "한국공공정책신문"
+        "한국공공정책신문",
+        "유스연합"
       ],
       "searchProviders": [
         "Google News RSS"
@@ -1384,13 +1409,15 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "e-platform.net",
+        "paxetv.com",
         "newsprime.co.kr",
         "thetracker.co.kr",
         "pinpointnews.co.kr",
         "hansbiz.co.kr",
         "newscj.com",
+        "thebigdata.co.kr",
         "businesskorea.co.kr",
+        "e-platform.net",
         "bizwork.co.kr",
         "dailian.co.kr",
         "the-biz.co.kr"
@@ -1398,7 +1425,7 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 10,
+      "duplicateCount": 12,
       "region": "국내"
     },
     {
@@ -1541,12 +1568,14 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
-        "news1.kr"
+        "news1.kr",
+        "뉴스1"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "region": "국내"
     },
@@ -1915,6 +1944,29 @@
       "region": "해외"
     },
     {
+      "id": "d726f1d88f541a14",
+      "publishedAt": "2026-12-03",
+      "title": "CCUS·CDR 실적 배출권 인정···외부사업 판 커진다",
+      "category": "상쇄·외부사업",
+      "summary": "CCUS·CDR 실적 배출권 인정···외부사업 판 커진다 ebiznews",
+      "source": "ebiznews",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTOGZ3TmpFVk5mbWF1S3ZCYzg1MS03R3JwdXdlSWtXX3ZMV2NSOFAxclJVSUtSc3hMaVg5cGJydVJiRktoSnVxaXJHT1pwaTgtbkRTZEx5UnlDQTI2eE1OZFl5MVp0OV9KY1RN?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "ebiznews"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "355cf2e032e6f4c8",
       "publishedAt": "2026-12-03",
       "title": "AI 전력 수요 급증…미국, 에너지 인허가 대수술 [ESG 뉴스 5]",
@@ -1955,6 +2007,29 @@
       ],
       "duplicateSources": [
         "pressman.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "c185cb9c94c75aff",
+      "publishedAt": "2026-12-03",
+      "title": "12월에 25도를 넘긴 제주, 우리는 기후변화 시대를 준비하고 있는가?",
+      "category": "제도",
+      "summary": "온실가스 감축에는 배출권 거래와 같은 경제적 수단이 작동하고 새로운 산업과 수익 창출의 기회가 생기기 때문에 이러한 경향이 더욱 강해지는 것 같다. 그런데 기후변화...",
+      "source": "breaknews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.breaknews.com/1256455",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "breaknews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -21822,8 +21897,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "기후에너지데이터뱅크",
         "에너지경제신문",
+        "기후에너지데이터뱅크",
         "ekn.kr"
       ],
       "searchProviders": [
@@ -23132,7 +23207,7 @@
       "region": "해외"
     },
     {
-      "id": "c67b544ee0092c46",
+      "id": "d722d915d16e0a53",
       "publishedAt": "2026-11-11",
       "title": "「배출권선물 도입을 위한 배출권거래법령 마련 및 자본시장법 정합성 확보 연구」 입찰 공고",
       "category": "제도",
@@ -23140,7 +23215,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1906260",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1906260",
       "matchedKeywords": [
         "배출권"
       ],
@@ -93470,7 +93545,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "59c187c1846bd4fd",
+      "id": "1754468216cbfcf5",
       "publishedAt": "2025-11-26",
       "title": "배출권 거래 시장 참여자별 배출권 보유 한도 공고",
       "category": "제도",
@@ -93478,7 +93553,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1823160",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1823160",
       "matchedKeywords": [
         "시장참여자",
         "시장 참여자",
@@ -96594,7 +96669,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "0873155641698fe5",
+      "id": "08410269414fbf10",
       "publishedAt": "2025-09-26",
       "title": "제4차 계획기간 국가 배출권 할당계획(안) 설명회 개최 공고",
       "category": "제도",
@@ -96602,7 +96677,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1768870",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1768870",
       "matchedKeywords": [
         "할당계획",
         "할당대상업체",
@@ -97684,7 +97759,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "5cf0d1575746981f",
+      "id": "5f579d1e8fa62b44",
       "publishedAt": "2025-09-10",
       "title": "배출권거래법 위반에 따른 과태료 부과 고지서 공시송달",
       "category": "제도",
@@ -97692,7 +97767,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1764950",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1764950",
       "matchedKeywords": [
         "배출권",
         "온실가스 배출권"
@@ -98192,7 +98267,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "70ce79175ffcc841",
+      "id": "23bf824129393836",
       "publishedAt": "2025-08-29",
       "title": "제4차 계획기간 국가 배출권 할당계획(안) 및 제3차 계획기간 국가 배출권 할당계획 변경(안) 공청회 개최 공고(내용 추가)",
       "category": "제도",
@@ -98200,7 +98275,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1761570",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1761570",
       "matchedKeywords": [
         "할당계획",
         "배출허용총량",
@@ -304370,10 +304445,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-03T18:14:46+09:00",
-    "itemCount": 2836,
-    "archiveBefore": 2825,
-    "currentBefore": 2632,
+    "lastMergedAt": "2026-12-04T00:17:19+09:00",
+    "itemCount": 2839,
+    "archiveBefore": 2836,
+    "currentBefore": 2635,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
