@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-05T06:08:12+09:00",
+  "generatedAt": "2026-12-05T08:16:56+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2868,
+  "itemCount": 2869,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-05",
   "sourceCommitsScanned": 0,
@@ -29,6 +29,29 @@
       "duplicateCount": 1,
       "duplicateSources": [
         "edaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "583eb215416e947a",
+      "publishedAt": "2026-12-05",
+      "title": "[다음주 재정경제부 등 경제부처 일정]",
+      "category": "제도",
+      "summary": "'(12:00) ※국가데이터처, 겨울방학 실용·인공지능(AI) 통계교육 교사 연수(12:00) ※2026년 적극행정 우수공무원 및 우수부서 포상(14:00) ※국제 탄소시장 투자포럼 개최(14:00) ※공공기관 채용시험 부정행위...",
+      "source": "einfomax.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448167",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "einfomax.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
