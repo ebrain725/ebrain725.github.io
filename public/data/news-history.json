@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-04T13:14:57+09:00",
+  "generatedAt": "2026-12-04T15:15:40+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2851,
+  "itemCount": 2855,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-04",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,31 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "1ed13cb3f61c8379",
+      "publishedAt": "2026-12-04",
+      "title": "하나증권 \"데이터센터 전력망 투자 확대…변압기·ESS 관련주에 돈 몰리...",
+      "category": "유상경매",
+      "summary": "온실가스 배출권 시장도 관심을 둘 필요가 있다. KAU26 가격은 지난 3일 종가 기준 톤당 2만9400원으로 전주와 같은 수준을 유지했지만 연초 이후 상승률은 182.7%에 달했다. 배출권 경매가격이 기준 가격을 웃돌면...",
+      "source": "pinpointnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511209",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "pinpointnews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "5fa00e0088e48d50",
       "publishedAt": "2026-12-04",
@@ -34,6 +59,55 @@
       "searchProviders": [
         "Google News RSS"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "08e1470b441e6e50",
+      "publishedAt": "2026-12-04",
+      "title": "탄소 배출권 충당부채 60% 급증...HMM·현대글로비스, 친환경 선대 전환 ...",
+      "category": "제도",
+      "summary": "4일 금융감독원 전자공시시스템에 따르면 HMM과 현대글로비스의 올해 3분기 말 EU 탄소 배출권거래제 (EU ETS) 관련 충당부채는 총 774억9000만원으로 지난해 같은 기간(479억8900만원)보다 61.5% 증가했다. HMM의...",
+      "source": "joongangenews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568936",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "joongangenews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "f450045155128cf5",
+      "publishedAt": "2026-12-04",
+      "title": "최악 기후쇼크 땐 경제 '휘청'⋯한은 \"물가 1%p 뛰고 성장 2.5% 급락\"",
+      "category": "시장·가격",
+      "summary": "탄소 감축 규제 강화와 친환경 기술 개발 지연으로 탄소 배출권 가격이 2026년 톤당 37달러에서 2030년 183달러로 치솟는 전환 리스크가 현실화될 경우에도 실물경제 충격이 누적돼 2030년 기준 시나리오 대비 GDP는 1.8...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2656994",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -251,12 +325,14 @@
         "K-ETS"
       ],
       "duplicateSources": [
-        "ddaily.co.kr"
+        "ddaily.co.kr",
+        "widedaily.com",
+        "job-post.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -324,12 +400,13 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "ohmynews.com",
         "cstimes.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -469,12 +546,14 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "e-platform.net"
+        "e-platform.net",
+        "에너지플랫폼뉴스"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -501,7 +580,7 @@
         "NAVER API HUB",
         "Google News RSS"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -1202,6 +1281,29 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "b5725b7752d82505",
+      "publishedAt": "2026-12-03",
+      "title": "CCUS·탄소제거 기술, 배출권 시장 진입 길 열린다",
+      "category": "제도",
+      "summary": "CCUS·탄소제거 기술, 배출권 시장 진입 길 열린다 수소신문",
+      "source": "수소신문",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mZnQ5S3VlMjRxNGlUblh0Tlg1YVZBQUJ0V0hlNFhaRnIwa2V3dmlwSXZUaE9Od3hnR2JrQ2E2R1NaRUV4Y1JyYnRmcTFpaE5KdFExWlNfQVM0bTZIM1lPUzMzY0tsaHJTdUJIZk1sTWfSAXRBVV95cUxQdXBvY05kMzYtUXc5U0l5alRCLTR2Sjk2cEJXZUhyZDVLZGhOZndpb29rd1VGLTJjY2Q5dnpQNjZyUFc5RWJZcEpac2hpcEdFbXVLNFJMRjRkOU95Zm84QVhkaHM5N2ZVLXdXOEV5cXQtZkk5TA?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "수소신문"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
     },
     {
       "id": "d726f1d88f541a14",
@@ -2115,7 +2217,7 @@
         "배출권"
       ],
       "section": "news",
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
         "SDG뉴스"
       ],
@@ -2316,17 +2418,17 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
-        "https://www.2news.co.kr/",
-        "뉴시스",
         "newsis.com",
         "kyeonggi.com",
+        "https://www.2news.co.kr/",
+        "뉴시스",
         "투데이에너지",
         "todayenergy.kr",
         "경기일보"
       ],
       "searchProviders": [
-        "Google News RSS",
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "duplicateCount": 7,
       "region": "국내"
@@ -16280,18 +16382,18 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "냉동공조저널",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
+        "hansbiz.co.kr",
         "동아일보",
         "donga.com",
-        "hansbiz.co.kr",
         "포쓰저널",
         "4th.kr",
         "뉴스;트리",
         "newstree.kr",
-        "냉동공조저널",
         "파인드비",
         "ESG경제",
         "대한일보",
@@ -16837,9 +16939,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
-        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
+        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
