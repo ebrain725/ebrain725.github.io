@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-04T20:42:28+09:00",
+  "generatedAt": "2026-12-04T22:53:06+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 2867,
@@ -2711,17 +2711,17 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "newsis.com",
-        "kyeonggi.com",
         "https://www.2news.co.kr/",
         "뉴시스",
+        "newsis.com",
+        "kyeonggi.com",
         "투데이에너지",
         "todayenergy.kr",
         "경기일보"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 7,
       "region": "국내"
@@ -16676,7 +16676,6 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
-        "냉동공조저널",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
@@ -16688,6 +16687,7 @@
         "4th.kr",
         "뉴스;트리",
         "newstree.kr",
+        "냉동공조저널",
         "파인드비",
         "ESG경제",
         "대한일보",
@@ -17233,9 +17233,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
+        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
-        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -23392,8 +23392,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "디지털데일리",
         "smarttoday.co.kr",
+        "디지털데일리",
         "서울경제TV",
         "뉴시스",
         "wsobi.com",
