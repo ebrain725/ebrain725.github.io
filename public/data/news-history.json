@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-04T18:15:23+09:00",
+  "generatedAt": "2026-12-04T20:42:28+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2864,
+  "itemCount": 2867,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-04",
   "sourceCommitsScanned": 0,
@@ -207,6 +207,31 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 3,
+      "region": "국내"
+    },
+    {
+      "id": "7597145cc2874a89",
+      "publishedAt": "2026-12-04",
+      "title": "송옥주 의원, 한농연 우수 국감 의원 선정",
+      "category": "제도",
+      "summary": "탄소 배출권 거래 촉진 등을 촉구하고 대안을 도출하는 성과를 올렸다. 또한 외국의 농림축산업 탄소 배출권 정책 사례와 한국의 정책 방향에 대한 정책자료집을 발간하는 등 '농업인 맞춤 정책 국감'에 앞장섰다. 송 의원은...",
+      "source": "enewstoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501092",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "enewstoday.co.kr",
+        "shinailbo.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -453,6 +478,31 @@
       "region": "국내"
     },
     {
+      "id": "c7d02e585d6a82fd",
+      "publishedAt": "2026-12-04",
+      "title": "[온실가스 배출권] 12월 4일 KAU26, 350원 오른 2만9750원",
+      "category": "시장·가격",
+      "summary": "[온실가스 배출권] 12월 4일 KAU26, 350원 오른 2만9750원 데일리e뉴스",
+      "source": "데일리e뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fdTRBdFRqS1o0X0RIVzY2UXZvNVBadkYxbjJfd0FyZVhUM19qQTRYYlNWbmpIV2dSWUE3U3MxakprUEM4Q3hJVV9jMGRwVkRHVFpVamotV0huYVc3aVBXUWhYNVVGcWxKaXdIcE9VZw?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "데일리e뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "136566fbae2204f5",
       "publishedAt": "2026-12-04",
       "title": "[ETF 시황] 증시 급락에 ETF도 출렁…인버스 12% 상승·레버리지 14% 하락",
@@ -576,6 +626,29 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "b946988cd021912a",
+      "publishedAt": "2026-12-04",
+      "title": "EU ' 탄소 제거 및 탄소 농업' 탄소 크레딧 계약 규모 1.2억유로",
+      "category": "제도",
+      "summary": "사진=EU 집행위원회 공식 홈페이지 유럽연합(EU) 집행위원회가 주도해 설립한 자발적 탄소시장 이니셔티브인 '탄소 제거 및 탄소 농업 구매자 클럽(CRCF Buyers' Club)' 소속 기업들이 13개 CRCF 프로젝트를 통해...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17652",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "650db6c50327513c",
@@ -2062,13 +2135,14 @@
       ],
       "duplicateSources": [
         "기후에너지데이터뱅크",
+        "에너지경제신문",
         "ekn.kr"
       ],
       "searchProviders": [
         "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -2141,6 +2215,7 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
+        "매일경제 마켓",
         "연합뉴스",
         "yna.co.kr"
       ],
@@ -2148,7 +2223,7 @@
         "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -23317,8 +23392,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "smarttoday.co.kr",
         "디지털데일리",
+        "smarttoday.co.kr",
         "서울경제TV",
         "뉴시스",
         "wsobi.com",
