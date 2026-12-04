@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-04T15:15:40+09:00",
+  "generatedAt": "2026-12-04T18:15:23+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2855,
+  "itemCount": 2864,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-04",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,31 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "3756b57d22a18814",
+      "publishedAt": "2026-12-04",
+      "title": "해운 탄소세 해 넘긴다…해운·조선업계 셈법은 복잡",
+      "category": "제도",
+      "summary": "EU는 2024년부터 해운업을 배출권 거래제(ETS)에 포함해 역내 항해 배출량의 100%, 역내외를 오가는 항해 배출량의 50%를 규제 대상으로 삼고 있다. 2025년부터는 선박 연료의 온실가스 의 집약도를 2020년 대비 2030년 6%, 2035년...",
+      "source": "edaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03673606645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "edaily.co.kr",
+        "seoulfn.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "해외"
+    },
     {
       "id": "1ed13cb3f61c8379",
       "publishedAt": "2026-12-04",
@@ -185,6 +210,78 @@
       "region": "국내"
     },
     {
+      "id": "1cf197433ede6363",
+      "publishedAt": "2026-12-04",
+      "title": "송옥주 의원, 한농연 선정 '우수 국감 의원' 수상",
+      "category": "제도",
+      "summary": "소나무재선충병 대응을 위한 수종 전환과 동물학대 방지를 위한 애니멀폴리스 제도 도입, 바이오차 보급을 통한 탄소 배출권 거래 촉진 등 농림축산 분야의 다양한 현안도 다뤘다. 송 의원은 외국의 농림축산업 탄소 배출권 ...",
+      "source": "shinailbo.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091517",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "shinailbo.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "c15d21369b0b74e9",
+      "publishedAt": "2026-12-04",
+      "title": "비에스에코앤모어, 폐냉매 처리 첫 탄소 배출권 발행",
+      "category": "제도",
+      "summary": "탄소 배출권 발행으로 이어졌다. 냉매관리 및 온실가스 감축 전문 기후테크 기업 (주)비에스에코앤모어는... 탄소 배출권 발행 성과를 거뒀다고 12월 4일 밝혔다. 이번 성과는 2024년 1월 한 달간 수행한 냉매 회수·처리...",
+      "source": "todayenergy.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306534",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "todayenergy.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "9e0da4b9fbc7494d",
+      "publishedAt": "2026-12-04",
+      "title": "민주 송옥주, 한농연 '국감 우수 국회의원' 선정",
+      "category": "제도",
+      "summary": "탄소 배출권 거래 촉진 등을 촉구하고 대안을 내놨다. 농산물 유통과 농협 사업, 가축 질병, 산림까지 농해수위 소관 분야를 고르게 짚었다는 것이다. 외국의 농림축산업 탄소 배출권 정책 사례와 한국의 정책 방향을 담은...",
+      "source": "jeonmae.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319215",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "jeonmae.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "8946ff50ac338102",
       "publishedAt": "2026-12-04",
       "title": "널뛰던 탄소 배출권, 정부가 '가격 울타리' 친다",
@@ -208,6 +305,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "06ef90e802ba7921",
+      "publishedAt": "2026-12-04",
+      "title": "기후예산 규모 늘었다지만, 생태계 분야는 '역주행'",
+      "category": "제도",
+      "summary": "자체수입은 1조7717억 원(20.8%)이고, 이 가운데 배출권 매각대금은 8814억 원(10.4%)이다. 일반회계에서... 이어 \"기금 수입을 지속가능하게 하려면 배출권 유상할당을 높여야 한다\"고 덧붙였다. *기금 수입 구조와 이자...",
+      "source": "newspenguin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22531",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "newspenguin.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -285,6 +406,29 @@
       "region": "국내"
     },
     {
+      "id": "fd215a3347b13c90",
+      "publishedAt": "2026-12-04",
+      "title": "[현장] 신현송 \"기후리스크, 물가·금융안정 직결\"",
+      "category": "제도",
+      "summary": "탄소 감축 규제를 저 탄소 시장 선점의 기회로 활용할 필요성도 강조했다. 유종현 서울대학교 행정대학원 교수는 \"기후변화가 단기적인 충격을 계속 일으킨다면 결국 장기적이고 지속적인 충격\"이라며 \"지속적인...",
+      "source": "enewstoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500818",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "enewstoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "4107f5d935ead56a",
       "publishedAt": "2026-12-04",
       "title": "[윤영민 칼럼] 탄소에도 가격표가 붙었다",
@@ -309,6 +453,53 @@
       "region": "국내"
     },
     {
+      "id": "136566fbae2204f5",
+      "publishedAt": "2026-12-04",
+      "title": "[ETF 시황] 증시 급락에 ETF도 출렁…인버스 12% 상승·레버리지 14% 하락",
+      "category": "시장·가격",
+      "summary": "이 외에 양자컴퓨터(2.77%), 리쇼어링(1.08%), LLM(0.81%), 탄소 배출권 (0.70%) 테마가 강세를 보였다. K-휴머노이드로봇(-9.88%), 코스닥TOP10(-7.50%), MLCC(-7.27%), 코스닥(-7.20%), 코스닥150(-6.91%) 관련 ETF는 하락...",
+      "source": "newspim.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspim.com/news/view/20261204000989",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "newspim.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "764cb19b693d09c5",
+      "publishedAt": "2026-12-04",
+      "title": "[2026유망중소기업대상] ㈜나무플래닛, '제트카'로 탄소 감축… 탄소 데...",
+      "category": "제도",
+      "summary": "나무플래닛은 지난 5월 국회에서 열린 자발적 탄소시장 (VCM) 정책 포럼에서 제트카를 활용한 탄소 감축 실증 사례와 MCI 기반 탄소크레딧 발급 과정을 공개했다. 이후 '2026 서울 기후테크 컨퍼런스'와...",
+      "source": "newscj.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3454592",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "newscj.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "ad9457fdb0dba41b",
       "publishedAt": "2026-12-04",
       "title": "NH투자증권, 온실가스 배출량 12.5% 줄였다…기후대응 평가 2년 연속 최...",
@@ -327,12 +518,14 @@
       "duplicateSources": [
         "ddaily.co.kr",
         "widedaily.com",
-        "job-post.co.kr"
+        "job-post.co.kr",
+        "biztribune.co.kr",
+        "sateconomy.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 3,
+      "duplicateCount": 5,
       "region": "국내"
     },
     {
@@ -353,6 +546,30 @@
       ],
       "duplicateSources": [
         "job-post.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "bd9dd13f25fb1a76",
+      "publishedAt": "2026-12-04",
+      "title": "KTR 온실가스 감축 방법론, 국가 배출량 인증위 CCUS 최초 등록",
+      "category": "상쇄·외부사업",
+      "summary": "국가 배출권 거래제 외부사업 방법론으로 등록됐다. KTR은 지난 1일부터 이틀간 개최된 제72차 정부 배출량... 특히 이는 국가단위의 배출권 거래제에서 감축량으로 인정받을 수 있는 세계 첫 CCU 기술 기반 온실가스 감축...",
+      "source": "dailian.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dailian.co.kr/news/view/1723509/?sc=Naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "dailian.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -2415,7 +2632,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "온실가스 배출권"
+        "온실가스 배출권",
+        "배출권거래제"
       ],
       "duplicateSources": [
         "newsis.com",
@@ -5127,7 +5345,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "배출권거래제"
+        "배출권거래제",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "bizwnews.com"
