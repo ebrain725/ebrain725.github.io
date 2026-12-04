@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-04T08:17:04+09:00",
+  "generatedAt": "2026-12-04T10:21:58+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2841,
+  "itemCount": 2845,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-04",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,54 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "5fa00e0088e48d50",
+      "publishedAt": "2026-12-04",
+      "title": "탄소 포집·제거, 재생냉매 충전 등 배출권거래제 신규 방법론 7건 등록",
+      "category": "상쇄·외부사업",
+      "summary": "탄소 포집·제거, 재생냉매 충전 등 배출권거래제 신규 방법론 7건 등록 냉동공조저널",
+      "source": "냉동공조저널",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SaU5HbHVOYVNabVFSLW5BeEMtdUJqandveU1HanQ4MEttU3Z0dHlMXy1UVmV2WUt4VHd4LVlSZEdVU09LTW96aHFXT2ozckRfZjN6SFRzOGFobkRySHhkZ1FMVmw3dlJoZ0E?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "냉동공조저널"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "741e2ef7bd2e7ff1",
+      "publishedAt": "2026-12-04",
+      "title": "제이케이시냅스, 호주 하이칠 자연냉매 국내 독점 판매 계약",
+      "category": "제도",
+      "summary": "앞서 지난해 임시주주총회에서 친환경 냉매·가스 유통, 폐냉매 회수, 탄소 배출권 사업을 목적사업에 추가했다. 국내 판매를 위한 인허가 절차도 마쳤다. 한국가스안전공사 기술검토서를 취득하고 충북 진천군 고압가스...",
+      "source": "sentv.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612040050",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "sentv.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "8946ff50ac338102",
       "publishedAt": "2026-12-04",
@@ -61,6 +109,54 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "ba769e276d6d30dd",
+      "publishedAt": "2026-12-04",
+      "title": "韓 선대 가치 세계 7위로 두 계단 상승…中 조선 독주 속 '고부가'로 버...",
+      "category": "제도",
+      "summary": "조선 시장 에서는 중국의 압도적 우위가 이어졌지만, 한국은 액화천연가스(LNG)선 등 고부가 선종을... 보고서는 국제해사기구(IMO)의 탄소 규제 합의가 미뤄진 가운데 한국이 배출권거래제를 강화하는 등 각국이...",
+      "source": "einfomax.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448013",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "einfomax.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "650db6c50327513c",
+      "publishedAt": "2026-12-04",
+      "title": "2030년 237억 달러 LNG선 시장 , 발주 주기 따라 등락",
+      "category": "제도",
+      "summary": "세계 액화천연가스(LNG) 운반선 신조선 인도 시장 이 2030년 237억 달러(약 31조 2039억 원) 규모에 이를... 기존 선박 에너지효율지수(EEXI)와 탄소 집약도지수(CII), 유럽연합 배출권거래제(EU ETS), 유럽연합...",
+      "source": "g-enews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.g-enews.com/view.php?ud=20261204090508331fbbec65dfb_1",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "g-enews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "5c53fe258e757400",
