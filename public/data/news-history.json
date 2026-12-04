@@ -1,17 +1,40 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-04T22:53:06+09:00",
+  "generatedAt": "2026-12-05T06:08:12+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2867,
+  "itemCount": 2868,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-04",
+  "latestPublishedAt": "2026-12-05",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "62b68e7b585d78c5",
+      "publishedAt": "2026-12-05",
+      "title": "출생 반등, 인구 전망 바꿀까…ADB는 韓성장률 손볼까[재경부·기획처 주...",
+      "category": "제도",
+      "summary": "국제 탄소시장 투자포럼 개최 17:00 공공기관 채용시험 부정행위 대응조치 시행 ◇8일(화) 12:00 2024년 인구동태패널통계 결과 12:00 KDI 경제동향(2026.12) 15:00 제13회 KTB국제컨퍼런스 개최 16:00...",
+      "source": "edaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01230006645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "edaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
     {
       "id": "3756b57d22a18814",
       "publishedAt": "2026-12-04",
@@ -2711,17 +2734,17 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "https://www.2news.co.kr/",
-        "뉴시스",
         "newsis.com",
         "kyeonggi.com",
+        "https://www.2news.co.kr/",
+        "뉴시스",
         "투데이에너지",
         "todayenergy.kr",
         "경기일보"
       ],
       "searchProviders": [
-        "Google News RSS",
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "duplicateCount": 7,
       "region": "국내"
@@ -16676,6 +16699,7 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "냉동공조저널",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
@@ -16687,7 +16711,6 @@
         "4th.kr",
         "뉴스;트리",
         "newstree.kr",
-        "냉동공조저널",
         "파인드비",
         "ESG경제",
         "대한일보",
@@ -17233,9 +17256,9 @@
       "duplicateSources": [
         "마켓인",
         "edaily.co.kr",
-        "www.dt.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
+        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -23392,8 +23415,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "smarttoday.co.kr",
         "디지털데일리",
+        "smarttoday.co.kr",
         "서울경제TV",
         "뉴시스",
         "wsobi.com",
