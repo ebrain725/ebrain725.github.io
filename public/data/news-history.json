@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-05T17:19:59+09:00",
+  "generatedAt": "2026-12-05T18:17:03+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2869,
+  "itemCount": 2870,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-05",
   "sourceCommitsScanned": 0,
@@ -34,6 +34,30 @@
         "NAVER API HUB"
       ],
       "region": "국내"
+    },
+    {
+      "id": "a608934ec3b7cb39",
+      "publishedAt": "2026-12-05",
+      "title": "국제해운 첫 탄소요금 '넷제로 프레임워크' 채택 또 불발…2030년 이행 ...",
+      "category": "제도",
+      "summary": "2050년 탄소중립과 2030·2040년 중간 목표를 담은 IMO 온실가스 전략이 유효한 데다, 유럽연합(EU)의 해운 배출권 거래제(EU-ETS)도 올해 배출분부터 배출량의 100%에 해당하는 배출권 제출을 의무화했다. 이번 회의에서 한국...",
+      "source": "newsroad.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=68983",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "newsroad.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "583eb215416e947a",
@@ -16727,9 +16751,9 @@
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
+        "hansbiz.co.kr",
         "동아일보",
         "donga.com",
-        "hansbiz.co.kr",
         "포쓰저널",
         "4th.kr",
         "뉴스;트리",
@@ -23438,8 +23462,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "smarttoday.co.kr",
         "디지털데일리",
+        "smarttoday.co.kr",
         "서울경제TV",
         "뉴시스",
         "wsobi.com",
