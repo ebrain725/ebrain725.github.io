@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-06T17:04:21+09:00",
+  "generatedAt": "2026-12-06T18:14:55+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2884,
+  "itemCount": 2887,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-06",
   "sourceCommitsScanned": 0,
@@ -100,6 +100,30 @@
       ],
       "duplicateSources": [
         "inews24.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "b43d0250f10df684",
+      "publishedAt": "2026-12-06",
+      "title": "최태원의 '사회적 가치 보상 모델', 5644억 성과 창출…글로벌 무대로",
+      "category": "제도",
+      "summary": "탄소 배출권 처럼 검증된 사회적 성과도 시장에서 거래할 수 있도록 해 기업의 사회문제 해결 활동에 지속적인 투자 수요를 창출한다는 구상이다. 이를 위해 지난해 1월부터 올해 10월까지 세계경제포럼(WEF), 슈왑재단...",
+      "source": "consumernews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769843",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "consumernews.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -273,6 +297,57 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "a57cbd462caef022",
+      "publishedAt": "2026-12-06",
+      "title": "[기자수첩] 탄소를 줄이는 것보다 사는 게 싸다면",
+      "category": "상쇄·외부사업",
+      "summary": "호주는 연간 10만t 이상의 온실가스 를 배출하는 사업장을 대상으로 배출 허용 기준을 매년 4.9%씩 낮추는 세이프가드 메커니즘을 운영하고 있다. 기준을 초과한 사업장은 배출권 등을 확보해 이를 상쇄해야 한다. 문제는...",
+      "source": "metroseoul.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.metroseoul.co.kr/article/20261206500250",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "metroseoul.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "0a2d7fb2a41b459e",
+      "publishedAt": "2026-12-06",
+      "title": "SK 사회적가치연구원, 중국서 사회적 가치 측정·보상 모델 소개",
+      "category": "제도",
+      "summary": "37개 중국 국유기업의 사회적 가치 측정 체계 개발을 지원한 사례를 소개했다. 또한 검증된 사회적 성과를 탄소 배출권 처럼 경제적 자산으로 인정하고 거래하는 '거래 가능한 임팩트(Tradable Impact)' 개념을 제안했다.",
+      "source": "delighti.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126303",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "socialvalue.kr",
+        "news1.kr",
+        "delighti.co.kr",
+        "aitimes.kr",
+        "yna.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 5,
       "region": "국내"
     },
     {
@@ -23803,8 +23878,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "smarttoday.co.kr",
         "디지털데일리",
+        "smarttoday.co.kr",
         "서울경제TV",
         "뉴시스",
         "wsobi.com",
