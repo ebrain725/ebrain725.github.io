@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-06T15:15:29+09:00",
+  "generatedAt": "2026-12-06T17:04:21+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2878,
+  "itemCount": 2884,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-06",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,29 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "40ff1cbda60a6ba7",
+      "publishedAt": "2026-12-06",
+      "title": "탄소 포집·제거 기술 배출권 시장 진입…탄소중립 산업 전환 가속",
+      "category": "제도",
+      "summary": "탄소 포집·제거 기술 배출권 시장 진입…탄소중립 산업 전환 가속 SDG뉴스",
+      "source": "SDG뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxT0ZlVWNBdHM3d01SMS1iS1FMSW03QkhKb0NQVkRFSGxzS0VfdjVYN2hNaTJHSEdTSWlNUTY1MjBEejZPTFVsSVFuY0hrOWprRGtxSFgzZmVDZDU2eTY5Y0F0RlZoSGRF0gFrQVVfeXFMUDJuZWJjNVlHMHVzdVZUN3E5RVhHSVZEOUNnUllTak5zcmFaOEdWbGRSQXJGY2xwNndGZDhURGM4U2lJVHdPNzNSbVI0bWVmZkMtdUcwbXhZQjdxOUdwVkc2c09mWUJVd1VvUVU?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "SDG뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
     {
       "id": "d23f9b0a4d3515c4",
       "publishedAt": "2026-12-06",
@@ -124,7 +147,32 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "socialvalue.kr"
+        "socialvalue.kr",
+        "news1.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "feca9ae27524af7d",
+      "publishedAt": "2026-12-06",
+      "title": "최태원 '사회적 가치 보상' 실험 10년, 5644억 성과..해외로 확산 박차",
+      "category": "제도",
+      "summary": "연구원은 슈왑재단, 세계경제포럼 등과 함께 검증된 사회적 성과를 탄소 배출권 처럼 경제적 자산으로 인정하고 거래할 수 있는 방안도 연구 중이다. 나석권 사회적가치연구원 대표이사는 \"사회적 가치를 객관적으로...",
+      "source": "fnnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.fnnews.com/news/202612061518344490",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "fnnews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -157,6 +205,54 @@
       "region": "국내"
     },
     {
+      "id": "83ab583f69624e30",
+      "publishedAt": "2026-12-06",
+      "title": "사회적가치연구원, 중국서 SK 사회성과인센티브 10여년 운영 성과 발표",
+      "category": "제도",
+      "summary": "나 대표는 탄소 배출권 처럼 검증을 거친 사회적 성과에도 경제적 자산으로서의 가치를 부여하고 시장에서 거래할 수 있도록 하는 ‘거래 가능한 임팩트(Tradeable Impact)’ 구상도 제시했다. 사회적가치연구원은...",
+      "source": "seoultimes.news",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.seoultimes.news/news/article.html?no=2000103147",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "seoultimes.news"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "3206d9774b215e1d",
+      "publishedAt": "2026-12-06",
+      "title": "사회적가치 측정·보상 모델 'SPC' 10년 성과, 중국 베이징 글로벌 포럼...",
+      "category": "제도",
+      "summary": "이와 함께 검증된 사회적 성과를 탄소 배출권 처럼 시장에서 거래 가능한 경제적 자산으로 전환하는 '거래 가능한 임팩트(Tradeable Impact)' 개념을 제시했다. 사회적가치연구원은 그간 슈왑재단·WEF와 공동 발간한...",
+      "source": "popcornnews.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=142936",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "popcornnews.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "1291746116bd71e4",
       "publishedAt": "2026-12-06",
       "title": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 7일 ~ 12월 11일)",
@@ -177,6 +273,31 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "e8e36217346bd204",
+      "publishedAt": "2026-12-06",
+      "title": "LNG 대신 석탄 땐 한 해…‘탄소비용’ 쌓인다",
+      "category": "제도",
+      "summary": "할당량 가운데 일부는 처음부터 돈을 내고 사야 하는데 이를 ‘ 유상할당 ’이라고 한다. 올해 시작된 배출권거래제 4차 계획기간(2026~2030년)에는 발전 부문의 유상할당 비율이 10%에서 15%로 높아졌다. 전체...",
+      "source": "khan.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.khan.co.kr/article/202612061530001",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "khan.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -935,6 +1056,31 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "32b796a2301dc030",
+      "publishedAt": "2026-12-04",
+      "title": "12월 온실가스 배출권 285만톤 유상할당 입찰",
+      "category": "유상경매",
+      "summary": "12월 온실가스 배출권 285만톤 유상할당 입찰 인사이트에너지뉴스",
+      "source": "인사이트에너지뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sMmp2MUxXMElIQ0prazNZQXBmY0JlQVB0VDB3dmNFTVlsY3pQSjBkaDhlMU1lNGlTbkZlaTkxRk9OVWhlWDlJcXBGbGpEbFlhdjJwUVF2eGJVVkdPSEFValBlMzhVcWvSAWtBVV95cUxOcXhTMHlOOXo4c3pmLXFsakpyQnZxWk1NREVTb29jaGxkLXJ3WV9pZjJocGZKbFJLc2JkYVJndEpxRERxZ1F1OHBjWHFNcVVGVHFvRERzcndmZ1JlUncwaGMxYWtoUlhsVGVnaw?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "유상할당"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "인사이트에너지뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
     },
     {
       "id": "5c53fe258e757400",
@@ -23657,8 +23803,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "디지털데일리",
         "smarttoday.co.kr",
+        "디지털데일리",
         "서울경제TV",
         "뉴시스",
         "wsobi.com",
