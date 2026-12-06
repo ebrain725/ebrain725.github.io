@@ -1,17 +1,64 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-06T08:17:09+09:00",
+  "generatedAt": "2026-12-06T10:14:58+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2871,
+  "itemCount": 2873,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-05",
+  "latestPublishedAt": "2026-12-06",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "d23f9b0a4d3515c4",
+      "publishedAt": "2026-12-06",
+      "title": "친환경 선박은 선두, 도입은 꼴찌…'조선 강국' 대한민국의 착시[기후로...",
+      "category": "상쇄·외부사업",
+      "summary": "탄소 상쇄 이런 제도들을 하고 있었는데, 그거에 조금 더 늦게 해운업계는 움직인 거죠. 2023년에 그런 선박의... 그리고 사실 EU 같은 경우는 이게 배출권 거래제도를 통해서 자기들 영해로 들어오는, 그러니까 우리나라...",
+      "source": "nocutnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.nocutnews.co.kr/news/6617579?utm_source=naver&utm_medium=article&utm_campaign=20261206091023",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "nocutnews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "1291746116bd71e4",
+      "publishedAt": "2026-12-06",
+      "title": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 7일 ~ 12월 11일)",
+      "category": "제도",
+      "summary": "포상 △국제 탄소시장 투자포럼 개최 △공공기관 채용시험 부정행위 대응조치 시행 8일(화) △경제부총리 10:00 국무회의(청와대), 15:00 KTB 국제컨퍼런스(포시즌스 호텔) △재경부 2차관 OECD 고위급 투자위원회...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2657270",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
     {
       "id": "62b68e7b585d78c5",
       "publishedAt": "2026-12-05",
