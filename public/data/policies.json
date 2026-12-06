@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-06T18:14:50+09:00",
+  "lastSync": "2026-12-06T22:53:33+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-06T18:14:50+09:00",
+    "generatedAt": "2026-12-06T22:53:33+09:00",
     "basisLatestDate": "2026-12-02",
     "basisCount": 10,
     "source": "fallback",
@@ -1120,6 +1120,30 @@
       "region": "국내"
     },
     {
+      "id": "a2573f19cedfb920",
+      "publishedAt": "2026-12-06",
+      "title": "최태원의 사회성과 보상 실험…정부 정책으로 확대",
+      "category": "제도",
+      "summary": "베이징 행사에서는 탄소 배출권 처럼 검증된 사회적 성과에 경제적 가치를 부여해 거래하자는 구상도 제시됐다. 슈왑재단은 지난해 1월 성과기반 금융을 기업 경영에 적용하는 방안을, 같은 해 6월에는 사회적 성과를...",
+      "source": "4th.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.4th.kr/news/articleView.html?idxno=2123547",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "4th.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "5d55a0113eddecd0",
       "publishedAt": "2026-12-06",
       "title": "최태원의 '사회적 가치 보상 실험'…中 산업계에 소개",
@@ -1313,6 +1337,32 @@
       "region": "국내"
     },
     {
+      "id": "86d1389bc43ed5e0",
+      "publishedAt": "2026-12-06",
+      "title": "비싸진 LNG에 ‘석탄 의존’…탄소배출권 부채 3배로",
+      "category": "제도",
+      "summary": "할당량 가운데 일부는 처음부터 돈을 내고 사야 하는데 이를 ‘ 유상할당 ’이라고 한다. 올해 시작된 배출권거래제 4차 계획기간(2026~2030년)에는 발전 부문의 유상할당 비율이 10%에서 15%로 높아졌다. 발전공기업...",
+      "source": "khan.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.khan.co.kr/article/202612062029025",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "배출권거래제",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "khan.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
       "id": "1291746116bd71e4",
       "publishedAt": "2026-12-06",
       "title": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 7일 ~ 12월 11일)",
@@ -1376,6 +1426,7 @@
       "duplicateSources": [
         "socialvalue.kr",
         "news1.kr",
+        "worktoday.co.kr",
         "delighti.co.kr",
         "aitimes.kr",
         "yna.co.kr"
@@ -1383,7 +1434,7 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 5,
+      "duplicateCount": 6,
       "region": "국내"
     },
     {
@@ -1481,6 +1532,30 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "b04c20a57321cb70",
+      "publishedAt": "2026-12-05",
+      "title": "[포스코 트리플 코어-4] “철강은 여전히 제조업 핵심 소재, 사라지지 않...",
+      "category": "제도",
+      "summary": "철강산업은 국가 탄소 배출량의 상당 부분을 차지하기 때문에 대규모 설비 투자와 무탄소 전력 공급이 필요하지만, 관련 인프라는 아직 충분하지 않다”며, “여기에 탄소 배출권 비용과 원자재·인건비 상승까지...",
+      "source": "thebigdata.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612051409343903570d99e4c8_23",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "thebigdata.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "583eb215416e947a",
@@ -3850,8 +3925,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "기후에너지데이터뱅크",
         "에너지경제신문",
+        "기후에너지데이터뱅크",
         "ekn.kr"
       ],
       "searchProviders": [
@@ -305708,10 +305783,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-06T18:14:55+09:00",
-    "itemCount": 2887,
-    "archiveBefore": 2884,
-    "currentBefore": 2679,
+    "lastMergedAt": "2026-12-06T22:53:41+09:00",
+    "itemCount": 2890,
+    "archiveBefore": 2887,
+    "currentBefore": 2681,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
