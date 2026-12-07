@@ -1,17 +1,41 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-07T18:15:23+09:00",
+  "generatedAt": "2026-12-08T01:00:19+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2947,
+  "itemCount": 2952,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-07",
+  "latestPublishedAt": "2026-12-08",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "4164bb164fd2fc42",
+      "publishedAt": "2026-12-08",
+      "title": "사회적가치연구원, 중국 S-Summit서 한국형 사회적 가치 보상 모델 소개",
+      "category": "제도",
+      "summary": "아울러 검증된 사회적 성과가 탄소 배출권 처럼 경제적 자산으로 거래되는 '거래 가능한 임팩트(Tradeable Impact)' 개념을 제시했다. 연구원은 슈왑재단·WEF와 공동 발간한 보고서 시리즈를 통해 성과기반 금융의...",
+      "source": "lifein.news",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.lifein.news/news/articleView.html?idxno=20603",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "lifein.news"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "cdebc3a887251208",
       "publishedAt": "2026-12-07",
@@ -111,6 +135,30 @@
       "region": "국내"
     },
     {
+      "id": "b8dbc8da8b239f0e",
+      "publishedAt": "2026-12-07",
+      "title": "포스코이앤씨, 인니서 첫 해외 바이오가스 개발 추진…경제성 분석 착수",
+      "category": "제도",
+      "summary": "사업범위는 재무모델링 및 투자 경제성 분석, 현지 세무 검토, 온실가스 감축효과 및 탄소 배출권 활용 가능성 검토 등이다. 인도네시아는 팜유 생산 과정에서 발생하는 폐자원을 활용한 에너지 개발 잠재력이 큰 시장 ...",
+      "source": "goodkyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294273",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "goodkyung.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "157acdcabd3192fd",
       "publishedAt": "2026-12-07",
       "title": "코레일 부경본부, 지역사회공헌인정제 A+ 등급 획득",
@@ -126,12 +174,13 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
+        "newsgn.com",
         "gukjenews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -565,6 +614,7 @@
       "duplicateSources": [
         "newsis.com",
         "gukjenews.com",
+        "newstown.co.kr",
         "knnews.co.kr",
         "kpinews.kr",
         "newspim.com",
@@ -579,7 +629,7 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 12,
+      "duplicateCount": 13,
       "region": "국내"
     },
     {
@@ -968,6 +1018,31 @@
       "region": "국내"
     },
     {
+      "id": "33bd2e8ab8066ebb",
+      "publishedAt": "2026-12-07",
+      "title": "市, 기장군 140곳에 태양광·태양열·지열 깐다",
+      "category": "제도",
+      "summary": "이에 따른 온실가스 감축 효과는 연간 1561tCO2 규모다. 탄소 배출권 등록플랫폼 사업과 연계해 추가 수익창출도 기대된다. 이번 사업은 기장군 산업단지 입주기업의 전기요금 부담 완화와 RE100 이행 지원에도 도움이 될...",
+      "source": "fnnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.fnnews.com/news/202612071835465824",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "fnnews.com",
+        "m-economynews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 3,
+      "region": "국내"
+    },
+    {
       "id": "67f86c2e49eb9327",
       "publishedAt": "2026-12-07",
       "title": "“녹색 전환은 규제 아닌 자산”... 판교에서 싹 트는 기후테크 혁신 ‘...",
@@ -1013,6 +1088,31 @@
       ],
       "searchProviders": [
         "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "1573889f66c38dec",
+      "publishedAt": "2026-12-07",
+      "title": "[온실가스 배출권] 12월 7일 KAU26, 2만9750원 유지",
+      "category": "시장·가격",
+      "summary": "[온실가스 배출권] 12월 7일 KAU26, 2만9750원 유지 데일리e뉴스",
+      "source": "데일리e뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YZHFmZG5TQlZXZ0k2Yk1YUTFJM1JOcDhfLW1idk5UQmk5THlXa21uU1RvcnpMdUZsWU5wQ0U1c2JQSXZFWkx0ZWdnY1NmdHlNSmhCSko4VC0ycm0wTkNEb29ZYjFBWWQ1eWZNZUFOTQ?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "데일리e뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
       ],
       "region": "국내"
     },
@@ -1683,6 +1783,30 @@
       "duplicateCount": 1,
       "duplicateSources": [
         "기후에너지경제"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "14a2d2f90270c480",
+      "publishedAt": "2026-12-06",
+      "title": "[해설] CCUS·CDR 실적 배출권거래제 활용 길 열렸다...‘광물탄산화·바이오차·갯벌’ 새 문 열어",
+      "category": "제도",
+      "summary": "[해설] CCUS·CDR 실적 배출권거래제 활용 길 열렸다...‘광물탄산화·바이오차·갯벌’ 새 문 열어 산경e뉴스",
+      "source": "산경e뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxMzhBYnM5MGpSSGVXam1YWU1Fb25EZzY1Tmx6a2djTzFPdzdaQzNCYVc0VlVJZ2JYei1zOTdqZ3FCdTR0RXZ2amlsLS1tWktHbkJqZ3g4QTUzRFpCejBNaVMtRnliNEE?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "산경e뉴스"
       ],
       "searchProviders": [
         "Google News RSS"
@@ -4480,7 +4604,9 @@
       "url": "http://www.4th.kr/news/articleView.html?idxno=2123242",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "4th.kr"
