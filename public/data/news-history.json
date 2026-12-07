@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-07T17:51:41+09:00",
+  "generatedAt": "2026-12-07T18:15:23+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2945,
+  "itemCount": 2947,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-07",
   "sourceCommitsScanned": 0,
@@ -103,6 +103,30 @@
       ],
       "duplicateSources": [
         "gasnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "157acdcabd3192fd",
+      "publishedAt": "2026-12-07",
+      "title": "코레일 부경본부, 지역사회공헌인정제 A+ 등급 획득",
+      "category": "제도",
+      "summary": "부산경남본부는 대형 환경사고 예방을 위한 유류배관 이설과 개량, 노후조명 개선을 추진해 온실가스 배출권 약 53t을 절감했다. 또 한의·구강·안과검진, 건강상담, 심폐소생술, 우울선별검사, 고독사 예방 등 지역사회...",
+      "source": "gukjenews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3774868",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "gukjenews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -325,6 +349,35 @@
       ],
       "searchProviders": [
         "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "c0809ba4a24be47d",
+      "publishedAt": "2026-12-07",
+      "title": "재정경제부, 국제 탄소시장 투자포럼 개최…국내 기업 해외 진출 지원",
+      "category": "제도",
+      "summary": "재정경제부는 7일부터 8일까지 서울 글로벌지식협력단지(GKEDC)에서 '2026 국제 탄소시장 투자포럼'을 개최한다. 이번 포럼은 글로벌 고신뢰 탄소시장 (GVCM) 구축을 위한 국제협력을 강화하고 국내 기업의 해외 온실가스...",
+      "source": "newscammp.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newscammp.co.kr/news/articleView.html?idxno=7401",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 6,
+      "duplicateSources": [
+        "newscammp.co.kr",
+        "연합뉴스",
+        "dailian.co.kr",
+        "yna.co.kr",
+        "news1.kr",
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "region": "국내"
     },
@@ -1312,7 +1365,7 @@
         "배출권"
       ],
       "section": "news",
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
         "SDG뉴스"
       ],
@@ -2497,7 +2550,7 @@
       "id": "b946988cd021912a",
       "publishedAt": "2026-12-04",
       "title": "EU, 역내 탄소제거 프로젝트 본격 시동…1.2억유로 규모 CRCF 크레딧 선도...",
-      "category": "유상경매",
+      "category": "제도",
       "summary": "사진=EU 집행위원회 공식 홈페이지 유럽연합(EU) 집행위원회가 주도해 설립한 자발적 탄소시장 이니셔티브인 '탄소 제거 및 탄소 농업 구매자 클럽(CRCF Buyers' Club)' 소속 기업들이 13개 CRCF 프로젝트를 통해...",
       "source": "esgeconomy.com",
       "sourceType": "news",
