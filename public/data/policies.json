@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-08T17:28:41+09:00",
+  "lastSync": "2026-12-08T18:17:59+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-08T17:28:41+09:00",
+    "generatedAt": "2026-12-08T18:17:59+09:00",
     "basisLatestDate": "2026-12-02",
     "basisCount": 10,
     "source": "fallback",
@@ -1104,6 +1104,30 @@
       "region": "국내"
     },
     {
+      "id": "2a91f926265a23a6",
+      "publishedAt": "2026-12-08",
+      "title": "한투, 탄소 배출권 토큰증권 만든다",
+      "category": "제도",
+      "summary": "내년 2월 법률 시행에 맞춰 토큰증권 시장 선점에 속도 \"정형·비정형 모두 진출할 것\" 한국투자증권이 '모든... 비정형증권 분야에서는 탄소 배출권 사업과 연계한 투자계약증권 발행을 추진한다. 한국투자증권은 기존...",
+      "source": "mk.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.mk.co.kr/article/12229137",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "mk.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "22a615fd063085aa",
       "publishedAt": "2026-12-08",
       "title": "한국투자증권, MMF부터 탄소 배출권 사업까지 토큰증권화…분산원장 기반...",
@@ -1912,6 +1936,31 @@
       "region": "국내"
     },
     {
+      "id": "d4bd05c7b2983ab6",
+      "publishedAt": "2026-12-08",
+      "title": "[증권 NOW] 한국투자증권·KB증권·유진투자증권",
+      "category": "제도",
+      "summary": "■ 한국투자증권, 토큰증권 전 유형 발행 추진… 시장 선점 시동 한국투자증권이 내년 초 토큰증권 개화기를... 비정형증권 분야에서는 탄소 배출권 사업과 연계한 투자계약증권 발행을 추진한다. 한국투자증권이 기존...",
+      "source": "wikileaks-kr.org",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195982",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "wikileaks-kr.org",
+        "thevaluenews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
       "id": "ada0c4a3fd3ce32b",
       "publishedAt": "2026-12-08",
       "title": "[정책브리핑] 친환경농축산물·고효율에너지기자재 '녹색제품'에 편입",
@@ -2284,6 +2333,31 @@
       "region": "해외"
     },
     {
+      "id": "a440175a56840872",
+      "publishedAt": "2026-12-08",
+      "title": "2038년 무상할당 폐지…‘EU 배출권 거래제 ’ 전면 개편 ‘초읽기’",
+      "category": "제도",
+      "summary": "EU의회 상임위, 개편안 담은 법안 의결 본회의에서 통과되면 2028년부터 시행 오는 2038년 온실가스 배출권 무상할당을 폐지하는 유럽연합(EU) ‘ 배출권 거래제 ’ 개편안이 유럽의회 상임위원회를 통과하면서...",
+      "source": "newstree.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newstree.kr/article/view/ntr202612080008",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "newstree.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
       "id": "5f99b38d27516c00",
       "publishedAt": "2026-12-08",
       "title": "\"토큰증권 시장 선점\" 한투증권, 내년2월 토큰증권 전 유형상품 발행추진",
@@ -2329,6 +2403,7 @@
         "koreastocknews.com",
         "enewstoday.co.kr",
         "etnews.com",
+        "thebigdata.co.kr",
         "newspost.kr",
         "inthenews.co.kr",
         "newslock.co.kr",
@@ -2340,6 +2415,7 @@
         "kpenews.com",
         "paxetv.com",
         "newspim.com",
+        "digitalchosun.dizzo.com",
         "datanews.co.kr",
         "asiaa.co.kr",
         "wowtv.co.kr",
@@ -2349,6 +2425,7 @@
         "popcornnews.net",
         "lcnews.co.kr",
         "sentv.co.kr",
+        "thefirstmedia.net",
         "dt.co.kr",
         "smarttimes.co.kr",
         "ebn.co.kr",
@@ -2363,7 +2440,7 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 61,
+      "duplicateCount": 64,
       "region": "국내"
     },
     {
@@ -3046,8 +3123,8 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "gukjenews.com",
         "newstown.co.kr",
+        "gukjenews.com",
         "knnews.co.kr",
         "newsis.com",
         "kpinews.kr",
@@ -29569,8 +29646,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "smarttoday.co.kr",
         "디지털데일리",
+        "smarttoday.co.kr",
         "서울경제TV",
         "뉴시스",
         "wsobi.com",
@@ -308859,10 +308936,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-08T17:28:49+09:00",
-    "itemCount": 3003,
-    "archiveBefore": 2992,
-    "currentBefore": 2784,
+    "lastMergedAt": "2026-12-08T18:18:06+09:00",
+    "itemCount": 3006,
+    "archiveBefore": 3003,
+    "currentBefore": 2786,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
