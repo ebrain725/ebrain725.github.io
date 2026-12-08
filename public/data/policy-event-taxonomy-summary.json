@@ -202,7 +202,7 @@
     "motie_notice": 955,
     "motie_press": 1898,
     "notice": 445,
-    "press": 968
+    "press": 970
   },
   "previousSectionCounts": {
     "krx_notice": 316,
@@ -216,7 +216,7 @@
     "motie_notice": 0,
     "motie_press": 0,
     "notice": 0,
-    "press": 0
+    "press": 2
   },
   "scopeCounts": {
     "krx_notice": {
@@ -236,12 +236,12 @@
       "related": 216
     },
     "press": {
-      "direct": 444,
-      "related": 518
+      "direct": 445,
+      "related": 519
     }
   },
   "eventCounts": {
-    "재생에너지·RPS": 922,
+    "재생에너지·RPS": 923,
     "배출권·배출권거래제·ETS": 899,
     "원자력발전·원전": 828,
     "온실가스·배출량·명세서": 731,
@@ -253,16 +253,16 @@
     "할당계획·할당량": 200,
     "국제감축·외부사업·감축실적": 197,
     "폭염·한파·전력수요": 114,
-    "이행·정산·제출기한": 105,
+    "이행·정산·제출기한": 106,
     "낙찰가·응찰배수": 96,
     "수소발전·청정수소": 84,
-    "탄소국경조정·CBAM": 75,
+    "탄소국경조정·CBAM": 76,
     "석탄발전": 63,
     "전력수급기본계획·전원구성": 63,
     "증설·상업가동": 59,
     "전력시장·급전(포괄)": 55,
     "시장참여자 확대·시장조성": 51,
-    "RE100": 43,
+    "RE100": 44,
     "상쇄배출권·전환한도": 38,
     "화재·폭발·침수·가동중단": 34,
     "유상경매 물량·일정": 32,
@@ -402,12 +402,12 @@
       }
     },
     "press": {
-      "records": 968,
+      "records": 970,
       "earliest": "2015-01-08",
-      "latest": "2026-12-03",
+      "latest": "2026-12-07",
       "scopeCounts": {
-        "direct": 444,
-        "related": 518
+        "direct": 445,
+        "related": 519
       },
       "eventCounts": {
         "배출권·배출권거래제·ETS": 301,
@@ -415,13 +415,13 @@
         "탄소중립 선언·기본계획": 237,
         "할당계획·할당량": 119,
         "국제감축·외부사업·감축실적": 99,
-        "이행·정산·제출기한": 92,
-        "재생에너지·RPS": 56,
+        "이행·정산·제출기한": 93,
+        "재생에너지·RPS": 57,
         "시장안정화·MSR": 49,
         "원자력발전·원전": 47,
         "유상할당 비율": 43,
         "시장참여자 확대·시장조성": 37,
-        "탄소국경조정·CBAM": 28,
+        "탄소국경조정·CBAM": 29,
         "증설·상업가동": 24,
         "화재·폭발·침수·가동중단": 24,
         "폭염·한파·전력수요": 20,
@@ -432,8 +432,8 @@
         "석탄발전": 13,
         "이월·차입 한도": 12,
         "EU ETS·EUA": 11,
+        "RE100": 8,
         "수소발전·청정수소": 8,
-        "RE100": 7,
         "전력수급기본계획·전원구성": 3,
         "전력시장·급전(포괄)": 3,
         "제도 확정 지연·소송": 3,
@@ -448,14 +448,14 @@
     }
   },
   "validation": {
-    "officialItemCount": 4582,
-    "dashboardOfficialCount": 4582,
+    "officialItemCount": 4584,
+    "dashboardOfficialCount": 4584,
     "sectionCounts": {
       "krx_notice": 316,
       "motie_notice": 955,
       "motie_press": 1898,
       "notice": 445,
-      "press": 968
+      "press": 970
     },
     "scopeCounts": {
       "krx_notice": {
@@ -475,12 +475,12 @@
         "related": 216
       },
       "press": {
-        "direct": 444,
-        "related": 518
+        "direct": 445,
+        "related": 519
       }
     },
     "eventCounts": {
-      "재생에너지·RPS": 922,
+      "재생에너지·RPS": 923,
       "배출권·배출권거래제·ETS": 899,
       "원자력발전·원전": 828,
       "온실가스·배출량·명세서": 731,
@@ -492,16 +492,16 @@
       "할당계획·할당량": 200,
       "국제감축·외부사업·감축실적": 197,
       "폭염·한파·전력수요": 114,
-      "이행·정산·제출기한": 105,
+      "이행·정산·제출기한": 106,
       "낙찰가·응찰배수": 96,
       "수소발전·청정수소": 84,
-      "탄소국경조정·CBAM": 75,
+      "탄소국경조정·CBAM": 76,
       "석탄발전": 63,
       "전력수급기본계획·전원구성": 63,
       "증설·상업가동": 59,
       "전력시장·급전(포괄)": 55,
       "시장참여자 확대·시장조성": 51,
-      "RE100": 43,
+      "RE100": 44,
       "상쇄배출권·전환한도": 38,
       "화재·폭발·침수·가동중단": 34,
       "유상경매 물량·일정": 32,
@@ -520,7 +520,7 @@
       "대량 매도·보유물량 출회": 1
     },
     "duplicateKeys": 0,
-    "taxonomyMatchedItemCount": 4568,
+    "taxonomyMatchedItemCount": 4570,
     "retainedUnmatchedItemCount": 14,
     "retainedUnmatchedKeys": [
       "climate|1882780",
@@ -542,13 +542,13 @@
   },
   "lastRunDateKst": "2026-12-07",
   "lastRunSlot": "2026-12-07-AM",
-  "publicationVerifiedAt": "2026-12-08T10:30:52+09:00",
+  "publicationVerifiedAt": "2026-12-08T12:07:07+09:00",
   "policySource": {
     "file": "data/policies.json",
-    "sha256": "826997f1554b4f674645209a0e0a2680591c748dd7f7b137a0f79909fdf8da76",
+    "sha256": "ad1128b5dce7c35ae8985662926c5ab728d5fa4db2eb7336bc3364eb5411d904",
     "lastSync": "2026-12-08T10:21:29+09:00",
     "taxonomyVersion": "2026-09-11-v1-user-38-events",
-    "officialItemCount": 4582,
-    "latestOfficialPublishedAt": "2026-12-03"
+    "officialItemCount": 4584,
+    "latestOfficialPublishedAt": "2026-12-07"
   }
 }
