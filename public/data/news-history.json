@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-08T15:17:48+09:00",
+  "generatedAt": "2026-12-08T17:28:49+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2992,
+  "itemCount": 3003,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-08",
   "sourceCommitsScanned": 0,
@@ -184,6 +184,30 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "f9071e8ee628a061",
+      "publishedAt": "2026-12-08",
+      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 8일)",
+      "category": "제도",
+      "summary": "탄소 배출권 도 쪼개 투자…한투 “토큰증권 모든 유형 출시할 것”한국투자증권이 내년 2월 조각투자증권 제도 시행에 맞춰 탄소 배출권 관련 상품을 첫 조각투자 상품으로 출시할 계획이다. 전기 시내버스 전환...",
+      "source": "hankyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hankyung.com/article/202612087078i",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "hankyung.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "5cd68b9c28c89331",
@@ -402,6 +426,55 @@
       "region": "국내"
     },
     {
+      "id": "036e0f92ccb808a7",
+      "publishedAt": "2026-12-08",
+      "title": "대전시의회 복환위, 행감서 114건 개선 요구…복지·환경 현안 점검",
+      "category": "제도",
+      "summary": "환경 분야에서는 온실가스 감축 실적과 누적 배출량 간 차이를 지적하고, 배출권 구매에 따른 재정 부담 공개를 요구했다. 반복되는 산업단지 악취 민원에 대해서는 야간 감시와 위반업체 처분 강화 등 대책 마련을...",
+      "source": "newstnt.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=733027",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "chungnamilbo.co.kr",
+        "newstnt.com",
+        "newsworker.co.kr",
+        "ccdn.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 4,
+      "region": "국내"
+    },
+    {
+      "id": "0e360abb20018bdf",
+      "publishedAt": "2026-12-08",
+      "title": "대전시의회 복환위 ‘산단 악취·수의계약 관리·청년복지’ 집중 지적...",
+      "category": "제도",
+      "summary": "또 온실가스 감축목표 달성 실적과 실제 누적 배출량 간 격차를 지적하며, 배출권 구매에 따른 재정 부담 공개와 감축 로드맵 재점검을 주문했다. 장기 지연된 산단 완충저류시설의 조속한 완공과 트램 건설 연계 하수관로...",
+      "source": "cc.newdaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/08/2026120850255.html",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "cc.newdaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "f2e1330984852be1",
       "publishedAt": "2026-12-08",
       "title": "내년 2월 토큰증권 제도 시행...한투證, 1단계 전 유형 발행 추진",
@@ -444,6 +517,31 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 22,
+      "region": "국내"
+    },
+    {
+      "id": "e51377629e6411ff",
+      "publishedAt": "2026-12-08",
+      "title": "기업 탄소배출량 많으면 주가에 부정적 영향",
+      "category": "제도",
+      "summary": "이런 현상은 9~11월을 거쳐 탄소 배출권 거래제 대상 기업이 정부에 온실가스 배출량을 보고해야 하는... 배출권 거래제 기업이 탄소배출량을 공개하는 12월에는 회귀계수가 –0.022, t-통계량은 –4.31로 1%의 매우 높은...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17690",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -627,6 +725,29 @@
       "region": "해외"
     },
     {
+      "id": "7491eb46822d1aa8",
+      "publishedAt": "2026-12-08",
+      "title": "[특집] 탄소 감축도 국가 전략자원… 탄소 를 사는 나라, 파는 나라",
+      "category": "상쇄·외부사업",
+      "summary": "파리협정 제6조에 따른 국제 탄소시장 이 확대되면서 해외 감축실적을 확보하려는 국가와 상대적으로 저렴한 비용으로 온실가스를 감축할 수 있는 국가 사이에 새로운 경제적 협력과 경쟁 구도가 형성되고 있다....",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17653",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "a7a279c02391bf3d",
       "publishedAt": "2026-12-08",
       "title": "[초격차 기업가] ⑤ 최종현 (下) 300만 그루를 심은 아버지···아들은 ...",
@@ -700,6 +821,30 @@
       "region": "국내"
     },
     {
+      "id": "d5543da76c8f5716",
+      "publishedAt": "2026-12-08",
+      "title": "[증권UP+] 증권·가상자산업계, 토큰증권부터 AI 상담까지 디지털 사업 ...",
+      "category": "상쇄·외부사업",
+      "summary": "양자컴퓨팅 기술 발전에 따른 가상자산 보안 위험과 시장 변동성에 대한 분석도 이어지고 있다.... 특히 전기 시내버스 전환 사업에서 발생하는 온실가스 감축실적을 매각해 수익을 배분하는 탄소 배출권 관련...",
+      "source": "smartbizn.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161850",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "smartbizn.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "ada0c4a3fd3ce32b",
       "publishedAt": "2026-12-08",
       "title": "[정책브리핑] 친환경농축산물·고효율에너지기자재 '녹색제품'에 편입",
@@ -745,6 +890,31 @@
       "searchProviders": [
         "Google News RSS"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "5bcbbb9235b36995",
+      "publishedAt": "2026-12-08",
+      "title": "[세아베스틸지주 리스크] 중대재해 사법 부담… 해외 생산거점 운영 변...",
+      "category": "제도",
+      "summary": "세아베스틸은 지난해 12월 29일 온실가스 배출권 거래제 제4차 계획기간에 적용되는 배출권 할당량을 통보받았다. 올해 3월 30일 지난해 온실가스 배출량 명세서를 제출했으며 5월 31일 확정 통보를 받았다....",
+      "source": "newsclaim.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085924",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "newsclaim.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -819,6 +989,30 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "d0abd0d643351f75",
+      "publishedAt": "2026-12-08",
+      "title": "[KG스틸 리스크] 日 도금강판 관세 38% 발효… 중고차 사업 확장",
+      "category": "상쇄·외부사업",
+      "summary": "상계관세는 수출국에서 제공한 보조금 등에 따른 수입국 산업의 피해를 상쇄 하기 위해 해당 제품에... 미국 상무부는 과거 세 차례 출자전환에 따른 보조금 혜택을 인정했으며 한국의 배출권 거래제에 따른 배출권 ...",
+      "source": "newsclaim.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085957",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "newsclaim.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "59e3b223000e5a3c",
@@ -918,6 +1112,30 @@
       "region": "국내"
     },
     {
+      "id": "340336b78df2eff9",
+      "publishedAt": "2026-12-08",
+      "title": "OECD 가입 30년…“규제·노동 개혁 지속해야”",
+      "category": "시장·가격",
+      "summary": "저출생 대응은 보육 확대에서 육아휴직 공공재원 확대로, 환경은 환경세·대기오염 관리에서 배출권 거래제·탄소가격으로 전환됐다. 핵심권고 기준으로 보면 금융·기업 구조조정 권고는 2010년대 이후 줄었고...",
+      "source": "biz.heraldcorp.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://biz.heraldcorp.com/article/10962460?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "biz.heraldcorp.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "197f52b3cb0228f1",
       "publishedAt": "2026-12-08",
       "title": "OECD 가입 30년, 1인당 GDP 2.6배 증가 ... 출산율은 절반 이하로 최저",
@@ -933,11 +1151,12 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "newstree.kr",
+        "worktoday.co.kr",
+        "ajunews.com",
         "e-platform.net",
+        "newstree.kr",
         "efnews.co.kr",
-        "biz.heraldcorp.com",
-        "ajunews.com"
+        "biz.heraldcorp.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1015,31 +1234,40 @@
       "duplicateSources": [
         "biz.chosun.com",
         "news1.kr",
+        "kfenews.co.kr",
         "cstimes.com",
         "yna.co.kr",
         "nocutnews.co.kr",
         "smarttoday.co.kr",
+        "apnews.kr",
         "weekly.hankooki.com",
         "mt.co.kr",
+        "edaily.co.kr",
         "fnnews.com",
         "sedaily.com",
         "redian.org",
+        "einfomax.co.kr",
+        "cnbizm.com",
         "tf.co.kr",
         "econovill.com",
         "newsdream.kr",
         "ziksir.com",
+        "mediapen.com",
         "biz.heraldcorp.com",
         "biz.sbs.co.kr",
-        "einfomax.co.kr",
+        "sidae.com",
         "digitaltoday.co.kr",
+        "pinpointnews.co.kr",
+        "lkp.news",
         "koreastocknews.com",
         "enewstoday.co.kr",
         "etnews.com",
         "newspost.kr",
         "inthenews.co.kr",
+        "newslock.co.kr",
         "g-enews.com",
         "fetv.co.kr",
-        "newslock.co.kr",
+        "greenpostkorea.co.kr",
         "srtimes.kr",
         "ftoday.co.kr",
         "kpenews.com",
@@ -1049,6 +1277,7 @@
         "asiaa.co.kr",
         "wowtv.co.kr",
         "daily.hankooki.com",
+        "whitepaper.co.kr",
         "newsmap.co.kr",
         "popcornnews.net",
         "lcnews.co.kr",
@@ -1056,6 +1285,7 @@
         "dt.co.kr",
         "smarttimes.co.kr",
         "ebn.co.kr",
+        "etoday.co.kr",
         "pointe.co.kr",
         "view.asiae.co.kr",
         "m-i.kr",
@@ -1066,7 +1296,7 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 50,
+      "duplicateCount": 61,
       "region": "국내"
     },
     {
@@ -1655,6 +1885,30 @@
       "region": "국내"
     },
     {
+      "id": "ca171e55605b58f7",
+      "publishedAt": "2026-12-07",
+      "title": "사회적가치연구원, 中 S-Summit서 최태원표 '사회적 가치 보상 모델' 공...",
+      "category": "제도",
+      "summary": "아울러 사회적 성과를 탄소배출권 처럼 검증 가능한 경제적 자산으로 인정하고 시장에서 거래할 수 있도록 하는 '거래 가능한 임팩트(Tradeable Impact)' 구상도 제시했다. 연구원은 이번 행사를 계기로 슈왑재단과...",
+      "source": "redian.org",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.redian.org/news/articleView.html?idxno=257782",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "redian.org"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "772021432615237f",
       "publishedAt": "2026-12-07",
       "title": "부산시, 기장군 주택·건물에 태양광·지열 보급…'재생에너지' 공모 선...",
@@ -1737,6 +1991,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "628412b574c08d10",
+      "publishedAt": "2026-12-07",
+      "title": "부산 기장산단에 1387㎾규모 태양광 설비 보급",
+      "category": "제도",
+      "summary": "탄소배출권 등록플랫폼 사업과 연계해 추가 수익도 기대하고 있다. 시는 기장군 산업단지 입주기업 8곳에 총 1387㎾ 규모의 태양광 설비도 보급할 계획이다. 이를 통해 연간 3억540만원가량의 전기요금을 절감할...",
+      "source": "biz.heraldcorp.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://biz.heraldcorp.com/article/10961229?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "biz.heraldcorp.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -2498,7 +2776,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "탄소배출권"
+        "탄소배출권",
+        "배출권거래제"
       ],
       "duplicateSources": [
         "mtn.co.kr"
@@ -5869,7 +6148,8 @@
       "matchedKeywords": [
         "배출권",
         "온실가스 배출권",
-        "배출권거래제"
+        "배출권거래제",
+        "유상할당"
       ],
       "duplicateSources": [
         "newsis.com",
