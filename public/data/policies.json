@@ -2422,6 +2422,52 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
+      "id": "motie_press-ATCL3f49a5a8c-172508",
+      "sourceId": "172508",
+      "sourceBoard": "ATCL3f49a5a8c",
+      "sourceBoardKey": "press_release",
+      "boardCategory": "보도·참고자료",
+      "title": "내년부터 유럽연합 탄소국경조정제도 비용 부담… 정부, 기업지원 위해 제14차 합동 설명회 개최",
+      "summary": "기후경제통상과 담당 · 보도자료입니다. 원문에서 세부 내용을 확인하세요.",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172508/view",
+      "publishedAt": "2026-12-07",
+      "source": "산업부 보도자료",
+      "sourceType": "official",
+      "section": "motie_press",
+      "category": "보도자료",
+      "department": "기후경제통상과",
+      "matchedKeywords": [
+        "탄소국경조정",
+        "탄소국경조정제도"
+      ],
+      "matchedFields": [
+        "title"
+      ],
+      "eventMatches": [
+        {
+          "id": "cbam",
+          "label": "탄소국경조정·CBAM",
+          "scope": "related",
+          "matchedTerms": [
+            "탄소국경조정",
+            "탄소국경조정제도"
+          ],
+          "matchedFields": [
+            "title"
+          ]
+        }
+      ],
+      "eventIds": [
+        "cbam"
+      ],
+      "eventTypes": [
+        "탄소국경조정·CBAM"
+      ],
+      "eventPrimary": "탄소국경조정·CBAM",
+      "keywordScope": "related",
+      "taxonomyVersion": "2026-09-11-v1-user-38-events"
+    },
+    {
       "id": "70d5c08a73536cee",
       "publishedAt": "2026-12-07",
       "title": "내년 2월 EU 탄소국경세 인증서 구매 시작…정부, CBAM 합동 설명회",
@@ -307899,12 +307945,12 @@
     "configFile": "config/policy_event_taxonomy.json",
     "summaryFile": "data/policy-event-taxonomy-summary.json",
     "eventCount": 38,
-    "officialItemCount": 4584,
-    "taxonomyMatchedItemCount": 4570,
+    "officialItemCount": 4585,
+    "taxonomyMatchedItemCount": 4571,
     "retainedUnmatchedItemCount": 14,
     "scopeCounts": {
       "direct": 1077,
-      "related": 3493
+      "related": 3494
     },
     "eventCounts": {
       "재생에너지·RPS": 923,
@@ -307922,7 +307968,7 @@
       "이행·정산·제출기한": 106,
       "낙찰가·응찰배수": 96,
       "수소발전·청정수소": 84,
-      "탄소국경조정·CBAM": 76,
+      "탄소국경조정·CBAM": 77,
       "석탄발전": 63,
       "전력수급기본계획·전원구성": 63,
       "증설·상업가동": 59,
@@ -307972,5 +308018,80 @@
       "notice": "기후부 공지사항",
       "krx_notice": "한국거래소 공지사항"
     }
+  },
+  "motieOfficialHistory": {
+    "file": "data/motie-policy-history.json",
+    "schemaVersion": "2.0",
+    "requestedStartDate": "2015-01-01",
+    "generatedAt": "2026-12-08T12:48:09+09:00",
+    "coverage": {
+      "motie_notice": {
+        "label": "산업부 공지사항",
+        "records": 955,
+        "earliest": "2015-01-06",
+        "latest": "2026-10-28",
+        "byBoardCategory": {
+          "고시": 234,
+          "공고": 423,
+          "공지사항": 2,
+          "사업공고": 206,
+          "입법예고": 25,
+          "행정예고": 65
+        }
+      },
+      "motie_press": {
+        "label": "산업부 보도자료",
+        "records": 1899,
+        "earliest": "2016-01-19",
+        "latest": "2026-12-07",
+        "byBoardCategory": {
+          "보도·참고자료": 1377,
+          "보도설명자료": 522
+        }
+      }
+    },
+    "itemCount": 2854,
+    "sourceBoards": [
+      {
+        "key": "press_release",
+        "category": "보도·참고자료",
+        "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c"
+      },
+      {
+        "key": "press_explanation",
+        "category": "보도설명자료",
+        "url": "https://www.motir.go.kr/kor/article/ATCLe0854704d"
+      },
+      {
+        "key": "notice",
+        "category": "공지사항",
+        "url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de"
+      },
+      {
+        "key": "business_notice",
+        "category": "사업공고",
+        "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625"
+      },
+      {
+        "key": "legislation_notice",
+        "category": "입법예고",
+        "url": "https://www.motir.go.kr/kor/article/ATCLa1cb24c71"
+      },
+      {
+        "key": "administrative_notice",
+        "category": "행정예고",
+        "url": "https://www.motir.go.kr/kor/article/ATCLa6723dc7b"
+      },
+      {
+        "key": "public_notice",
+        "category": "고시",
+        "url": "https://www.motir.go.kr/kor/article/ATCL0c554f816"
+      },
+      {
+        "key": "announcement",
+        "category": "공고",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b"
+      }
+    ]
   }
 }

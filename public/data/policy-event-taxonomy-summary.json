@@ -200,7 +200,7 @@
   "sectionCounts": {
     "krx_notice": 316,
     "motie_notice": 955,
-    "motie_press": 1898,
+    "motie_press": 1899,
     "notice": 445,
     "press": 970
   },
@@ -214,7 +214,7 @@
   "addedCounts": {
     "krx_notice": 0,
     "motie_notice": 0,
-    "motie_press": 0,
+    "motie_press": 1,
     "notice": 0,
     "press": 2
   },
@@ -229,7 +229,7 @@
     },
     "motie_press": {
       "direct": 28,
-      "related": 1868
+      "related": 1869
     },
     "notice": {
       "direct": 223,
@@ -256,7 +256,7 @@
     "이행·정산·제출기한": 106,
     "낙찰가·응찰배수": 96,
     "수소발전·청정수소": 84,
-    "탄소국경조정·CBAM": 76,
+    "탄소국경조정·CBAM": 77,
     "석탄발전": 63,
     "전력수급기본계획·전원구성": 63,
     "증설·상업가동": 59,
@@ -330,12 +330,12 @@
       }
     },
     "motie_press": {
-      "records": 1898,
+      "records": 1899,
       "earliest": "2016-01-19",
-      "latest": "2026-11-27",
+      "latest": "2026-12-07",
       "scopeCounts": {
         "direct": 28,
-        "related": 1868
+        "related": 1869
       },
       "eventCounts": {
         "원자력발전·원전": 682,
@@ -347,7 +347,7 @@
         "전력시장·급전(포괄)": 52,
         "석탄발전": 50,
         "수소발전·청정수소": 46,
-        "탄소국경조정·CBAM": 45,
+        "탄소국경조정·CBAM": 46,
         "전력수급기본계획·전원구성": 36,
         "RE100": 32,
         "증설·상업가동": 27,
@@ -448,12 +448,12 @@
     }
   },
   "validation": {
-    "officialItemCount": 4584,
-    "dashboardOfficialCount": 4584,
+    "officialItemCount": 4585,
+    "dashboardOfficialCount": 4585,
     "sectionCounts": {
       "krx_notice": 316,
       "motie_notice": 955,
-      "motie_press": 1898,
+      "motie_press": 1899,
       "notice": 445,
       "press": 970
     },
@@ -468,7 +468,7 @@
       },
       "motie_press": {
         "direct": 28,
-        "related": 1868
+        "related": 1869
       },
       "notice": {
         "direct": 223,
@@ -495,7 +495,7 @@
       "이행·정산·제출기한": 106,
       "낙찰가·응찰배수": 96,
       "수소발전·청정수소": 84,
-      "탄소국경조정·CBAM": 76,
+      "탄소국경조정·CBAM": 77,
       "석탄발전": 63,
       "전력수급기본계획·전원구성": 63,
       "증설·상업가동": 59,
@@ -520,7 +520,7 @@
       "대량 매도·보유물량 출회": 1
     },
     "duplicateKeys": 0,
-    "taxonomyMatchedItemCount": 4570,
+    "taxonomyMatchedItemCount": 4571,
     "retainedUnmatchedItemCount": 14,
     "retainedUnmatchedKeys": [
       "climate|1882780",
@@ -542,13 +542,13 @@
   },
   "lastRunDateKst": "2026-12-07",
   "lastRunSlot": "2026-12-07-AM",
-  "publicationVerifiedAt": "2026-12-08T12:07:07+09:00",
+  "publicationVerifiedAt": "2026-12-08T12:49:01+09:00",
   "policySource": {
     "file": "data/policies.json",
-    "sha256": "ad1128b5dce7c35ae8985662926c5ab728d5fa4db2eb7336bc3364eb5411d904",
+    "sha256": "4bf1b6f885fc3f16e9086d40138110e154e6d3d22d3031c11ae83af02851289d",
     "lastSync": "2026-12-08T10:21:29+09:00",
     "taxonomyVersion": "2026-09-11-v1-user-38-events",
-    "officialItemCount": 4584,
+    "officialItemCount": 4585,
     "latestOfficialPublishedAt": "2026-12-07"
   }
 }
