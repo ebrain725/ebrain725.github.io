@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-08T08:29:11+09:00",
+  "generatedAt": "2026-12-08T10:21:37+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2957,
+  "itemCount": 2969,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-08",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,30 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "1a0090598b424f76",
+      "publishedAt": "2026-12-08",
+      "title": "한투증권, 전기버스 탄소 배출권 연계 투자계약증권 추진",
+      "category": "상쇄·외부사업",
+      "summary": "비정형증권으로는 탄소 배출권 사업과 연계한 투자계약증권 발행을 추진한다. 전기 시내버스 전환 사업에서 나오는 온실가스 감축실적을 팔아 얻는 수익과 연계한 상품이다. 한국투자증권은 기존 탄소 배출권 사업 경험을...",
+      "source": "joongangenews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569611",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "joongangenews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "8c38da70fd962fd7",
       "publishedAt": "2026-12-08",
@@ -35,6 +59,33 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "e4d87f06b1ba55a3",
+      "publishedAt": "2026-12-08",
+      "title": "탄소배출권도 쪼개 투자…한투 \"토큰증권 모든 유형 출시할 것\"",
+      "category": "제도",
+      "summary": "한투는 국내 증권사 중 처음으로 탄소배출권 전담 조직인 '카본솔루션부'를 만들고 국내 온실가스 배출권 거래제( K-ETS )와 자발적 탄소기장에 진출한 바 있다. 증권사 최초로 K-ETS 시장조성자로 선정됐고, 해외에선...",
+      "source": "hankyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hankyung.com/article/202612085705i",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "배출권거래제",
+        "온실가스 배출권",
+        "K-ETS"
+      ],
+      "duplicateSources": [
+        "hankyung.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "1494fc3160522c7a",
@@ -83,6 +134,54 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "5cd68b9c28c89331",
+      "publishedAt": "2026-12-08",
+      "title": "실적 부진에도 유임된 이보룡 현대제철 사장, 본업 반등·미국 투자 이중...",
+      "category": "제도",
+      "summary": "인상의 시장 수용과 제3국산 열연 수입 증가 여부가 회복 폭의 변수가 될 수 있다”고 밝혔다. 반면 철근... 김소정 유진투자증권 연구원은 내년 제4차 배출권거래제에 따른 탄소 감축 부담으로 대형 철강사들의...",
+      "source": "ilyo.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://ilyo.co.kr/?ac=article_view&entry_id=513961",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "ilyo.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "c873499a6db14ee0",
+      "publishedAt": "2026-12-08",
+      "title": "산업단지 8곳 태양광 1387㎾…기장군서 부산시 RE100 지원",
+      "category": "제도",
+      "summary": "부산시는 연간 339만9459㎾h의 에너지를 생산하고 화석에너지 737석유환산톤(toe)을 대체해 온실가스 배출을 1561tCO₂ 줄일 것으로 내다봤다. 탄소 배출권 등록플랫폼과 연계한 추가 수익도 추진한다. 산업단지 기업...",
+      "source": "ziksir.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=156112",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "ziksir.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "4164bb164fd2fc42",
@@ -134,6 +233,75 @@
       "region": "국내"
     },
     {
+      "id": "f2e1330984852be1",
+      "publishedAt": "2026-12-08",
+      "title": "내년 2월 토큰증권 제도 시행...한투證, 1단계 전 유형 발행 추진",
+      "category": "제도",
+      "summary": "매일일보 = 한민석 기자 | 한국금융지주(071050) 자회사 한국투자증권이 토큰증권 시장 선점에 나선다. 8일... 비정형증권에서는 탄소 배출권 사업과 연계한 투자계약증권 발행을 추진한다. 전기 시내버스 전환 사업에서...",
+      "source": "m-i.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2028290",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "news1.kr",
+        "yna.co.kr",
+        "sedaily.com",
+        "redian.org",
+        "biz.heraldcorp.com",
+        "digitaltoday.co.kr",
+        "etnews.com",
+        "newspost.kr",
+        "g-enews.com",
+        "srtimes.kr",
+        "kpenews.com",
+        "paxetv.com",
+        "datanews.co.kr",
+        "asiaa.co.kr",
+        "daily.hankooki.com",
+        "newsmap.co.kr",
+        "popcornnews.net",
+        "sentv.co.kr",
+        "pointe.co.kr",
+        "view.asiae.co.kr",
+        "m-i.kr",
+        "businessplus.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 22,
+      "region": "국내"
+    },
+    {
+      "id": "aa109267c682b12b",
+      "publishedAt": "2026-12-08",
+      "title": "관세 넘어 탄소·인권까지…수출기업 공급망 관리 비상",
+      "category": "시장·가격",
+      "summary": "인증서 가격은 EU 배출권 거래제(ETS) 가격에 연동된다. 올해 수입분에는 분기 평균가격이 적용되며 1분기 가격은 이산화탄소 1톤당 75.36유로로 책정됐다. EU 역내 기업에 대한 배출권 무상할당이 2034년까지 단계적으로...",
+      "source": "hansbiz.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891465",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "hansbiz.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
       "id": "8fbda973cf1d50eb",
       "publishedAt": "2026-12-08",
       "title": "韓 OECD 가입 30년…소득 2.6배 증가했지만 규제·노동개혁은 숙제",
@@ -156,6 +324,153 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "1a13c7359326ce42",
+      "publishedAt": "2026-12-08",
+      "title": "[해외브리핑] UN 물 안보 회의 개최…국제사회 수자원 위기 대응 논의",
+      "category": "제도",
+      "summary": "배출권 거래제(ETS) 수익을 재투자해 탈탄소 전환 관련 프로젝트를 지원하고, EU의 2030년 및 2050년... com/eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects/ 유럽의회, EU 배출권 거래...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17678",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "d92f9576070db636",
+      "publishedAt": "2026-12-08",
+      "title": "[포스코 트리플코어-8] 국내 최대 규모 ‘광양 전기로’ 준공",
+      "category": "제도",
+      "summary": "◇전기로와 HyREX 병행 통해 탈탄소 전환 국가별 탄소중립 정책과 유럽연합(EU) 배출권 거래제(EU ETS)... O EU 배출권 거래제(EU ETS) 유럽연합이 운영하는 Cap-and-Trade(캡 앤 트레이드) 방식의 탄소 배출 관리 제도로, 배출...",
+      "source": "thebigdata.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612080929367567570d99e4c8_23",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "thebigdata.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "a7a279c02391bf3d",
+      "publishedAt": "2026-12-08",
+      "title": "[초격차 기업가] ⑤ 최종현 (下) 300만 그루를 심은 아버지···아들은 ...",
+      "category": "제도",
+      "summary": "탄소 배출권 을 확보하는 사업으로 넓혔다. 장학금의 재원이던 숲이 이번에는 탄소를 흡수하는 자산이 됐다.... ☞ 탄소 배출권 (Carbon Credit·온실가스 배출권 ) = 온실가스를 일정량 배출할 수 있는 권리 또는 온실가스 감축...",
+      "source": "womaneconomy.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261959",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "womaneconomy.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "ada0c4a3fd3ce32b",
+      "publishedAt": "2026-12-08",
+      "title": "[정책브리핑] 친환경농축산물·고효율에너지기자재 '녹색제품'에 편입",
+      "category": "제도",
+      "summary": "재경부, 국제 탄소시장 투자포럼…한국 기업 해외 감축사업 지원 정부가 글로벌 고신뢰 탄소시장 (GVCM)을 통한 우리 기업의 온실가스 감축 사업 해외 진출 확대를 모색한다. 재정경제부는 7일부터 이틀간 서울...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17677",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "43774c6e6ba2599d",
+      "publishedAt": "2026-12-08",
+      "title": "SK증권, 경영진 성과관리에 탄소 감축 반영해 책임 강화",
+      "category": "시장·가격",
+      "summary": "2021년 국내 증권사 최초로 온실가스배출권 거래 시장 시장 조성자로 선정돼 시장 의 유동성 공급과 가격 형성을 지원했다. 2023년에는 국내 민간 금융기관 최초로 녹색기후기금(GCF) 인증기구 지위를 획득했다. 이를...",
+      "source": "hankyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hankyung.com/article/2026120733101",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "hankyung.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "197f52b3cb0228f1",
+      "publishedAt": "2026-12-08",
+      "title": "OECD 가입 30년, 1인당 GDP 2.6배 증가 ... 출산율은 절반 이하로 최저",
+      "category": "시장·가격",
+      "summary": "배출권거래제· 탄소 가격으로 전환됐다. 핵심권고 기준으로 보면 금융·기업 구조조정 권고는 2010년대 이후 줄었고, 시장 개방은 2018년판 이후 핵심권고에서 빠졌다. 다만, 2026년판 1장 일반 권고에는 무역협정...",
+      "source": "efnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.efnews.co.kr/news/articleView.html?idxno=134610",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "newstree.kr",
+        "e-platform.net",
+        "efnews.co.kr",
+        "biz.heraldcorp.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 4,
       "region": "국내"
     },
     {
@@ -537,14 +852,15 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 6,
+      "duplicateCount": 7,
       "duplicateSources": [
         "newscammp.co.kr",
         "연합뉴스",
         "dailian.co.kr",
         "yna.co.kr",
         "news1.kr",
-        "etoday.co.kr"
+        "etoday.co.kr",
+        "매일경제 마켓"
       ],
       "searchProviders": [
         "NAVER API HUB",
@@ -2364,8 +2680,8 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "etoday.co.kr",
         "sentv.co.kr",
+        "etoday.co.kr",
         "edaily.co.kr"
       ],
       "searchProviders": [
@@ -2460,7 +2776,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "탄소배출권"
+        "탄소배출권",
+        "유상경매"
       ],
       "duplicateSources": [
         "서울파이낸스",
@@ -3231,13 +3548,13 @@
       ],
       "duplicateSources": [
         "paxetv.com",
+        "thebigdata.co.kr",
+        "hansbiz.co.kr",
+        "businesskorea.co.kr",
         "newsprime.co.kr",
         "thetracker.co.kr",
         "pinpointnews.co.kr",
-        "hansbiz.co.kr",
         "newscj.com",
-        "thebigdata.co.kr",
-        "businesskorea.co.kr",
         "e-platform.net",
         "bizwork.co.kr",
         "dailian.co.kr",
@@ -3824,7 +4141,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "탄소배출권"
+        "탄소배출권",
+        "배출권거래제"
       ],
       "duplicateSources": [
         "magazine.hankyung.com"
@@ -6933,7 +7251,8 @@
       "matchedKeywords": [
         "배출권",
         "배출권거래제",
-        "탄소배출권"
+        "탄소배출권",
+        "유상할당"
       ],
       "duplicateSources": [
         "esgeconomy.com"
@@ -18879,18 +19198,18 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "냉동공조저널",
+        "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
-        "hansbiz.co.kr",
         "동아일보",
         "donga.com",
+        "hansbiz.co.kr",
         "포쓰저널",
         "4th.kr",
-        "newstree.kr",
-        "냉동공조저널",
-        "Chosunbiz",
         "뉴스;트리",
+        "newstree.kr",
         "파인드비",
         "ESG경제",
         "대한일보",
@@ -18903,8 +19222,8 @@
         "esgeconomy.com"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 22,
       "region": "국내"
@@ -19434,10 +19753,10 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "마켓인",
         "edaily.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
-        "마켓인",
         "www.dt.co.kr",
         "이투데이",
         "이데일리",
@@ -19490,8 +19809,8 @@
         "아주경제"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 54,
       "region": "국내"
@@ -25595,8 +25914,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "smarttoday.co.kr",
         "디지털데일리",
+        "smarttoday.co.kr",
         "서울경제TV",
         "뉴시스",
         "wsobi.com",
