@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "taxonomyVersion": "2026-09-11-v1-user-38-events",
-  "generatedAt": "2026-12-07T07:29:15+09:00",
+  "generatedAt": "2026-12-08T13:10:43+09:00",
   "requestedStartDate": "2015-01-01",
   "collectionMode": "incremental",
   "eventCount": 38,
@@ -207,16 +207,16 @@
   "previousSectionCounts": {
     "krx_notice": 316,
     "motie_notice": 955,
-    "motie_press": 1898,
+    "motie_press": 1899,
     "notice": 445,
-    "press": 968
+    "press": 970
   },
   "addedCounts": {
     "krx_notice": 0,
     "motie_notice": 0,
-    "motie_press": 1,
+    "motie_press": 0,
     "notice": 0,
-    "press": 2
+    "press": 0
   },
   "scopeCounts": {
     "krx_notice": {
@@ -540,12 +540,12 @@
     ],
     "unclassified": 0
   },
-  "lastRunDateKst": "2026-12-07",
-  "lastRunSlot": "2026-12-07-AM",
-  "publicationVerifiedAt": "2026-12-08T12:49:01+09:00",
+  "lastRunDateKst": "2026-12-08",
+  "lastRunSlot": "2026-12-08-AM",
+  "publicationVerifiedAt": "2026-12-08T13:11:32+09:00",
   "policySource": {
     "file": "data/policies.json",
-    "sha256": "4bf1b6f885fc3f16e9086d40138110e154e6d3d22d3031c11ae83af02851289d",
+    "sha256": "9a562652c579221432bc6004457fc8c9c3bbb2fa3ad0a775d4c85a01c318089b",
     "lastSync": "2026-12-08T10:21:29+09:00",
     "taxonomyVersion": "2026-09-11-v1-user-38-events",
     "officialItemCount": 4585,
