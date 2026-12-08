@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-09T06:33:15+09:00",
+  "generatedAt": "2026-12-09T08:15:42+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3011,
+  "itemCount": 3013,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-09",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,53 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "5b8013a9c3028a18",
+      "publishedAt": "2026-12-09",
+      "title": "서울시립대, 연료가격 개편의 감축·재정 효과 규명",
+      "category": "시장·가격",
+      "summary": "연구팀은 화석연료 보조금 개편과 기후변화 대응 재원 확보, 탄소시장 의 온실가스 감축 실적 검증, 기관투자자가 기업의 환경성과에 미치는 영향 등을 연구해 왔다. 최근 2년간 관련 분야에서 사회과학인용색인(SSCI) 등재...",
+      "source": "naeil.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.naeil.com/news/read/611661?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateSources": [
+        "naeil.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "7eec1b378715d524",
+      "publishedAt": "2026-12-09",
+      "title": "대신증권, 고객 성원 보답 '연말 감사 이벤트' 실시 外",
+      "category": "제도",
+      "summary": "한국투자증권, 토큰증권 전 유형 발행 추진… 시장 선점 나서 한국투자증권(사장 김성환)이 내년 2월... 비정형증권 분야에서는 탄소 배출권 사업과 연계한 투자계약증권 발행을 추진한다. 전기 시내버스 전환 사업에서...",
+      "source": "rcast.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.rcast.co.kr/news/articleView.html?idxno=32286",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "rcast.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "bf2bd4cbd031e600",
       "publishedAt": "2026-12-09",
@@ -1444,6 +1491,7 @@
         "redian.org",
         "einfomax.co.kr",
         "cnbizm.com",
+        "newsian.co.kr",
         "sidae.com",
         "tf.co.kr",
         "econovill.com",
@@ -1496,13 +1544,14 @@
         "m-i.kr",
         "businessplus.kr",
         "ddaily.co.kr",
-        "catchnews.kr"
+        "catchnews.kr",
+        "joongangenews.com"
       ],
       "searchProviders": [
         "NAVER API HUB",
         "Google News RSS"
       ],
-      "duplicateCount": 72,
+      "duplicateCount": 74,
       "region": "국내"
     },
     {
@@ -5595,7 +5644,8 @@
       "matchedKeywords": [
         "배출권",
         "배출권거래제",
-        "온실가스 배출권"
+        "온실가스 배출권",
+        "상쇄배출권"
       ],
       "duplicateSources": [
         "yna.co.kr"
@@ -27046,8 +27096,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "smarttoday.co.kr",
         "디지털데일리",
+        "smarttoday.co.kr",
         "서울경제TV",
         "뉴시스",
         "wsobi.com",
