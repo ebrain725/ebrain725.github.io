@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-08T20:16:37+09:00",
+  "lastSync": "2026-12-09T06:33:09+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-08T20:16:37+09:00",
+    "generatedAt": "2026-12-09T06:33:09+09:00",
     "basisLatestDate": "2026-12-02",
     "basisCount": 10,
     "source": "fallback",
@@ -1079,6 +1079,78 @@
     }
   ],
   "items": [
+    {
+      "id": "bf2bd4cbd031e600",
+      "publishedAt": "2026-12-09",
+      "title": "[ESG 리더 증권사⑤] 삼성증권, ESG 연구를 투자 판단으로…지속가능금...",
+      "category": "제도",
+      "summary": "삼성증권은 먼저 증권업계 최초로 설립한 ESG연구소를 중심으로 탄소 배출권 ·에너지 전환·친환경 인프라... 앞으로는 탄소 배출권 ·에너지 전환·친환경 인프라 분야에서 새로운 투자 기회를 발굴하는 데 연구 역량을...",
+      "source": "news2day.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.news2day.co.kr/article/20261208500006",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "news2day.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "2cddb890f48c2ec0",
+      "publishedAt": "2026-12-09",
+      "title": "[Biz & Now] 한투증권, 모든 유형의 토큰증권 발행 추진",
+      "category": "제도",
+      "summary": "한투증권은 사모 MMF와 사모사채의 발행사와 투자자를 확보하고 토큰화할 비상장주식도 선정했다. 내년 2월 4일까지 정형 증권의 토큰화를 마칠 계획이다. 탄소 배출권 사업과 연계한 투자계약증권 발행도 추진한다.",
+      "source": "joongang.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.joongang.co.kr/article/25485809",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "joongang.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "d031e57d163f9eb3",
+      "publishedAt": "2026-12-09",
+      "title": "2039년 배출권 소진 시계 빨라지자, 유럽의회 환경위 개편안 꺼내 들었...",
+      "category": "제도",
+      "summary": "유럽의회 환경·기후변화·식품안전위원회가 12월 7일(현지시각) 유럽연합 배출권 거래제 개편안을 찬성... 현행 제도는 유럽연합의 2030년 기후 목표에 맞춰 짜여 있어 그대로 두면 2039년 배출권 공급이 ‘0’에 가까운...",
+      "source": "g-enews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.g-enews.com/view.php?ud=202612082257255647fda4f5ab74_1",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "g-enews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
     {
       "id": "1a0090598b424f76",
       "publishedAt": "2026-12-08",
@@ -7021,7 +7093,8 @@
       "matchedKeywords": [
         "배출권",
         "탄소시장",
-        "배출권거래제"
+        "배출권거래제",
+        "상쇄배출권"
       ],
       "duplicateSources": [
         "이투데이",
@@ -7208,8 +7281,8 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
-        "연합뉴스",
         "매일경제 마켓",
+        "연합뉴스",
         "yna.co.kr"
       ],
       "searchProviders": [
@@ -308993,10 +309066,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-08T20:16:44+09:00",
-    "itemCount": 3008,
-    "archiveBefore": 3006,
-    "currentBefore": 2786,
+    "lastMergedAt": "2026-12-09T06:33:15+09:00",
+    "itemCount": 3011,
+    "archiveBefore": 3008,
+    "currentBefore": 2789,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
