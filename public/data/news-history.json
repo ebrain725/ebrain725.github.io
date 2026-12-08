@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-08T10:21:37+09:00",
+  "generatedAt": "2026-12-08T13:19:38+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 2969,
+  "itemCount": 2982,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-08",
   "sourceCommitsScanned": 0,
@@ -29,6 +29,30 @@
       ],
       "duplicateSources": [
         "joongangenews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "22a615fd063085aa",
+      "publishedAt": "2026-12-08",
+      "title": "한국투자증권, MMF부터 탄소 배출권 사업까지 토큰증권화…분산원장 기반...",
+      "category": "제도",
+      "summary": "토큰증권(STO)은 자본 시장 법상 증권에 해당하는 권리를 분산원장 기술을 활용해 디지털화한 것이다. 여러... 전기버스 도입에 따른 탄소 감축의 환경적 가치가 금융상품의 기초가 되는 구조로, 개인투자자에게도 탄소 배출권...",
+      "source": "e-science.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141742",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "e-science.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -79,12 +103,14 @@
         "K-ETS"
       ],
       "duplicateSources": [
-        "hankyung.com"
+        "hankyung.com",
+        "한국경제"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -108,6 +134,30 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "2799388d9c0c7d7e",
+      "publishedAt": "2026-12-08",
+      "title": "의정부시, ㈜대륜이엔에스 성금 1천만 원 기탁받아…지역 나눔",
+      "category": "제도",
+      "summary": "연료전지 발전사업과 탄소 배출권 사업 등도 추진 중이다. 2023년부터는 취약계층 지원 성금을 의정부시와 송산3동에 꾸준히 기탁해 왔다. 소외계층에 물품을 기증하고 가스 안전을 점검하는 활동도 이어가고 있다. 김원기...",
+      "source": "gukjenews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3775352",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "gukjenews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -158,6 +208,30 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "b10d6c4feb0987d8",
+      "publishedAt": "2026-12-08",
+      "title": "선박 온실가스 규제·절충안 안내…해수부, 9일 부산서 해양환경정책설...",
+      "category": "제도",
+      "summary": "다뤄진 △선박 온실가스 감축을 위한 중기 조치 △선박평형수 관리 협약 개정안 △대기오염 관련 해양오염... 이번 회의에서 'IMO 넷제로 프레임워크' 채택 표결이 연기됐지만 유럽연합 배출권 거래제(EU ETS) 등 지역 규제...",
+      "source": "news1.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.news1.kr/economy/idustry-trade/6379336",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "news1.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "c873499a6db14ee0",
@@ -233,6 +307,29 @@
       "region": "국내"
     },
     {
+      "id": "3e14bb8d44e68fa0",
+      "publishedAt": "2026-12-08",
+      "title": "박혜민 서울시립대 교수 연구팀, 'Energy Policy' 논문 게재",
+      "category": "제도",
+      "summary": "박혜민 교수가 이끄는 CAMP 연구실은 지난 2년간 기후재원·기업행동·투자자 기후행동· 탄소시장 분야에서 SSCI 논문 10여 편을 발표했다. 박 교수는 \"재정 건전화와 기후변화 대응은 서로 충돌하는 목표가...",
+      "source": "seoulfn.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645229",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "seoulfn.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "f2e1330984852be1",
       "publishedAt": "2026-12-08",
       "title": "내년 2월 토큰증권 제도 시행...한투證, 1단계 전 유형 발행 추진",
@@ -275,6 +372,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 22,
+      "region": "국내"
+    },
+    {
+      "id": "355e4ba0d53d5781",
+      "publishedAt": "2026-12-08",
+      "title": "국제선 넓히고 탄소배출 줄이고… 트리니티항공, 미래 경쟁력 강화",
+      "category": "상쇄·외부사업",
+      "summary": "9월에는 국제민간항공기구(ICAO)의 국제항공 탄소 상쇄 ·감축제도(CORSIA)에 대응하기 위해 국내 항공사 최초로 적격 탄소 배출권 2만 톤을 구매해 소각하기로 했다. 지속가능항공유 도입도 단계적으로 확대할 방침이다. 정부...",
+      "source": "hankookilbo.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hankookilbo.com/news/article/A2026120809560005495?did=NA",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "hankookilbo.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -324,6 +445,65 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "0a100925642e12fa",
+      "publishedAt": "2026-12-08",
+      "title": "“회사채도 토큰증권으로 발행한다”…한국투자證, 내년 2월 시장 진출",
+      "category": "제도",
+      "summary": "한국투자증권은 2021년 국내 증권사 최초로 탄소 배출권 시장 조성자로 선정됐다. 2024년에는 방글라데시에서 친환경 취사도구 보급사업을 통해 10만톤 규모의 탄소 배출권을 확보하는 등 관련 사업을 확대해 왔다. 토큰증권...",
+      "source": "ddaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ddaily.co.kr/page/view/2026120809255390438",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "news1.kr",
+        "yna.co.kr",
+        "nocutnews.co.kr",
+        "smarttoday.co.kr",
+        "weekly.hankooki.com",
+        "fnnews.com",
+        "sedaily.com",
+        "redian.org",
+        "biz.heraldcorp.com",
+        "tf.co.kr",
+        "econovill.com",
+        "newsdream.kr",
+        "digitaltoday.co.kr",
+        "enewstoday.co.kr",
+        "etnews.com",
+        "newspost.kr",
+        "inthenews.co.kr",
+        "g-enews.com",
+        "newslock.co.kr",
+        "srtimes.kr",
+        "ftoday.co.kr",
+        "kpenews.com",
+        "paxetv.com",
+        "datanews.co.kr",
+        "asiaa.co.kr",
+        "daily.hankooki.com",
+        "newsmap.co.kr",
+        "popcornnews.net",
+        "lcnews.co.kr",
+        "sentv.co.kr",
+        "dt.co.kr",
+        "pointe.co.kr",
+        "view.asiae.co.kr",
+        "m-i.kr",
+        "businessplus.kr",
+        "ddaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 37,
       "region": "국내"
     },
     {
@@ -400,6 +580,54 @@
       "region": "국내"
     },
     {
+      "id": "cddd7fef80598ef0",
+      "publishedAt": "2026-12-08",
+      "title": "[증권가로수] 메리츠증권/대신증권/한투증권/유진투자증권/미래에셋운...",
+      "category": "제도",
+      "summary": "비정형증권 분야에서는 탄소 배출권 사업과 연계한 투자계약증권 발행을 추진한다. ◆유진투자증권, ‘2026 중구 자원봉사활동 유공자 표창’ 수상 유진투자증권이 10년 넘게 이어온 지역사회 나눔 공로를 인정받아...",
+      "source": "dnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080857127430345",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "dnews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "5895f9286ff4bfef",
+      "publishedAt": "2026-12-08",
+      "title": "[증권가 NOW!] 우리투자·대신·한국투자·메리츠·미래에셋증권...\"강남...",
+      "category": "제도",
+      "summary": "이 상품을 통해 개인투자자에게도 탄소 배출권 관련 사업에 투자할 기회를 제공할 예정이다. 복수... AI 기반 '마켓NOW'는 시장 흐름과 주요 이슈를, '투자NOW'는 이용자의 보유·관심 종목에 관한 정보를 제공한다....",
+      "source": "kdfnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.kdfnews.com/news/articleView.html?idxno=191940",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "kdfnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "ada0c4a3fd3ce32b",
       "publishedAt": "2026-12-08",
       "title": "[정책브리핑] 친환경농축산물·고효율에너지기자재 '녹색제품'에 편입",
@@ -421,6 +649,31 @@
         "NAVER API HUB"
       ],
       "region": "국내"
+    },
+    {
+      "id": "07a9b3ebd5b43ec6",
+      "publishedAt": "2026-12-08",
+      "title": "[ESGX 이슈 5] 정부, 공공기관 녹색제품 법정 의무구매비율 도입 검토",
+      "category": "제도",
+      "summary": "7일(현지시간) 로이터통신에 따르면 유럽의회 환경위원회는 EU 배출권거래제 (ETS) 개편안을 채택했다. 개편안은 배출권 총량의 연간 감축률을 2031년 3.8%, 2034년 3.7%, 2036년 2.7%, 2039년 1.7%로 단계적으로 낮추는 내용을...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2658178",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "etoday.co.kr",
+        "magazine.hankyung.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "해외"
     },
     {
       "id": "43774c6e6ba2599d",
@@ -470,7 +723,83 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 4,
+      "duplicateCount": 5,
+      "region": "국내"
+    },
+    {
+      "id": "c406d5b282fe76fa",
+      "publishedAt": "2026-12-08",
+      "title": "EU, 청정기술·산업 탈탄소화에 52억 유로 지원… 배출권 수익 재투자",
+      "category": "제도",
+      "summary": "이노베이션 펀드는 EU 배출권거래제 (EU ETS) 수익을 재원으로 탄소중립 및 저탄소 기술의 실증과 상용화를 지원하는 프로그램이다. 현재까지 약 380개 프로젝트에 180억 유로 이상의 자금을 지원했다. 테레사 리베라 EU 청정...",
+      "source": "hellot.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hellot.net/news/article.html?no=116990",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "헬로티",
+        "hellot.net"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "해외"
+    },
+    {
+      "id": "ac210e0eef29c06d",
+      "publishedAt": "2026-12-08",
+      "title": "EU 배출권 무상할당 개편 추진…감축계획만으로 받는 물량 95%→0%",
+      "category": "제도",
+      "summary": "지난 7일(현지시각) 로이터에 따르면 유럽의회 환경위원회는 배출권거래제 (ETS) 개편안을 찬성 54표, 반대 31표, 기권 2표로 채택했다. 무상 배출권 지급에 실제 감축 투자와 성과를 반영하되 탄소국경조정제도(CBAM) 대상...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=31021",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "임팩트온",
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "해외"
+    },
+    {
+      "id": "3a29d8488a2a7fb5",
+      "publishedAt": "2026-12-08",
+      "title": "\"에너지전환 4년 미루면 탄소가격 5배 뛴다\"",
+      "category": "시장·가격",
+      "summary": "배출권 가운데 돈을 주고 사야 하는 유상할당 비율도 10%에서 50%로 오른다. 그 결과 전기·가스 공급업 부가가치는 2027년 35.6%, 2030년 75.0% 줄었다. 온실가스를 많이 배출하는 제조업도 타격을 피하지 못했다. 2030년...",
+      "source": "newspenguin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22542",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "newspenguin.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -3086,6 +3415,30 @@
       "region": "국내"
     },
     {
+      "id": "f5b8e6313702915b",
+      "publishedAt": "2026-12-04",
+      "title": "NH투자증권, CDP 2년 연속 최고등급…기후위험 관리·탄소금융 강화",
+      "category": "제도",
+      "summary": "탄소 배출권 위탁매매 등 기후대응 사업 확대 ▲ NH투자증권이 국제 기후 변화 대응 평가에서 2년 연속... CDP는 세계 주요 기업의 기후변화 대응 전략과 온실가스 배출량, 감축목표 및 이행체계 등을 평가하는 국제...",
+      "source": "sateconomy.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://sateconomy.co.kr/news/view/1065596627093759",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "sateconomy.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "bd9dd13f25fb1a76",
       "publishedAt": "2026-12-04",
       "title": "KTR 온실가스 감축 방법론, 국가 배출량 인증위 CCUS 최초 등록",
@@ -3547,10 +3900,10 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "paxetv.com",
-        "thebigdata.co.kr",
         "hansbiz.co.kr",
         "businesskorea.co.kr",
+        "paxetv.com",
+        "thebigdata.co.kr",
         "newsprime.co.kr",
         "thetracker.co.kr",
         "pinpointnews.co.kr",
@@ -3558,12 +3911,13 @@
         "e-platform.net",
         "bizwork.co.kr",
         "dailian.co.kr",
-        "the-biz.co.kr"
+        "the-biz.co.kr",
+        "thefairnews.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 12,
+      "duplicateCount": 13,
       "region": "국내"
     },
     {
@@ -4647,8 +5001,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "에너지경제신문",
         "기후에너지데이터뱅크",
+        "에너지경제신문",
         "ekn.kr"
       ],
       "searchProviders": [
@@ -25914,8 +26268,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "디지털데일리",
         "smarttoday.co.kr",
+        "디지털데일리",
         "서울경제TV",
         "뉴시스",
         "wsobi.com",
