@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-09T18:18:10+09:00",
+  "generatedAt": "2026-12-09T20:57:41+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3060,
+  "itemCount": 3065,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-09",
   "sourceCommitsScanned": 0,
@@ -199,10 +199,7 @@
       ],
       "duplicateSources": [
         "sisaon.co.kr",
-        "digitalbizon.com",
-        "newsmap.co.kr",
-        "electimes.com",
-        "mediapen.com",
+        "ccdn.co.kr",
         "newscape.co.kr",
         "dtnews24.com",
         "ziksir.com",
@@ -213,21 +210,25 @@
         "todayenergy.kr",
         "newslock.co.kr",
         "nocutnews.co.kr",
+        "newsmap.co.kr",
+        "electimes.com",
+        "mediapen.com",
         "greened.kr",
+        "digitalbizon.com",
         "m-i.kr",
         "wikileaks-kr.org",
-        "pressian.com",
-        "fnnews.com",
+        "ppss.kr",
         "에너지데일리",
         "energydaily.co.kr",
         "newsdream.kr",
-        "ppss.kr"
+        "pressian.com",
+        "fnnews.com"
       ],
       "searchProviders": [
         "NAVER API HUB",
         "Google News RSS"
       ],
-      "duplicateCount": 24,
+      "duplicateCount": 25,
       "region": "국내"
     },
     {
@@ -459,6 +460,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "33cd82cebe2e6045",
+      "publishedAt": "2026-12-09",
+      "title": "수자원공사, 물 절약을 탄소감축으로 연결 … 연 17만톤 감축 길 열어",
+      "category": "제도",
+      "summary": "뉴데일리 임준환 기자 = 수돗물 누수를 줄여 절약한 전력을 탄소 배출권 으로 인정받을 수 있는 기준이 마련됐다. 전국 상수도 누수율을 10% 낮추면 연간 약 17만톤의 탄소 배출권 을 확보할 수 있을 것으로 추산된다. 물...",
+      "source": "biz.newdaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950416.html",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "biz.newdaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -834,6 +859,29 @@
       "region": "국내"
     },
     {
+      "id": "9174f2002e9459bf",
+      "publishedAt": "2026-12-09",
+      "title": "[초점]한국 온실가스 배출량 2018년 대비 18.9% 감소…경제성장· 탄소 배...",
+      "category": "상쇄·외부사업",
+      "summary": "국제감축실적 활용 정보 첫 수록…글로벌 탄소시장 대응 강화 이번 보고서에는 파리협정 제6.2조에 따른 국제감축실적(ITMO) 활용 정보를 담은 초기보고서가 부록으로 처음 포함됐다. 파리협정 제6.2조는 국가 간...",
+      "source": "energydaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205993",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "energydaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "d6e0f75d97c59f84",
       "publishedAt": "2026-12-09",
       "title": "[증권브리핑] 한국투자증권, 비대면 MMW형 CMA 잔고 2주 만에 1000억원 돌...",
@@ -890,6 +938,31 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 14,
+      "region": "국내"
+    },
+    {
+      "id": "a9bd7d17bac8e77b",
+      "publishedAt": "2026-12-09",
+      "title": "[온실가스 배출권] 12월 9일 KAU26, 이틀 침묵 깨고 50원 상승한 2만9800원",
+      "category": "시장·가격",
+      "summary": "[온실가스 배출권] 12월 9일 KAU26, 이틀 침묵 깨고 50원 상승한 2만9800원 데일리e뉴스",
+      "source": "데일리e뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SU294R2lLUEdVMF9MaU1MbGFuR1ljaGY5TkpGSlJQV2FYdmJaVjVmanRHWlJISWlXbndoLUVOTmpTX1ZScGlpUlU3X0hwOGtIT0R6eTN5aktvUnpzYUhzdnRKOXFLRGNyb1pNQTVBNA?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "데일리e뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
       "region": "국내"
     },
     {
@@ -1084,6 +1157,78 @@
       "region": "국내"
     },
     {
+      "id": "5b2a0ccb6f4093e8",
+      "publishedAt": "2026-12-09",
+      "title": "SK증권, 한국의경영대상 ESG경영 부문 대상 수상",
+      "category": "제도",
+      "summary": "SK증권, 한국의경영대상 ESG경영 대상 전 본부 KPI·경영진 평가에 ESG 반영 온실가스 배출 37% 감축…KCGS 2년... SK증권은 2021년 국내 증권사 최초로 배출권 거래시장 시장조성자로 선정됐고, 2023년에는 국내 민간...",
+      "source": "fetv.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315084",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "fetv.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "bb4d664b15b8cc85",
+      "publishedAt": "2026-12-09",
+      "title": "SK증권, 한국의경영대상 ESG 부문 대상",
+      "category": "제도",
+      "summary": "기준연도인 2021년과 비교하면 2025년 Scope 1·2 온실가스 배출량이 약 37% 줄었다. 국내 증권사 가운데... 본업과 연결된 지속가능금융에서는 2021년 국내 증권사 첫 배출권 거래시장 시장조성자 선정, 2023년 국내 민간...",
+      "source": "kfenews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669700",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "ddaily.co.kr",
+        "ftoday.co.kr",
+        "megaeconomy.co.kr",
+        "newsmap.co.kr",
+        "newspim.com",
+        "srtimes.kr",
+        "newsdream.kr",
+        "thefairnews.co.kr",
+        "thevaluenews.co.kr",
+        "polinews.co.kr",
+        "ttlnews.com",
+        "cnbizm.com",
+        "lcnews.co.kr",
+        "g-enews.com",
+        "updownnews.co.kr",
+        "enewstoday.co.kr",
+        "bizwnews.com",
+        "kfenews.co.kr",
+        "kpinews.kr",
+        "news2day.co.kr",
+        "m-i.kr",
+        "industrynews.co.kr",
+        "asiatime.co.kr",
+        "pointe.co.kr",
+        "catchnews.kr",
+        "sateconomy.co.kr",
+        "financialreview.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 27,
+      "region": "국내"
+    },
+    {
       "id": "0880a5a040b9114a",
       "publishedAt": "2026-12-09",
       "title": "SK증권, 탄소 금융·기후대응 성과 인정…ESG 평가 2년 연속 A등급",
@@ -1127,53 +1272,6 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
-      "region": "국내"
-    },
-    {
-      "id": "4356fce1d9ead4b9",
-      "publishedAt": "2026-12-09",
-      "title": "SK증권 한국의경영대상 ESG경영 부문 '대상' 수상",
-      "category": "제도",
-      "summary": "SK증권, 한국의경영대상 ESG경영 대상 전 본부 KPI·경영진 평가에 ESG 반영 온실가스 배출 37% 감축…KCGS 2년... SK증권은 2021년 국내 증권사 최초로 배출권 거래시장 시장조성자로 선정됐고, 2023년에는 국내 민간...",
-      "source": "asiatime.co.kr",
-      "sourceType": "news",
-      "section": "news",
-      "url": "https://www.asiatime.co.kr/article/20261209500403",
-      "searchProvider": "NAVER API HUB",
-      "matchedKeywords": [
-        "배출권"
-      ],
-      "duplicateSources": [
-        "ddaily.co.kr",
-        "ftoday.co.kr",
-        "megaeconomy.co.kr",
-        "newsmap.co.kr",
-        "newspim.com",
-        "srtimes.kr",
-        "newsdream.kr",
-        "thefairnews.co.kr",
-        "thevaluenews.co.kr",
-        "polinews.co.kr",
-        "ttlnews.com",
-        "cnbizm.com",
-        "lcnews.co.kr",
-        "g-enews.com",
-        "updownnews.co.kr",
-        "enewstoday.co.kr",
-        "kpinews.kr",
-        "news2day.co.kr",
-        "m-i.kr",
-        "industrynews.co.kr",
-        "asiatime.co.kr",
-        "pointe.co.kr",
-        "catchnews.kr",
-        "sateconomy.co.kr",
-        "financialreview.co.kr"
-      ],
-      "searchProviders": [
-        "NAVER API HUB"
-      ],
-      "duplicateCount": 25,
       "region": "국내"
     },
     {
@@ -1289,6 +1387,30 @@
       ],
       "duplicateSources": [
         "etnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "adc463a70db08267",
+      "publishedAt": "2026-12-09",
+      "title": "\"열병합발전 용량입찰 가격우선 평가체계 바꿔야\"",
+      "category": "시장·가격",
+      "summary": "석탄비중이 48%에 달하는 산업단지 열병합발전은 배출권 유상할당 비중 증가, 배출권 가격 상승으로 어려움을 겪고 있지만 200∼400℃의 중·고온을 사용하기 때문에 히트펌프나 전극보일러 등 대안기술이 마땅치 않다고...",
+      "source": "e2news.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.e2news.com/news/articleView.html?idxno=336952",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "e2news.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -2705,7 +2827,6 @@
         "lkp.news",
         "finomy.com",
         "koreastocknews.com",
-        "enewstoday.co.kr",
         "bizwnews.com",
         "thebigdata.co.kr",
         "fetv.co.kr",
@@ -2744,6 +2865,7 @@
         "view.asiae.co.kr",
         "m-i.kr",
         "businessplus.kr",
+        "enewstoday.co.kr",
         "nocutnews.co.kr",
         "smarttoday.co.kr",
         "tf.co.kr",
