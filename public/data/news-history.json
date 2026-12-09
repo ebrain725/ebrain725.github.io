@@ -1,17 +1,88 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-09T20:57:41+09:00",
+  "generatedAt": "2026-12-10T08:15:22+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3065,
+  "itemCount": 3070,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-09",
+  "latestPublishedAt": "2026-12-10",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "323b885b651757a1",
+      "publishedAt": "2026-12-10",
+      "title": "한국수자원공사, 일 NTTeast와 방재 협력·누수 감축 탄소 산정 기준 마...",
+      "category": "상쇄·외부사업",
+      "summary": "현재 국내외에서 탄소 배출권 인정을 위해 활용되는 승인 방법론 730여 건 가운데 누수를 줄여 수돗물 공급... 해외 시장 에서도 현재 추진 중인 스마트 물관리(SWM) 사업과 연계해 추가 배출권을 확보할 수 있도록 사업...",
+      "source": "cstimes.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=731343",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "cstimes.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "dbe5b4f244ca2ab2",
+      "publishedAt": "2026-12-10",
+      "title": "기후총회서 ‘거짓 해법’ 규탄받은 ‘탄소 포집’, 어떻길래",
+      "category": "제도",
+      "summary": "기후변화에 관한 정부간협의체(IPCC)는 2005년 보고서로 탄소포집·활용·저장을 온실가스 감축 수단으로 공식... 광물탄산화 등 새로운 탄소포집·활용·저장 방법을 인정하고 감축 실적을 배출권 으로도 팔 수 있게 허용했다.",
+      "source": "hani.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hani.co.kr/arti/science/science_general/1291333.html",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "hani.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "3187f59c8b3eb6fc",
+      "publishedAt": "2026-12-10",
+      "title": "[더벨][하우스 분석 | 한국투자증권] 신설 IB4본부 놓고 커버리지 교통...",
+      "category": "제도",
+      "summary": "기존 IB그룹은 IB1본부(IPO), IB2·3본부(기업금융), IB4본부(인수금융), IB전략본부(그룹 내 전략·신기술사업, 탄소 배출권 운용 등)의 5본부 체제였다. 올해 IB그룹 내에서도 IB2~3본부의 실적이 우수했던 것으로 파악되며...",
+      "source": "thebell.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612081327380280101143",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "thebell.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "0b8d3bdae8be2022",
       "publishedAt": "2026-12-09",
@@ -102,6 +173,30 @@
       ],
       "duplicateSources": [
         "siminilbo.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "e29360ed9b371b3d",
+      "publishedAt": "2026-12-09",
+      "title": "한국수자원공사, 일본과 AI·디지털트윈 물관리 협력",
+      "category": "제도",
+      "summary": "탄소 배출권 으로 연결할 수 있는 기반을 마련했다. 한국수자원공사는 9일 대전 본사에서 양승조 사장과 일본... 전국 상수도 누수율을 10% 낮춘다고 가정하면 연간 약 17만톤 규모의 탄소 배출권 확보가 가능할 것으로...",
+      "source": "s-journal.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46159",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "s-journal.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -756,6 +851,30 @@
       "region": "해외"
     },
     {
+      "id": "97fbb332c0408a7a",
+      "publishedAt": "2026-12-09",
+      "title": "광주·서남권 초기 기업 15곳 투자자 대상 발표, 산업은행 보육 프로그...",
+      "category": "제도",
+      "summary": "땡스카본은 AI와 위성으로 탄소 감축량을 측정·검증하는 솔루션과 탄소 배출권 판매 서비스를, 알이에스는 사용 후 배터리에서 핵심 광물을 회수하는 기술을 내놓았다. 에이비알은 공정에서 나온 스크랩을 화학약품...",
+      "source": "platum.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://platum.kr/archives/300634",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "platum.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "45d97a91b8af5c14",
       "publishedAt": "2026-12-09",
       "title": "【규제트래커】해운 탄소세 또 연기...배터리 여권 앞둔 스바루·선우다...",
@@ -1205,6 +1324,7 @@
         "thevaluenews.co.kr",
         "polinews.co.kr",
         "ttlnews.com",
+        "fetv.co.kr",
         "cnbizm.com",
         "lcnews.co.kr",
         "g-enews.com",
@@ -1225,7 +1345,7 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 27,
+      "duplicateCount": 28,
       "region": "국내"
     },
     {
@@ -2816,7 +2936,6 @@
         "mt.co.kr",
         "fnnews.com",
         "edaily.co.kr",
-        "einfomax.co.kr",
         "cnbizm.com",
         "newsian.co.kr",
         "sidae.com",
@@ -2837,7 +2956,6 @@
         "whitepaper.co.kr",
         "dailypop.kr",
         "thefirstmedia.net",
-        "smarttimes.co.kr",
         "ebn.co.kr",
         "etoday.co.kr",
         "dailian.co.kr",
@@ -2865,6 +2983,8 @@
         "view.asiae.co.kr",
         "m-i.kr",
         "businessplus.kr",
+        "einfomax.co.kr",
+        "smarttimes.co.kr",
         "enewstoday.co.kr",
         "nocutnews.co.kr",
         "smarttoday.co.kr",
@@ -7248,8 +7368,8 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
-        "매일경제 마켓",
         "연합뉴스",
+        "매일경제 마켓",
         "yna.co.kr"
       ],
       "searchProviders": [
@@ -19582,14 +19702,15 @@
         "탄소시장"
       ],
       "section": "news",
-      "duplicateCount": 6,
+      "duplicateCount": 7,
       "duplicateSources": [
         "에너지프로슈머",
         "페로타임즈",
         "대한민국 정책브리핑",
         "SDG뉴스",
         "보건환경신문",
-        "워터저널"
+        "워터저널",
+        "정책브리핑"
       ],
       "searchProviders": [
         "Google News RSS"
