@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-09T08:15:42+09:00",
+  "generatedAt": "2026-12-09T10:14:56+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3013,
+  "itemCount": 3017,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-09",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,29 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "0b8d3bdae8be2022",
+      "publishedAt": "2026-12-09",
+      "title": "히트펌프부터 전력망까지…삼정KPMG, 저 탄소 신사업 조망",
+      "category": "제도",
+      "summary": "한국형 녹색대전환(K-GX) 전략 발표 이후 확대되는 저 탄소 시장 에서 국내 기업의 사업 기회와 성장 전략을 모색하는 자리가 마련된다. 삼정KPMG는 오는 17일 서울 중구 한국프레스센터에서 '저탄소 전환이 여는 한국...",
+      "source": "newstopkorea.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newstopkorea.com/ko-kr/articles/49605",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "newstopkorea.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
     {
       "id": "5b8013a9c3028a18",
       "publishedAt": "2026-12-09",
@@ -33,6 +56,33 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "97b08483de6407c0",
+      "publishedAt": "2026-12-09",
+      "title": "미래 먹거리 '저 탄소 산업' 대응 전략은…삼정KPMG 세미나 개최",
+      "category": "제도",
+      "summary": "특히 한국형 녹색대전환(K-GX) 전략을 계기로 관련 정책과 투자가 확대될 것으로 예상되는 만큼, 기업들이 저 탄소 시장 의 변화를 새로운 사업기회와 경쟁력 강화로 연결하기 위한 전략을 마련해야 한다는 분석이 나온다....",
+      "source": "view.asiae.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://view.asiae.co.kr/article/2026120909344129954",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 5,
+      "duplicateSources": [
+        "joseilbo.com",
+        "biz.heraldcorp.com",
+        "edaily.co.kr",
+        "view.asiae.co.kr",
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -58,6 +108,30 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "709e734f8211ce8b",
+      "publishedAt": "2026-12-09",
+      "title": "[해외브리핑] EU의회, 韓·日 차량부품 '메이드 인 유럽' 인정 잠정합의",
+      "category": "제도",
+      "summary": "https://www.reuters.com/sustainability/climate-energy/eu-lawmakers-consider-british-evs-asian-auto-parts-made-europe-2026-12-08/ EU, 항공 부문 ETS 적용 확대안 철회 추진 유럽연합(EU) 순회의장국인 아일랜드가 배출권거래제 (ETS)...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17696",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "bf2bd4cbd031e600",
@@ -130,6 +204,30 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "6efe6f11dd98e72a",
+      "publishedAt": "2026-12-09",
+      "title": "'광물탄산화 기반 CCU 기술'로 철강산업 CO2 배출 줄인다",
+      "category": "상쇄·외부사업",
+      "summary": "KTR(한국화학융합시험연구원, 원장 이승렬)이 개발한 CCUS 분야 온실가스 감축 방법론이 국내 1호 국가 배출권거래제 외부사업 방법론으로 등록됐다. KTR의 CCU 도식도 (출처 KTR) 'CCUS(Carbon Capture Utilization and Storage)'란...",
+      "source": "snmnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.snmnews.com/news/articleView.html?idxno=578503",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "snmnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "1a0090598b424f76",
@@ -1487,7 +1585,6 @@
         "fnnews.com",
         "edaily.co.kr",
         "sedaily.com",
-        "mk.co.kr",
         "redian.org",
         "einfomax.co.kr",
         "cnbizm.com",
@@ -1503,6 +1600,7 @@
         "digitaltoday.co.kr",
         "pinpointnews.co.kr",
         "lkp.news",
+        "finomy.com",
         "koreastocknews.com",
         "enewstoday.co.kr",
         "etnews.com",
@@ -1544,6 +1642,7 @@
         "m-i.kr",
         "businessplus.kr",
         "ddaily.co.kr",
+        "mk.co.kr",
         "catchnews.kr",
         "joongangenews.com"
       ],
@@ -27096,8 +27195,8 @@
         "ezyeconomy.com",
         "financialpost.co.kr",
         "ddaily.co.kr",
-        "디지털데일리",
         "smarttoday.co.kr",
+        "디지털데일리",
         "서울경제TV",
         "뉴시스",
         "wsobi.com",
