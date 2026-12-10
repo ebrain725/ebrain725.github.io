@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "requestedStartDate": "2015-01-01",
   "startedAt": "2026-09-09T19:46:11+09:00",
-  "generatedAt": "2026-12-09T09:13:29+09:00",
+  "generatedAt": "2026-12-10T13:27:36+09:00",
   "scope": {
     "ministry": "기후부 보도자료·공지사항: 핵심 키워드는 제목·본문, 확대 키워드는 제목으로 판정; 이전 이력 보존",
     "krx": "한국거래소 배출권시장 공지사항 일반 게시물 전체",
@@ -126,7 +126,7 @@
     {
       "source": "기후부 보도자료",
       "section": "press",
-      "requestedStartDate": "2026-10-10",
+      "requestedStartDate": "2026-10-11",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -246,14 +246,14 @@
       "pageSize": 1000,
       "pagesFetched": 1,
       "rawRows": 1000,
-      "inRangeMatchedRows": 34,
-      "itemCount": 34,
-      "directCount": 11,
-      "relatedCount": 23,
+      "inRangeMatchedRows": 36,
+      "itemCount": 36,
+      "directCount": 12,
+      "relatedCount": 24,
       "earliest": "2026-10-14",
-      "latest": "2026-12-09",
-      "oldestSeen": "2026-01-20",
-      "newestSeen": "2026-12-09",
+      "latest": "2026-12-10",
+      "oldestSeen": "2026-01-21",
+      "newestSeen": "2026-12-10",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
       "complete": true,
@@ -281,9 +281,9 @@
         "시장안정화": 1,
         "K-MSR": 1,
         "MSR": 2,
-        "국제감축": 1,
+        "국제감축": 2,
         "외부사업": 1,
-        "감축실적": 1,
+        "감축실적": 2,
         "ITMO": 0,
         "배출권 제출": 0,
         "제출기한": 2,
@@ -312,7 +312,7 @@
         "SMP": 0,
         "계통한계가격": 0,
         "원자력발전": 0,
-        "원전": 7,
+        "원전": 8,
         "재생에너지": 4,
         "신재생에너지": 0,
         "RPS": 0,
@@ -372,7 +372,7 @@
     {
       "source": "기후부 공지·공고",
       "section": "notice",
-      "requestedStartDate": "2026-10-10",
+      "requestedStartDate": "2026-10-11",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -492,14 +492,14 @@
       "pageSize": 200,
       "pagesFetched": 1,
       "rawRows": 200,
-      "inRangeMatchedRows": 12,
-      "itemCount": 12,
+      "inRangeMatchedRows": 13,
+      "itemCount": 13,
       "directCount": 8,
-      "relatedCount": 4,
+      "relatedCount": 5,
       "earliest": "2026-10-15",
-      "latest": "2026-12-08",
-      "oldestSeen": "2026-07-28",
-      "newestSeen": "2026-12-08",
+      "latest": "2026-12-10",
+      "oldestSeen": "2026-07-30",
+      "newestSeen": "2026-12-10",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
       "complete": true,
@@ -598,7 +598,7 @@
         "생산동향": 0,
         "가동률": 0,
         "업종별 생산": 0,
-        "온실가스": 2,
+        "온실가스": 3,
         "온실가스 배출량": 0,
         "배출량 명세서": 0,
         "명세서": 0,
@@ -635,11 +635,11 @@
   ],
   "warnings": [],
   "coverage": {
-    "itemCount": 1734,
+    "itemCount": 1737,
     "counts": {
       "krx_notice": 316,
-      "notice": 446,
-      "press": 972
+      "notice": 447,
+      "press": 974
     },
     "earliest": {
       "krx_notice": "2015-01-07",
@@ -648,16 +648,16 @@
     },
     "latest": {
       "krx_notice": "2026-10-14",
-      "notice": "2026-12-08",
-      "press": "2026-12-09"
+      "notice": "2026-12-10",
+      "press": "2026-12-10"
     },
     "directCounts": {
-      "press": 452,
-      "notice": 230
+      "press": 454,
+      "notice": 229
     },
     "relatedCounts": {
       "press": 520,
-      "notice": 216
+      "notice": 218
     },
     "labels": {
       "press": "기후부 보도자료",
@@ -666,6 +666,61 @@
     }
   },
   "items": [
+    {
+      "id": "4b60f0346d3d6f8c",
+      "publishedAt": "2026-12-10",
+      "title": "2026회계연도 온실가스감축인지 결산서 및 기금결산서 작성지침 개정ㆍ배포",
+      "category": "제도",
+      "summary": "온실가스감축인지 예산제도의 「2026회계연도 온실가스감축인지 결산서 및 기금결산서 작성지침」을 붙임과 같이 개정·배포하오니 업무에 참고하여 주시기 바랍니다.",
+      "source": "기후부 공지·공고",
+      "sourceType": "official",
+      "section": "notice",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=200&maxIndexPages=10&searchKey=&searchValue=&menuId=10524&orgCd=&boardMasterId=39&boardId=1914870",
+      "matchedKeywords": [
+        "온실가스"
+      ],
+      "matchedFields": [
+        "title"
+      ],
+      "keywordScope": "related"
+    },
+    {
+      "id": "0bc787ef86b9f6a5",
+      "publishedAt": "2026-12-10",
+      "title": "(참고) 원전 공론화위원회, 사흘간 시민참여단 숙의토론회 개최",
+      "category": "제도",
+      "summary": "▷ 시민참여단이 2박 3일 동안 의제를 토의하고, 숙의 전후 두 차례 설문조사에 응답 ▷ 전력계통·재생에너지 분야 중립 전문위원 추가 위촉, 3명에서 5명으로 늘어 ‘전력수급기본계획을 위한 원전 공론화위원회(위원장 은재호, 이하 “위원회”)’는 12.11(금)부터 12.13(일)까지 천안 MG인재개발원에서 시민참여단 숙의토론회를 개최한다고 밝혔다. 숙의토론회는 시민참여단이 의제별 발표를 듣고 서로 토의한 뒤 의견을 밝히는 자리다. 위원회는 숙의토론회를 마친 뒤 차주에 권고안을 발표할 예정이다. 시민참여단은 사흘 동안 미래 전력수급에서 고려할 사항, 원전의 역할과 비중 등 3개 의제를 하루에 하나씩 다룬다. 첫째 날 전력수급 의제에서 미래 사회에 필요한 전기와 전력망의 안정성, 발전원별 특성 등을 토의하고, 둘째 날 원전의 역할 의제에서는 원전 활용의 성과와 한계, 다른 전력 수단과의 관계 등을 살핀 뒤 마지막 날 원전 비중의 범위를 집중적으로 토의한다. 시민참여단은 의제별 발표를 듣고 분임당 10여명으로 구성된 30여개 분임에서 집단 토의한 뒤 대표 질문을 3개씩 선정하고, 전문위원 대상으로 이를 질의하고 답변을 들을 예정이다. 아울러 시민참여단은 개회식 직전 1차 설문조사를, 마지막 날 2차 설문조사에 응답한다. 두 차례 설문조사를 실시하는 이유는 숙의를 거치는 과정에서 시민참여단의 의견이 어떻게 달라지는 지, 인식 변화를 확인하기 위한 과정이다. 위원회는 전력계통 분야와 재생에너지 분야의 중립 전문위원을 추가로 위촉하였다. 이에 따라 중립 전문위원은 3명에서 5명으로 늘었다. 위원회는 숙의토론회의 모든 단계에서 원전 감축 측과 원전 확대 측의 견해와 근거가 같은 무게로 균형 있게 전달되도록 노력하겠다고 밝혔다. 시민참여단은 숙의토론회 참가를 앞두고 소감을 밝혔다. 인천시에서 온 20대 남성 황○○는 “솔직히 처음 해보는 자리라 조금 긴장도 되고 잘할 수 있을까라는 생각도 들지만, 생각이 다른 사람들과 토론해 볼 수 있다는 점에서 참여하게 되었다”라고 밝혔다. 충남도에서 온 40대 여성 조○○는 “전력은 국가안보, 물가안정과 제조업 경쟁력 등 국가경제 전반에 중대한 영향을 미치는 핵심자원”이라면서 “열린 자세로 토론에 참여하겠다”라고 포부를 밝혔다. 또한, 전남광주통합특별시에서 온 70대 남성 박○○는 “원자력발전의 필요성에는 공감하지만, 발전 과정에서 나오는 방사성폐기물의 안전한 관리와 처리에 대한 우려가 있어 관련 논의에 참여하고자 한다”라고 견해를 밝혔다. 은재호 위원장은 \"위원회는 공론을 판정하는 곳이 아니라, 시민께서 판단에 이르실 수 있도록 절차를 공정하게 관리하는 곳\"이라며, \"어느 쪽의 결론도 미리 정해 두지 않고, 시민참여단이 서로 다른 견해와 근거를 균형 있게 듣고 충분히 토의할 수 있도록 숙의토론회를 운영하겠다\"고 밝혔다. 붙임 : 숙의토론회 개요. 끝.",
+      "source": "기후부 보도자료",
+      "sourceType": "official",
+      "section": "press",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=1000&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1914930",
+      "matchedKeywords": [
+        "원전"
+      ],
+      "matchedFields": [
+        "title"
+      ],
+      "keywordScope": "related"
+    },
+    {
+      "id": "e888da5d5695f3bf",
+      "publishedAt": "2026-12-09",
+      "title": "제2차 격년투명성보고서(BTR) 국가기후위기대응위원회 심의·의결",
+      "category": "상쇄·외부사업",
+      "summary": "▷ 온실가스 통계, 감축정책, 적응, 개발도상국 지원 등 기후정책 전반의 이행상황 국제사회에 제출 기후에너지환경부(장관 김성환)는 파리협정에 따라 2년마다 유엔(UN)에 제출하는 제2차 격년투명성보고서(BTR, 이하 보고서)*를 관계부처 합동으로 마련하여, 12월 9일 오전 정부서울청사에서 열리는 국가기후위기대응위원회 전체 회의에서 심의·의결한다고 밝혔다. * Biennial Transparency Report : 당사국의 온실가스 통계, 감축목표 이행진전, 감축정책·전망, 적응·지원 등 기후정책 전반의 이행상황을 공개하는 보고서 이번 보고서의 주요 내용은 2030년 국가 온실가스 감축목표(NDC)의 2024년까지 이행 실적 등이며, 기준연도(2018년) 대비 2024년 18.9% 감축 등 우리나라 온실가스 배출량의 지속적인 감소 추세를 담았다. 이는 석탄 발전 감소와 재생에너지·원전 등 무탄소 발전 확대로, 경제가 성장하는 가운데에도 배출량은 연평균 2% 감소하는 탈동조화가 지속되고 있음을 보여준다. * 2006 IPCC 지침(7대 온실가스)에 따라 1990∼2024년 배출·흡수량 보고 또한, 재생에너지 보급 확대, 노후 석탄발전 폐쇄 등 80개 주요 감축정책의 성과를 소개하고, 나아가 1,000조 원 규모의 재원을 투입하는 한국형 녹색대전환(K-GX) 전략 등 현 정부가 새롭게 추진하는 감축 노력도 보여주었다. 그 밖에도 제4차 국가 기후위기 적응대책(’26∼’30)과 이행점검 결과 등 적응 정책을 소개하고, 2024년 개발도상국 기후 양자 재정지원 실적(약 35억 8,700만 달러, 약정액 기준)을 포함한 국제사회 기여 성과도 담았다. 아울러, 파리협정 제6.2조에 따른 국제감축실적 활용 초기보고서를 부록으로 처음 담았다. 보고서는 영문 번역 등을 거쳐 12월 말 유엔에 제출되며, 내년에 유엔 기술전문가팀의 검토를 받게 된다. 제1차 보고서는 지난 3월 국제 전문가들이 방한하여 점검한 바 있으며, 이번 보고서는 당시 권고사항을 반영하여 정확성과 완결성을 높였다. 제출된 영문보고서는 유엔의 기후변화 소관 기구인 기후변화협약* 누리집(unfccc.int)에, 국문 보고서는 기후에너지환경부 누리집(mcee.go.kr)에 게재된다. * UNFCCC : UN Framework Convention on Climate Change 붙임 제2차 격년투명성보고서 개요. 끝.",
+      "source": "기후부 보도자료",
+      "sourceType": "official",
+      "section": "press",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=1000&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1914800",
+      "matchedKeywords": [
+        "국제감축",
+        "감축실적"
+      ],
+      "matchedFields": [
+        "content"
+      ],
+      "keywordScope": "direct"
+    },
     {
       "id": "e650fd0943ba4328",
       "publishedAt": "2026-12-09",
@@ -683,7 +738,16 @@
       "matchedFields": [
         "content"
       ],
-      "keywordScope": "direct"
+      "keywordScope": "direct",
+      "previousTaxonomyClassification": {
+        "keywordScope": "direct"
+      },
+      "taxonomyRetention": {
+        "status": "retained_unmatched",
+        "reason": "NO_CURRENT_TAXONOMY_MATCH",
+        "taxonomyVersion": "2026-09-11-v1-user-38-events",
+        "recordKey": "climate|1914410"
+      }
     },
     {
       "id": "b1eeba18b079420b",
@@ -700,10 +764,30 @@
         "재생에너지"
       ],
       "matchedFields": [
-        "content",
         "title"
       ],
-      "keywordScope": "direct"
+      "keywordScope": "related",
+      "eventMatches": [
+        {
+          "id": "renewables_rps",
+          "label": "재생에너지·RPS",
+          "scope": "related",
+          "matchedTerms": [
+            "재생에너지"
+          ],
+          "matchedFields": [
+            "title"
+          ]
+        }
+      ],
+      "eventIds": [
+        "renewables_rps"
+      ],
+      "eventTypes": [
+        "재생에너지·RPS"
+      ],
+      "eventPrimary": "재생에너지·RPS",
+      "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
       "id": "9defbbb0730e3ec2",
@@ -721,7 +805,16 @@
       "matchedFields": [
         "title"
       ],
-      "keywordScope": "related"
+      "keywordScope": "direct",
+      "previousTaxonomyClassification": {
+        "keywordScope": "related"
+      },
+      "taxonomyRetention": {
+        "status": "retained_unmatched",
+        "reason": "NO_CURRENT_TAXONOMY_MATCH",
+        "taxonomyVersion": "2026-09-11-v1-user-38-events",
+        "recordKey": "climate|1914280"
+      }
     },
     {
       "id": "cfe963d51bbc7179",
@@ -101813,8 +101906,8 @@
     }
   ],
   "collectionMode": "incremental",
-  "queryStartDate": "2026-10-10",
-  "queryEndDate": "2026-12-09",
+  "queryStartDate": "2026-10-11",
+  "queryEndDate": "2026-12-10",
   "climateKeywordExpansion": {
     "version": "2026-09-11-v1-38-topics",
     "sharedWith": "산업부 보도자료·공지사항",
@@ -101935,8 +102028,8 @@
       ]
     },
     "collectionMode": "incremental",
-    "queryStartDate": "2026-10-10",
-    "queryEndDate": "2026-12-09"
+    "queryStartDate": "2026-10-11",
+    "queryEndDate": "2026-12-10"
   },
   "policyEventTaxonomy": {
     "version": "2026-09-11-v1-user-38-events",
@@ -101949,8 +102042,8 @@
     "krxRule": "배출권시장 전용 공지 전체를 direct로 보존하고 세부 이벤트를 태깅"
   },
   "retentionAudit": {
-    "previousUnique": 1731,
-    "currentUnique": 1734,
+    "previousUnique": 1734,
+    "currentUnique": 1737,
     "missing": 0
   }
 }
