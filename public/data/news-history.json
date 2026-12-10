@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-10T10:20:30+09:00",
+  "generatedAt": "2026-12-10T12:33:33+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3075,
+  "itemCount": 3080,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-10",
   "sourceCommitsScanned": 0,
@@ -35,6 +35,29 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "ab78411f811cc92a",
+      "publishedAt": "2026-12-10",
+      "title": "캐나다, 2030년 온실가스 감축 목표 달성 실패 전망… 탄소 중립 전략 개...",
+      "category": "시장·가격",
+      "summary": "산업 부문의 탄소시장 도 강화한다. 기업이 장기적인 탄소 가격을 예측할 수 있도록 제도를 개선하고 지역별 탄소시장 의 정합성을 높여 민간의 탄소 감축 투자를 유도할 계획이다. 캐나다 정부는 이 같은 조치를...",
+      "source": "hellot.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hellot.net/news/article.html?no=117068",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "hellot.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "해외"
     },
     {
       "id": "596e5ea48b9002a8",
@@ -179,6 +202,106 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "ca8836ae578574a7",
+      "publishedAt": "2026-12-10",
+      "title": "[ESGX 이슈 5] 정부, 첫 순환경제 법정계획 확정…폐기물 매립률 절반으...",
+      "category": "제도",
+      "summary": "정부의 온실가스 감축계획이 법정 배출 한도 준수를 충분히 뒷받침하지 못한다며 위법 판결을 내렸다. 9일... 배출권 거래제 개편만으로 단기간에 필요한 감축 효과를 확보하기 어렵다고도 판단했다. 다만 재판부는...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2659287",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "41f0620bc30b943e",
+      "publishedAt": "2026-12-10",
+      "title": "K-MSR 도입 앞둔 배출권 시장…산업계 참여 확대에 조달 전략 중요성↑",
+      "category": "유상경매",
+      "summary": "한국형 시장안정화제도(K-MSR) 도입과 유상 할당 확대를 앞두고 배출권 경매 시장에 참여하는 기업들이 늘어날 것으로 전망된다. 그동안 발전사 중심으로 운영됐던 경매 시장에 다른 할당대상업체들도 관심을 보이면서...",
+      "source": "electimes.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=375922",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "전기신문",
+        "electimes.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "a0cf61d904ef33dd",
+      "publishedAt": "2026-12-10",
+      "title": "DL이앤씨, 기후변화 대응 역량 인정 받았다…CDP 최고등급 획득",
+      "category": "제도",
+      "summary": "한편 DL이앤씨는 지난해까지 건설업 온실가스 목표관리제를 적용받았으며 올해부터 온실가스 배출권 거래제 할당 대상 기업으로 편입됐다. 협력업체 등 기업의 가치사슬 전반에서 발생하는 기타 간접 온실가스...",
+      "source": "socialvalue.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.socialvalue.kr/news/view/1065575385946541",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "socialvalue.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "14e6d0a94a220a59",
+      "publishedAt": "2026-12-10",
+      "title": "12월 1주차 해외 ESG 핫클립",
+      "category": "시장안정",
+      "summary": "Environment(환경) EU, 탄소 배출권 비축 한도 4억→7억개… 소각 물량 줄여 가격 급등 대비 유럽의회가 11월 24일 EU 배출권 거래제(ETS) 시장안정준비제도(MSR) 개정안을 찬성 403표, 반대 78표로 가결했다. 집행위원회가 4월...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=31061",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "해외"
     },
     {
       "id": "0b8d3bdae8be2022",
@@ -410,9 +533,9 @@
         "m-i.kr",
         "wikileaks-kr.org",
         "ppss.kr",
+        "에너지데일리",
         "energydaily.co.kr",
         "newsdream.kr",
-        "에너지데일리",
         "pressian.com",
         "fnnews.com"
       ],
@@ -21960,6 +22083,8 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "냉동공조저널",
+        "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
@@ -21968,10 +22093,8 @@
         "donga.com",
         "포쓰저널",
         "4th.kr",
-        "newstree.kr",
-        "냉동공조저널",
-        "Chosunbiz",
         "뉴스;트리",
+        "newstree.kr",
         "파인드비",
         "ESG경제",
         "대한일보",
@@ -21984,8 +22107,8 @@
         "esgeconomy.com"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 22,
       "region": "국내"
@@ -22515,10 +22638,10 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "마켓인",
         "edaily.co.kr",
         "dt.co.kr",
         "biz.chosun.com",
-        "마켓인",
         "www.dt.co.kr",
         "이투데이",
         "이데일리",
@@ -22571,8 +22694,8 @@
         "아주경제"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 54,
       "region": "국내"
