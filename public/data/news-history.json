@@ -1,17 +1,65 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-11T00:42:19+09:00",
+  "generatedAt": "2026-12-11T03:50:18+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3099,
+  "itemCount": 3101,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-10",
+  "latestPublishedAt": "2026-12-11",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "f0de6e6433b4833e",
+      "publishedAt": "2026-12-11",
+      "title": "유엔아동기금 유니세프 창설… 온실가스 감축을 위한 교토 의정서 채택",
+      "category": "제도",
+      "summary": "또 국가들이 보다 효율적으로 감축 목표를 달성할 수 있도록 온실가스 배출권 을 거래하는 등의 제도도 마련했습니다.[진행자] 그런데 모든 국가에 온실가스 감축 의무가 부과된 것은 아니었죠?[기자] 그렇습니다. 교토...",
+      "source": "voakorea.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.voakorea.com/a/8233387.html",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "voakorea.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "8bfd80012093be61",
+      "publishedAt": "2026-12-11",
+      "title": "서부발전, 지역사회공헌 인정기관 선정…ESG 경영 전 분야 '최고 단계'",
+      "category": "상쇄·외부사업",
+      "summary": "환경 부문에서는 약 23만톤의 온실가스 상쇄 배출권 을 확보하고 대기오염물질 배출을 줄이는 한편 농가와 지역마을을 대상으로 친환경 지원사업을 확대해 지역사회와 함께 탄소중립을 실천해 온 점이 높은 평가를 받았다....",
+      "source": "e-platform.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.e-platform.net/news/articleView.html?idxno=107802",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "상쇄배출권"
+      ],
+      "duplicateSources": [
+        "e-platform.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "282fcf2ac6ff78e8",
       "publishedAt": "2026-12-10",
