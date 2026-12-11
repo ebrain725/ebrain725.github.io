@@ -1,22 +1,22 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-11T13:14:36+09:00",
+  "generatedAt": "2026-12-11T15:18:00+09:00",
   "status": "verified",
   "retentionPolicy": "append-only",
   "counts": {
-    "currentPoliciesNewsBefore": 2889,
-    "archiveRowsBefore": 3110,
-    "archiveUniqueBefore": 3110,
-    "currentArchiveUnion": 3117,
-    "finalNewsCount": 3117,
+    "currentPoliciesNewsBefore": 2898,
+    "archiveRowsBefore": 3117,
+    "archiveUniqueBefore": 3117,
+    "currentArchiveUnion": 3126,
+    "finalNewsCount": 3126,
     "nonNewsCount": 4593,
-    "policyItemsAfter": 7710
+    "policyItemsAfter": 7719
   },
   "coverage": {
     "earliestPublishedAt": "2026-08-06",
     "latestPublishedAt": "2026-12-11"
   },
-  "safetyFloor": 3110,
+  "safetyFloor": 3117,
   "allowNewsDecrease": false,
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
@@ -24,6 +24,6 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "sha256": {
-    "newsItems": "3806a03b246445f5acc6eb848e289a3afdbb8b0a0dc7c9c1ac2ec2f84b4e2f06"
+    "newsItems": "98583df2068956bd5336138e129e1aaca29a1f93c2c54d65cac5a2314b228c22"
   }
 }

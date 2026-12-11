@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-11T13:14:36+09:00",
+  "generatedAt": "2026-12-11T15:18:00+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3117,
+  "itemCount": 3126,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-11",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,30 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "4c4a16b01f196cdc",
+      "publishedAt": "2026-12-11",
+      "title": "한국전력, 전력 구입비 늘어난 3분기…장중 주가 2만6,850원",
+      "category": "제도",
+      "summary": "증권사 자료는 월성 1호기 원상복구 관련 충당부채와 온실가스 배출권 비용도 3분기 비용에 영향을 줬다고 분석했다. 후속 실적에서는 전력 구매단가와 연료비 외에 일회성 비용이 얼마나 줄었는지 확인할 수...",
+      "source": "job-post.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244720",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "job-post.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "8cb96ea2b819c8c7",
       "publishedAt": "2026-12-11",
@@ -37,6 +61,29 @@
       "region": "국내"
     },
     {
+      "id": "4321ec15fb2bbe0c",
+      "publishedAt": "2026-12-11",
+      "title": "탄소 중립이 여는 새 시장 …히트펌프·해상풍력·전력망, 韓 성장동력으...",
+      "category": "제도",
+      "summary": "삼정KPMG는 12월 보고서 '저 탄소 시장 기회를 산업 성장으로'에서 히트펌프, 해상풍력, 전력망을 국내 산업의 주요 성장 분야로 제시했다. 한국은 공조·냉난방, 조선·해양플랜트, 철강·기계, 전력기기 등 기존...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17743",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "f0de6e6433b4833e",
       "publishedAt": "2026-12-11",
       "title": "유엔아동기금 유니세프 창설… 온실가스 감축을 위한 교토 의정서 채택",
@@ -53,6 +100,30 @@
       ],
       "duplicateSources": [
         "voakorea.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "d72d8cd846231f00",
+      "publishedAt": "2026-12-11",
+      "title": "양승조 사장, NTT 방재 협력·안전점검 직접 챙겨…수자원공사, 탄소배...",
+      "category": "상쇄·외부사업",
+      "summary": "한국수자원공사가 누수 저감 성과를 탄소 배출권 으로 인정받는 전용 방법론을 확보하며 기후위기 대응력을... 한국수자원공사에 따르면 국내외에서 탄소 배출권 인정에 활용되는 승인 방법론 730여 건 가운데 유수율 제고...",
+      "source": "dailypop.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.dailypop.kr/news/articleView.html?idxno=105689",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "dailypop.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -133,6 +204,30 @@
       "region": "국내"
     },
     {
+      "id": "257156e19c41a22a",
+      "publishedAt": "2026-12-11",
+      "title": "부산시 ‘핀테크 허브’ 입주기업 59개사 지원…투·융자 유치 4배 급증",
+      "category": "제도",
+      "summary": "금융· 탄소 배출권 모델 확장 등으로 기술력을 인정받았다. 에버에스지와 웨이브앤바이브 역시 AI 녹색금융 솔루션과 식음료 사업의 해외 진출을 통해 새로운 시장 을 개척하고 있다. 시는 앞으로도 유망 핀테크 기업의...",
+      "source": "kookje.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261211.99099003805",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "kookje.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "131e03674171c69e",
       "publishedAt": "2026-12-11",
       "title": "부산 핀테크허브 입주기업 매출 3500억 전망…투·융자 유치 1025억",
@@ -182,6 +277,30 @@
       "region": "국내"
     },
     {
+      "id": "af2b64af8ff276ae",
+      "publishedAt": "2026-12-11",
+      "title": "부산 핀테크 기업 성장세 뚜렷…올해 매출 3500억 전망",
+      "category": "제도",
+      "summary": "금융과 탄소 배출권 관련 모델에서도 확장 성과를 냈다. 에버에스지와 웨이브앤바이브는 각각 AI 기반 녹색금융 솔루션과 식음료(F&B) 사업의 해외 진출을 추진하며 새로운 시장 개척에 나섰다. 부산 핀테크 허브는 2019년...",
+      "source": "inews24.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.inews24.com/view/2036392",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "inews24.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "92464282f290bfa2",
       "publishedAt": "2026-12-11",
       "title": "볏짚·왕겨·가축분으로 숯 만들어 돈 번다…탄소 배출권 거래 길 열려",
@@ -218,7 +337,8 @@
       "url": "https://news.cpbc.co.kr/article/1177635?division=NAVER",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "배출권거래제"
       ],
       "duplicateSources": [
         "cpbc.co.kr"
@@ -298,6 +418,78 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "f0e94d6a0b82e478",
+      "publishedAt": "2026-12-11",
+      "title": "가스공사, 대구시와 매립가스 자원화 협력…수소·고체탄소 생산 추진",
+      "category": "제도",
+      "summary": "한편 대구시는 방천리 매립장에서 포집·정제한 매립가스를 한국지역난방공사에 공급해 성서지역 난방에 활용하고 있다. 지난 9월에는 해당 매립가스 자원화 사업을 통해 탄소 배출권 21만9432톤을 추가로 확보했다.",
+      "source": "socialvalue.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.socialvalue.kr/news/view/1065592066835551",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "socialvalue.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "7d430f7915ab0c1b",
+      "publishedAt": "2026-12-11",
+      "title": "가스 공사, 대구시와 매립 가스 활용 수소 생산 실증 추진",
+      "category": "제도",
+      "summary": "지난 9월에는 해당 사업의 2023~2024년 온실가스 감축 실적을 인정받아 약 66억원 상당의 탄소 배출권 21만9432t을 추가 확보했다. 가스 공사도 탄소중립 에너지원 개발 사업의 하나로 천연 가스 를 열분해해 수소와 고체탄소를...",
+      "source": "the-biz.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733303",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "the-biz.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "68278d6807a31dab",
+      "publishedAt": "2026-12-11",
+      "title": "【플랜잇의 전환이야기】같은 바다, 서로 다른 항로",
+      "category": "제도",
+      "summary": "유럽연합은 해운을 배출권 거래제(EU ETS)에 편입했고, FuelEU Maritime을 통해 선박이 사용하는 에너지의... 유럽연합의 배출권 거래제와 FuelEU Maritime은 이미 기업의 운항과 연료 선택에 영향을 미치고 있다. 2026년부터는 해운...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=31093",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "aaf51d014280e8be",
@@ -398,6 +590,32 @@
         "Google News RSS"
       ],
       "duplicateCount": 4,
+      "region": "국내"
+    },
+    {
+      "id": "ec02f2939064bda4",
+      "publishedAt": "2026-12-11",
+      "title": "AI 거품 논란 넘어 전력 인프라로…LS ELECTRIC·대한전선 수주 모멘텀 ...",
+      "category": "시장·가격",
+      "summary": "탄소 배출권 시장 도 강세를 이어갔다. 온실가스 배출권인 KAU26 가격은 10일 종가 기준 톤당 2만9800원으로 전주보다 1.4% 상승했다. 연초 대비 상승률은 186.5%에 달했다. 배출권 가격 상승이 지속되면 기업들의 탄소 배출 비용...",
+      "source": "pinpointnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513361",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "pinpointnews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -3282,6 +3500,9 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "fnnews.com",
+        "hankyung.com",
+        "한국경제",
         "kfenews.co.kr",
         "apnews.kr",
         "edaily.co.kr",
@@ -3296,8 +3517,6 @@
         "dailypop.kr",
         "thefirstmedia.net",
         "dailian.co.kr",
-        "hankyung.com",
-        "한국경제",
         "mediapen.com",
         "whitepaper.co.kr",
         "sidae.com",
@@ -3326,8 +3545,7 @@
         "pointe.co.kr",
         "view.asiae.co.kr",
         "m-i.kr",
-        "businessplus.kr",
-        "fnnews.com"
+        "businessplus.kr"
       ],
       "searchProviders": [
         "NAVER API HUB",
