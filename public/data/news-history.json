@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-11T08:20:43+09:00",
+  "generatedAt": "2026-12-11T10:15:55+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3106,
+  "itemCount": 3110,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-11",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,30 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "8cb96ea2b819c8c7",
+      "publishedAt": "2026-12-11",
+      "title": "탄소크레딧 인증도 디지털 전환…골드스탠다드, 디지털 MRV 본격 도입",
+      "category": "상쇄·외부사업",
+      "summary": "탄소감축 방법론 자체를 컴퓨터가 읽고 처리할 수 있는 형태로 전환하고, 국가별 탄소 배출권 등록부 및... 통한 온실가스 감축 방법론이다. 특히 지난 10월 8일 공개된 G-RESET 방법론은 재생에너지 발전뿐 아니라...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=31077",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "f0de6e6433b4833e",
       "publishedAt": "2026-12-11",
@@ -77,6 +101,79 @@
       ],
       "duplicateSources": [
         "newspim.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "6349c2f2118e9947",
+      "publishedAt": "2026-12-11",
+      "title": "부산 핀테크 허브 입주기업 성장세...전년비 매출 2.4배·투자 4배 ↑",
+      "category": "제도",
+      "summary": "및 탄소 배출권 모델 확장 등을 통해 기술사업화 성과를 거뒀다. 에버에스지와 웨이브앤바이브도 각각 AI 기반 녹색금융 솔루션과 식음료(F&B) 사업의 해외 진출을 통해 새로운 시장 개척에 나서고 있다. 시는 이런 성과를...",
+      "source": "fnnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.fnnews.com/news/202612110920560587",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "gukjenews.com",
+        "fnnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "92464282f290bfa2",
+      "publishedAt": "2026-12-11",
+      "title": "볏짚·왕겨·가축분으로 숯 만들어 돈 번다…탄소 배출권 거래 길 열려",
+      "category": "상쇄·외부사업",
+      "summary": "볏짚과 왕겨, 가축분으로 만든 숯을 농경지에 뿌려 탄소를 저장하고 이를 배출권 시장에서 거래해 추가... 한국농업기술진흥원은 제72차 배출량 인증위원회에서 바이오차(Biochar)를 활용한 배출권 거래제 외부사업 방법론이...",
+      "source": "biz.heraldcorp.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://biz.heraldcorp.com/article/10966312?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "biz.heraldcorp.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "e554692ed6e698bb",
+      "publishedAt": "2026-12-11",
+      "title": "농업부산물·가축분 바이오차, 온실가스 감축실적 인정 길 열려",
+      "category": "상쇄·외부사업",
+      "summary": "농진원, 바이오차 활용 외부사업 방법론 최초 등록 승인 농경지 탄소 장기 저장… 배출권 거래 통한 추가 수익... 한국농업기술진흥원(원장 이석형, 이하 농진원)은 제72차 배출량 인증위원회에서 바이오차를 활용한 배출권 ...",
+      "source": "livesnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.livesnews.com/news/article.html?no=66924",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "livesnews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -3017,7 +3114,6 @@
         "edaily.co.kr",
         "cnbizm.com",
         "newsian.co.kr",
-        "sidae.com",
         "mediapen.com",
         "lkp.news",
         "finomy.com",
@@ -3028,10 +3124,11 @@
         "whitepaper.co.kr",
         "dailypop.kr",
         "thefirstmedia.net",
-        "etoday.co.kr",
         "dailian.co.kr",
         "hankyung.com",
         "한국경제",
+        "sidae.com",
+        "etoday.co.kr",
         "pinpointnews.co.kr",
         "greenpostkorea.co.kr",
         "koreastocknews.com",
@@ -23297,9 +23394,9 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "마켓인",
         "edaily.co.kr",
         "biz.chosun.com",
-        "마켓인",
         "dt.co.kr",
         "www.dt.co.kr",
         "이투데이",
@@ -23353,8 +23450,8 @@
         "아주경제"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 54,
       "region": "국내"
