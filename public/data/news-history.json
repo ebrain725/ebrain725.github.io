@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-11T15:18:00+09:00",
+  "generatedAt": "2026-12-11T18:16:08+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3126,
+  "itemCount": 3131,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-11",
   "sourceCommitsScanned": 0,
@@ -132,6 +132,29 @@
       "region": "국내"
     },
     {
+      "id": "34c95a3dee6ec5a8",
+      "publishedAt": "2026-12-11",
+      "title": "스마트 에너지 위크 2026 참관기",
+      "category": "제도",
+      "summary": "이는 일본의 탈 탄소 시장 이 태양광과 배터리 등 전력 분야뿐 아니라 산업용 보일러, 열교환기, 단열재, 폐열 회수 및 히트펌프 등 제조업의 에너지 효율 개선 분야로 확대되고 있음을 보여준다. 기업 인터뷰...",
+      "source": "dream.kotra.or.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=110&CONTENTS_NO=1&bbsGbn=245&bbsSn=245&pNttSn=245498",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "dream.kotra.or.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "해외"
+    },
+    {
       "id": "ea71c852cc803d5b",
       "publishedAt": "2026-12-11",
       "title": "수자원공사, 수돗물 누수 줄여 온실가스 감축 실적 확보",
@@ -172,6 +195,30 @@
       ],
       "duplicateSources": [
         "e-platform.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "56c503bbd8128912",
+      "publishedAt": "2026-12-11",
+      "title": "상생 업고 R&D 실리 챙겼다··· 가스 공사 '비전 2035' 첫발",
+      "category": "제도",
+      "summary": "하지만 연소 과정에서 온실가스 인 이산화탄소(CO₂)가 배출돼 탄소 배출권 구매 등 환경 비용 부담이 뒤따르는 데다, 열 손실과 배관 설치 비용 때문에 매립장 인근 지역난방에만 제한적으로 공급해야 해 수익성에 한계가...",
+      "source": "newsfreezone.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724125",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "newsfreezone.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -268,12 +315,13 @@
       ],
       "duplicateSources": [
         "gukjenews.com",
-        "fnnews.com"
+        "fnnews.com",
+        "pk.newdaily.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -490,6 +538,53 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "8d873742a6f4fb58",
+      "publishedAt": "2026-12-11",
+      "title": "“기후공시, ESG 부서만의 일 아니다…재무·사업전략과 연계해야”",
+      "category": "시장·가격",
+      "summary": "에너지 가격 상승과 배출권 구매 비용 증가는 기업의 수익성과 현금흐름을 악화시키는 요인인 반면, 친환경 제품 수요 증가는 매출 확대의 기회가 될 수 있다는 것이다. 기업의 기후변화 대응 역량은 투자자가 평가하는...",
+      "source": "magazine.hankyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://magazine.hankyung.com/business/article/202612114266b",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "magazine.hankyung.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "44f20e493372f42a",
+      "publishedAt": "2026-12-11",
+      "title": "[컴업 2026] 육상에서 선박 매연·탄소 정밀 추적…데이터플레어, '에미...",
+      "category": "제도",
+      "summary": "국제해사기구(IMO)의 2050년 탄소중립 목표와 해운 분야 탄소세· 배출권 거래제 강화에 따라 항만 내 선박 배출가스 관리 수요는 빠르게 커지고 있다. 그러나 모든 선박에 개별 계측 장비를 탑재하려면 막대한 비용이...",
+      "source": "digitalchosun.dizzo.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180143.html",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "digitalchosun.dizzo.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "aaf51d014280e8be",
@@ -1082,6 +1177,31 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "5e140182594ccb19",
+      "publishedAt": "2026-12-10",
+      "title": "[온실가스 배출권] 12월 10일 KAU26, 2만9800원 지속",
+      "category": "시장·가격",
+      "summary": "[온실가스 배출권] 12월 10일 KAU26, 2만9800원 지속 데일리e뉴스",
+      "source": "데일리e뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hUFhVYWlrdmhydkp2SzQ1UUdveklMUFNfYzcydXhZZGYwLVZxSUdnU2h3blFLWGM2N3Z6ZjZpZlFYQnNyaXRMR3dsUC1YWVlsVkFVRmZCRWluQW9OZVhaalg0a3VvWWhFR005SnppZw?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "데일리e뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
     },
     {
       "id": "3187f59c8b3eb6fc",
@@ -7881,7 +8001,8 @@
       "matchedKeywords": [
         "배출권",
         "배출권거래제",
-        "온실가스 배출권"
+        "온실가스 배출권",
+        "상쇄배출권"
       ],
       "duplicateSources": [
         "esgeconomy.com"
@@ -20975,12 +21096,14 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "스트레이트뉴스",
         "straightnews.co.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
