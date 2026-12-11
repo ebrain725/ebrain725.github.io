@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-11T21:16:57+09:00",
+  "generatedAt": "2026-12-12T00:43:35+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3132,
+  "itemCount": 3133,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-11",
   "sourceCommitsScanned": 0,
@@ -710,6 +710,29 @@
         "Google News RSS"
       ],
       "duplicateCount": 4,
+      "region": "국내"
+    },
+    {
+      "id": "93af87fdd9a9281b",
+      "publishedAt": "2026-12-11",
+      "title": "KMI, 블루카본 탄소시장 세미나 개최",
+      "category": "제도",
+      "summary": "KMI, 블루카본 탄소시장 세미나 개최 한국해운신문",
+      "source": "한국해운신문",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zWkpUVWRPNktJRWtwMGYycURKajBtVGVzdGZQM0RrdjFpSnBwLWNWREJFel9hMm9zWFpqWHlhTmxya1FyNzVnX05LOFNVc3gtWGlzYV9uaklCVnRyT1Z4amhOeVZmYkRDQzdSUHFJQmFGZWM?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "한국해운신문"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
       "region": "국내"
     },
     {
@@ -6341,12 +6364,14 @@
         "유상할당"
       ],
       "duplicateSources": [
-        "khan.co.kr"
+        "khan.co.kr",
+        "경향신문"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -23383,9 +23408,9 @@
         "korea.kr",
         "todayenergy.kr",
         "kukinews.com",
-        "hansbiz.co.kr",
         "동아일보",
         "donga.com",
+        "hansbiz.co.kr",
         "포쓰저널",
         "4th.kr",
         "뉴스;트리",
@@ -23933,8 +23958,8 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
-        "마켓인",
         "biz.chosun.com",
+        "마켓인",
         "edaily.co.kr",
         "dt.co.kr",
         "www.dt.co.kr",
@@ -23989,8 +24014,8 @@
         "아주경제"
       ],
       "searchProviders": [
-        "Google News RSS",
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "duplicateCount": 54,
       "region": "국내"
