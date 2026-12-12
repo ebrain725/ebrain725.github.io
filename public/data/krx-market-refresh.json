@@ -1,15 +1,15 @@
 {
   "version": "krx-market-refresh-2",
-  "trade_date": "2026-12-10",
+  "trade_date": "2026-12-11",
   "status": "source_not_current",
   "coverage": "full_quotes",
   "source_type": "authorized_open_api",
   "full_quotes": {
-    "trade_date": "2026-12-10",
+    "trade_date": "2026-12-11",
     "source_type": "authorized_open_api",
     "source_url": "https://data-dbg.krx.co.kr/svc/apis/gen/ets_bydd_trd",
-    "workflow_run_id": "48780936767",
-    "sha256": "abf322a4ec953910bc2cb1606e54c4b4349466c601d68ce44817cd5cd0a94d89",
+    "workflow_run_id": "48974068404",
+    "sha256": "f6d2452fb8c1d3f47642718013e5da06ad3da957420c6df3e78db3e16f291116",
     "symbol_count": 5
   },
   "representative_report": {
@@ -29,13 +29,13 @@
     "full_quote_comparison": "unavailable"
   },
   "last_quote_attempt": {
-    "status": "no_matching_rows",
-    "requested_trade_date": "2026-12-12",
-    "observed_trade_date": null,
+    "status": "collected",
+    "requested_trade_date": "2026-12-11",
+    "observed_trade_date": "2026-12-11",
     "source_type": "authorized_open_api",
-    "detail": "HTTP_200_EMPTY_PRICE_LIST; site=HTTP_403",
-    "attempted_at": "2026-12-12T08:50:26+09:00",
-    "workflow_run_id": "48900996216"
+    "detail": null,
+    "attempted_at": "2026-12-12T21:27:43+09:00",
+    "workflow_run_id": "48974068404"
   },
-  "collected_at": "2026-12-12T08:50:27+09:00"
+  "collected_at": "2026-12-12T21:27:43+09:00"
 }
