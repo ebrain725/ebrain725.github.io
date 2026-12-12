@@ -1,17 +1,92 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-13T00:05:06+09:00",
+  "generatedAt": "2026-12-13T07:37:33+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3136,
+  "itemCount": 3143,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-12",
+  "latestPublishedAt": "2026-12-13",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "344e13db2d967f55",
+      "publishedAt": "2026-12-13",
+      "title": "호주 전력망 배터리 저장용량 29.8GWh…2025년 말의 2.5배",
+      "category": "제도",
+      "summary": "호주 청정에너지규제기관(CER)은 2026년 3분기 탄소시장 보고서에서 이 같은 전국 집계치를 공개했다. 새로 가동한 배터리 사업의 평균 저장용량은 2025년 265메가와트시(MWh)에서 2026년 621MWh로 늘었다. 3분기에...",
+      "source": "vegannews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=421258",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "vegannews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "해외"
+    },
+    {
+      "id": "77aaf87ec6c07dae",
+      "publishedAt": "2026-12-13",
+      "title": "폴란드·이탈리아 반대에 무산된 유럽연합 탄소시장 개혁 합의",
+      "category": "제도",
+      "summary": "회의에서는 향후 10년간 추진할 온실가스 감축 속도와 산업 부문 무상 배출권 할당 규모, 에너지 전환 재원 조달 방안을 놓고 회원국 간 이견이 좁혀지지 않았다. 특히 2028년부터 탄소 배출권 거래제를 건물과 도로 수송...",
+      "source": "g-enews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.g-enews.com/view.php?ud=202612121802292392bd56fbc3c_1",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장",
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "글로벌이코노믹",
+        "g-enews.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "해외"
+    },
+    {
+      "id": "802d0c955eaee517",
+      "publishedAt": "2026-12-13",
+      "title": "기획/ 천년고찰 숲을 지켜라 ③ 재선충 확산 막으려면",
+      "category": "제도",
+      "summary": "활엽수림은 내화수림대 역할을 하고 재선충병에 대한 취약성을 낮출 뿐만 아니라 탄소 배출권 조림과 임산물·목재 생산 등 지속가능한 산림경영의 대안이 될 수 있다는 설명이다. 지켜야 할 소나무 숲은 철저히 보호하되...",
+      "source": "ibulgyo.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.ibulgyo.com/news/articleView.html?idxno=445091",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "ibulgyo.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "6550c97e34202042",
       "publishedAt": "2026-12-12",
@@ -2715,6 +2790,29 @@
       "region": "해외"
     },
     {
+      "id": "bf4547a88ed8ee4c",
+      "publishedAt": "2026-12-09",
+      "title": "[더밸류 브리핑] 오늘의 증권사 소식...SK증권·금투협",
+      "category": "제도",
+      "summary": "CEO와 주요 경영진의 성과평가에도 지속가능성 공시 검증과 온실가스 감축 등 관련 지표를 적용했다.... 2021년 국내 증권사 최초로 배출권 거래시장 시장조성자로 선정됐으며, 2023년에는 국내 민간 금융기관 최초로...",
+      "source": "thevaluenews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204197",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "thevaluenews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "1bf00c9162270b95",
       "publishedAt": "2026-12-09",
       "title": "[기후의 해, 사라진 국회 ①] 기후특위, 권한 쥐고도 법안·소통·감사 ...",
@@ -2879,7 +2977,6 @@
         "srtimes.kr",
         "newsdream.kr",
         "thefairnews.co.kr",
-        "thevaluenews.co.kr",
         "polinews.co.kr",
         "ttlnews.com",
         "fetv.co.kr",
@@ -2889,6 +2986,7 @@
         "updownnews.co.kr",
         "enewstoday.co.kr",
         "bizwnews.com",
+        "thevaluenews.co.kr",
         "kfenews.co.kr",
         "kpinews.kr",
         "news2day.co.kr",
@@ -4789,6 +4887,29 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "e406994e07bc2ac4",
+      "publishedAt": "2026-12-07",
+      "title": "탄소 포집부터 갯벌 복원까지…정부, 탄소감축 실적 배출권 인정 확대",
+      "category": "제도",
+      "summary": "탄소 포집부터 갯벌 복원까지…정부, 탄소감축 실적 배출권 인정 확대 에너지프로슈머",
+      "source": "에너지프로슈머",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vSDNUTDBHLUh3dDNPcVl0SjE1U3kxNDBGQUpVOXh1QW9NYndDY0x3Rmo4dnFpa1hZQXhNdDExNG5DZ3FyOE94ZjJINjQ?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "에너지프로슈머"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
       "region": "국내"
     },
     {
@@ -7404,6 +7525,29 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "3ffd1aa6e46420bb",
+      "publishedAt": "2026-12-04",
+      "title": "CCU 감축 방법론 국내 첫 등록…KTR, 배출권거래 인정 길 열어",
+      "category": "상쇄·외부사업",
+      "summary": "CCU 감축 방법론 국내 첫 등록…KTR, 배출권거래 인정 길 열어 수소신문",
+      "source": "수소신문",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtZ3YxRlRpYk5PSHhib3FwbFRJQ2pVeDZYNENmdDJPTng5MDdLRWdmM3REeW9yS0ZFZVR0SFFZcTloY2JVR0lscFFWcXpoT0RHbVpyRVoxWEIxSGhQOVVoZmxYbWhmeERRam1qTGdTdTTSAXRBVV95cUxNZXpQVUdYdldRTVFONC00UVZ4eDlOcnNCQnpNWFEzdEdKSzZFb2NUajh2TmVlbkF6ZTUzYUVoclFrdm14ZDdZWDVTdmF2ZERPY3ZOeXNHOExsbkU0eS1FV1hyS01PYUFlaExZeUZfZTNEbGoxaw?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "수소신문"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
     },
     {
       "id": "650db6c50327513c",
@@ -17475,6 +17619,29 @@
       "region": "국내"
     },
     {
+      "id": "22a0c090619794ec",
+      "publishedAt": "2026-11-23",
+      "title": "EU·영국, 탄소시장 다시 잇는다…CBAM 장벽 완화",
+      "category": "제도",
+      "summary": "EU·영국, 탄소시장 다시 잇는다…CBAM 장벽 완화 넷제로뉴스",
+      "source": "넷제로뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nZGRoeTBtMEhTU2FGOUpyNjktallXaXJYWmhISDBEelh0MjY0WU9NbFpBRExuSFF4WW1tZnM2enF0MGo1ZF9ZSkFhZ2xxM2V3dXF0TzhSRWdxQnRkR3FRT25yc0w3SGZrSEHSAW5BVV95cUxOSGJxUmYyWmNwWEdiOFE1YkY3cWNBTkZZdXp4NEw0YV92V0NzN29oNWd3dENjdDBZS3E0bFg1ZXZHRkpjUEZ2MUFWMWUzbTJYd0R5VHdkOHhIc2twSjR0azBBcXk5RG5ScDkzV21XQQ?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "넷제로뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "해외"
+    },
+    {
       "id": "b303a37c05051042",
       "publishedAt": "2026-11-23",
       "title": "EU, 차기 예산안 놓고 진통 계속… EU 정상회의 상임의장 절충안에 獨·...",
@@ -23481,9 +23648,11 @@
       ],
       "duplicateSources": [
         "냉동공조저널",
+        "대한일보",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
+        "지디넷코리아",
         "kukinews.com",
         "동아일보",
         "donga.com",
@@ -23493,9 +23662,7 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
-        "대한일보",
         "ESG경제",
-        "지디넷코리아",
         "투데이에너지",
         "비건뉴스",
         "vegannews.co.kr",
