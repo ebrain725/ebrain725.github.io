@@ -1,17 +1,89 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-13T22:50:15+09:00",
+  "generatedAt": "2026-12-14T08:19:23+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3156,
+  "itemCount": 3159,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-13",
+  "latestPublishedAt": "2026-12-14",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "c13df075d0217896",
+      "publishedAt": "2026-12-14",
+      "title": "독일 정부, 화학·저탄소 공정에 7조원 보조금 지급…13개 사업 선정",
+      "category": "시장·가격",
+      "summary": "정부는 같은 예산으로 얼마나 많은 온실가스 를 줄일 수 있는지 등을 따져 사업별 순위를 매긴다. 선정된 기업마다 입찰 때 제시한 가격이 계약 단가의 기준이 된다. 계약 기간은 15년이다. 기업은 유럽연합 배출권 거래제...",
+      "source": "g-enews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.g-enews.com/view.php?ud=202612140547077512bd56fbc3c_1",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "g-enews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "70edc45074361f15",
+      "publishedAt": "2026-12-14",
+      "title": "[분석] LNG 열병합발전 1.3GW 경쟁입찰…전력수급 안정·무탄소 전환 시...",
+      "category": "시장·가격",
+      "summary": "국제 LNG 가격과 환율, 탄소 배출권 비용, 전력 판매수익 및 열요금 변동에 대한 대응 능력도 사업 성패를 좌우할 변수다. 이러한 시장 여건을 감안하면 용량시장의 실효성을 높이기 위한 제도적 보완 방안으로 발전설비의...",
+      "source": "energydaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206104",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "energydaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "320edea2b360a947",
+      "publishedAt": "2026-12-14",
+      "title": "[대장간] IMO 탄소규제 표류, 철강업계가 안도할 때 아니다",
+      "category": "시장·가격",
+      "summary": "IMO 넷제로 프레임워크는 국제항해 대형 선박에 온실가스 연료집약도 기준과 가격 체계를 함께 적용하려던... IMO 차원의 합의가 표류하는 동안 유럽연합 배출권 거래제와 FuelEU Maritime 등 지역별 규제는 이미 시행되고 있다....",
+      "source": "snmnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.snmnews.com/news/articleView.html?idxno=578643",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "snmnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
     {
       "id": "344e13db2d967f55",
       "publishedAt": "2026-12-13",
@@ -1146,13 +1218,14 @@
         "dailian.co.kr",
         "view.asiae.co.kr",
         "해사신문",
-        "gukjenews.com"
+        "gukjenews.com",
+        "국제뉴스"
       ],
       "searchProviders": [
         "NAVER API HUB",
         "Google News RSS"
       ],
-      "duplicateCount": 4,
+      "duplicateCount": 5,
       "region": "국내"
     },
     {
@@ -4136,6 +4209,8 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "bizwnews.com",
+        "dailypop.kr",
         "fnnews.com",
         "hankyung.com",
         "한국경제",
@@ -4146,11 +4221,9 @@
         "newsian.co.kr",
         "lkp.news",
         "finomy.com",
-        "bizwnews.com",
         "thebigdata.co.kr",
         "cnbnews.com",
         "digitalchosun.dizzo.com",
-        "dailypop.kr",
         "thefirstmedia.net",
         "dailian.co.kr",
         "mediapen.com",
@@ -5487,7 +5560,7 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 7,
+      "duplicateCount": 8,
       "duplicateSources": [
         "newscammp.co.kr",
         "연합뉴스",
@@ -5495,7 +5568,8 @@
         "yna.co.kr",
         "news1.kr",
         "etoday.co.kr",
-        "매일경제 마켓"
+        "매일경제 마켓",
+        "뉴스1"
       ],
       "searchProviders": [
         "NAVER API HUB",
@@ -9969,12 +10043,12 @@
       ],
       "duplicateSources": [
         "newsis.com",
+        "경기일보",
         "kyeonggi.com",
         "https://www.2news.co.kr/",
         "뉴시스",
         "투데이에너지",
-        "todayenergy.kr",
-        "경기일보"
+        "todayenergy.kr"
       ],
       "searchProviders": [
         "NAVER API HUB",
@@ -23972,7 +24046,10 @@
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
+        "지디넷코리아",
         "kukinews.com",
+        "세계일보",
+        "segye.com",
         "동아일보",
         "donga.com",
         "hansbiz.co.kr",
@@ -23982,7 +24059,6 @@
         "newstree.kr",
         "파인드비",
         "대한일보",
-        "지디넷코리아",
         "ESG경제",
         "투데이에너지",
         "비건뉴스",
@@ -23995,7 +24071,7 @@
         "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 22,
+      "duplicateCount": 24,
       "region": "국내"
     },
     {
@@ -24523,11 +24599,11 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "www.dt.co.kr",
         "biz.chosun.com",
         "마켓인",
         "edaily.co.kr",
         "dt.co.kr",
-        "www.dt.co.kr",
         "이투데이",
         "이데일리",
         "Chosunbiz",
@@ -24579,8 +24655,8 @@
         "아주경제"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 54,
       "region": "국내"
