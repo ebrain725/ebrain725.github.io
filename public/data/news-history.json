@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-13T15:18:13+09:00",
+  "generatedAt": "2026-12-13T18:19:07+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3147,
+  "itemCount": 3153,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-13",
   "sourceCommitsScanned": 0,
@@ -36,6 +36,32 @@
       "region": "해외"
     },
     {
+      "id": "a6ec1746a1614cdd",
+      "publishedAt": "2026-12-13",
+      "title": "한국 온실가스 18.9% 감축 성과…2030년 탄소감축 속도 더 높여야",
+      "category": "시장·가격",
+      "summary": "경제성장에도 온실가스 배출량이 감소하는 긍정적인 변화가 나타나고 있지만 2030년... 국내 배출권 거래제(K-ETS)와 자발적 탄소시장(VCM)에도 변화가 예상된다. 국가 감축목표 이행을 위한 배출권 할당총량과 탄소가격...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17734",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "K-ETS",
+        "탄소시장"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "77aaf87ec6c07dae",
       "publishedAt": "2026-12-13",
       "title": "폴란드·이탈리아 반대에 무산된 유럽연합 탄소시장 개혁 합의",
@@ -62,6 +88,78 @@
       ],
       "duplicateCount": 2,
       "region": "해외"
+    },
+    {
+      "id": "29ee8619e793dbad",
+      "publishedAt": "2026-12-13",
+      "title": "포스코·현대제철, 美 열연강판 관세 전망 역전…원가 관리 관건",
+      "category": "제도",
+      "summary": "전기요금과 배출권 거래제, 정책금융 등이 이번 보조금률 하락에 얼마나 영향을 미쳤는지는 확인되지 않았다. 양사의 중장기 과제는 미국 현지 생산의 경제성 확보다. 포스코(대표 이희근)와 현대제철은 지난 9월...",
+      "source": "sateconomy.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://sateconomy.co.kr/news/view/1065596526891920",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "sateconomy.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "9e9438cc14392f30",
+      "publishedAt": "2026-12-13",
+      "title": "정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
+      "category": "유상경매",
+      "summary": "이와 함께 자발적인 한국형 탄소시장 육성을 위한 법 제정과 온실가스 배출권 가격이 크게 오르면 배출권 예비분을 풀고, 크게 떨어지면 경매 물량을 줄이는 한국형 시장안정화제도(K-MSR) 도입 등이 논의되고 있다....",
+      "source": "mk.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.mk.co.kr/article/12233055",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "탄소시장"
+      ],
+      "duplicateSources": [
+        "mk.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "db33566f8e48a48a",
+      "publishedAt": "2026-12-13",
+      "title": "북한도 유엔 탄소 크레딧 발급받았다…남북 탄소 협력 가능성과 조건은",
+      "category": "제도",
+      "summary": "북한도 국제 탄소시장 에 참여를 시작했다. 이미지=AI 생성 국제사회의 경제제재와 만성적인 에너지난에 시달리는 북한이 국제 기후외교 무대에서 적극적으로 목소리를 내기 시작했다. 선진국에 기후재원 지원을...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17749",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
     },
     {
       "id": "731bc48c16b628af",
@@ -185,6 +283,56 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "e598637b4b5f9295",
+      "publishedAt": "2026-12-13",
+      "title": "IB·자산관리 강자 한투…토큰증권 주도권 총력전",
+      "category": "제도",
+      "summary": "한국투자증권은 2021년 국내 증권사 최초로 온실가스 배출권 거래 시장 조성자로 선정되는 등 국내에서 탄소 배출권 사업을 이끌어왔다. 토큰증권의 제도권 편입 가능성에 주목해 수년 전부터 관련 인프라와 사업 생태계를...",
+      "source": "mk.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.mk.co.kr/article/12233008",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "mk.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "badafa867bfe1951",
+      "publishedAt": "2026-12-13",
+      "title": "ESG 공시 유예, 준비하라는 것이지 쉬라는 게 아니다",
+      "category": "시장·가격",
+      "summary": "한국 배출권거래제( K-ETS )의 탄소 가격이 EU보다 현저히 낮은 상황에서 탄소 데이터의 측정·보고·검증(MRV) 역량마저 충분히 확보하지 못한다면 국제사회에서 한국 기업의 탄소정보에 대한 신뢰가 약화될 수 있다. EU...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17748",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "K-ETS"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "6550c97e34202042",
@@ -3077,7 +3225,6 @@
         "newsdream.kr",
         "thefairnews.co.kr",
         "polinews.co.kr",
-        "ttlnews.com",
         "fetv.co.kr",
         "cnbizm.com",
         "lcnews.co.kr",
@@ -3085,6 +3232,7 @@
         "updownnews.co.kr",
         "enewstoday.co.kr",
         "bizwnews.com",
+        "ttlnews.com",
         "thevaluenews.co.kr",
         "kfenews.co.kr",
         "kpinews.kr",
@@ -8119,7 +8267,8 @@
       "matchedKeywords": [
         "배출권",
         "배출권거래제",
-        "탄소배출권"
+        "탄소배출권",
+        "유상할당"
       ],
       "duplicateSources": [
         "ESG경제",
