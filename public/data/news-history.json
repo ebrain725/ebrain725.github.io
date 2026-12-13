@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-13T18:19:07+09:00",
+  "generatedAt": "2026-12-13T22:50:15+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3153,
+  "itemCount": 3156,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-13",
   "sourceCommitsScanned": 0,
@@ -114,23 +114,21 @@
       "region": "국내"
     },
     {
-      "id": "9e9438cc14392f30",
+      "id": "6ab2a0e2633e2f75",
       "publishedAt": "2026-12-13",
-      "title": "정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
-      "category": "유상경매",
-      "summary": "이와 함께 자발적인 한국형 탄소시장 육성을 위한 법 제정과 온실가스 배출권 가격이 크게 오르면 배출권 예비분을 풀고, 크게 떨어지면 경매 물량을 줄이는 한국형 시장안정화제도(K-MSR) 도입 등이 논의되고 있다....",
-      "source": "mk.co.kr",
+      "title": "토요타, 유럽연합 전기차 보조금 빠지면 배출 가스 벌금 1593억 원 위기",
+      "category": "제도",
+      "summary": "토요타를 비롯한 일본 완성차 기업들이 유럽연합의 새 전기차 지원 계획에서 제외될 경우 2030년 온실가스 ... 제조사 배출권 구매 가운데 선택해야 한다. 하지만 벌금 납부와 배출권 구매는 수익성 악화로 이어지며, 현지...",
+      "source": "g-enews.com",
       "sourceType": "news",
       "section": "news",
-      "url": "https://www.mk.co.kr/article/12233055",
+      "url": "https://www.g-enews.com/view.php?ud=2026121218273871922bd56fbc3c_1",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권",
-        "온실가스 배출권",
-        "탄소시장"
+        "배출권"
       ],
       "duplicateSources": [
-        "mk.co.kr"
+        "g-enews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -159,6 +157,30 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "ac7bdd93c88eb218",
+      "publishedAt": "2026-12-13",
+      "title": "부산 핀테크 허브, 지역 금융 신산업 성장 이끈다",
+      "category": "제도",
+      "summary": "및 탄소 배출권 모델 확장 등을 통해 기술사업화 성과를 거뒀다. 에버에스지와 웨이브앤바이브도 각각 AI 기반 녹색금융 솔루션과 식음료(F&B) 사업의 해외 진출을 통해 새로운 시장 개척에 나서고 있다. 시는 이런 성과를...",
+      "source": "fnnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.fnnews.com/news/202612131922141763",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "fnnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -285,6 +307,31 @@
       "region": "해외"
     },
     {
+      "id": "9e9438cc14392f30",
+      "publishedAt": "2026-12-13",
+      "title": "[단독] 정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
+      "category": "유상경매",
+      "summary": "이와 함께 자발적인 한국형 탄소시장 육성을 위한 법 제정과 온실가스 배출권 가격이 크게 오르면 배출권 예비분을 풀고, 크게 떨어지면 경매 물량을 줄이는 한국형 시장안정화제도(K-MSR) 도입 등이 논의되고 있다....",
+      "source": "mk.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.mk.co.kr/article/12233055",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "탄소시장"
+      ],
+      "duplicateSources": [
+        "mk.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "e598637b4b5f9295",
       "publishedAt": "2026-12-13",
       "title": "IB·자산관리 강자 한투…토큰증권 주도권 총력전",
@@ -333,6 +380,30 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "83a20bde469332b8",
+      "publishedAt": "2026-12-12",
+      "title": "하나는 규제 특례를 받았고 하나는 의무화를 기다렸다…기후테크 스타...",
+      "category": "제도",
+      "summary": "감축 쪽에서는 유럽의 탄소국경조정제도, 국내 배출권 거래제에서 줄어드는 무상 할당량, 탄소를 줄여야 하는 기업에 자금을 대는 전환 금융을 지켜보고 있다. 그는 몇 년 뒤에는 탄소 1톤을 줄이는 일이 실제 돈과...",
+      "source": "platum.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://platum.kr/archives/300960",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "platum.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "6550c97e34202042",
@@ -10445,6 +10516,8 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
+        "넷제로뉴스",
+        "kjtimes",
         "전기신문",
         "electimes.com"
       ],
@@ -10452,7 +10525,7 @@
         "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 4,
       "region": "국내"
     },
     {
