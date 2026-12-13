@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-13T13:16:57+09:00",
+  "generatedAt": "2026-12-13T15:18:13+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3146,
+  "itemCount": 3147,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-13",
   "sourceCommitsScanned": 0,
@@ -62,6 +62,34 @@
       ],
       "duplicateCount": 2,
       "region": "해외"
+    },
+    {
+      "id": "731bc48c16b628af",
+      "publishedAt": "2026-12-13",
+      "title": "기후위기를 기회로 바꾸는 법… 한국 블루카본 탄소시장 논의 본격화",
+      "category": "제도",
+      "summary": "아울러 블루카본이 국내 배출권거래제( K-ETS )와 자발적 탄소시장, 파리협정 제6조에 따른 국제감축 시장에 진입할 수 있도록 관계 부처 및 국내외 기관과 협력해 제도 개선 방안을 지속적으로 모색할 계획이다. 조정희 KMI...",
+      "source": "busan.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.busan.com/view/busan/view.php?code=2026121114371636732",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장",
+        "배출권",
+        "배출권거래제",
+        "K-ETS"
+      ],
+      "duplicateSources": [
+        "부산일보",
+        "busan.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
     },
     {
       "id": "802d0c955eaee517",
@@ -23719,7 +23747,6 @@
       ],
       "duplicateSources": [
         "냉동공조저널",
-        "대한일보",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
@@ -23732,6 +23759,7 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
+        "대한일보",
         "지디넷코리아",
         "ESG경제",
         "투데이에너지",
