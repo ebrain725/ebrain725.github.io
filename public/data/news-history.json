@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-14T18:18:03+09:00",
+  "generatedAt": "2026-12-14T23:48:32+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3188,
+  "itemCount": 3190,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-14",
   "sourceCommitsScanned": 0,
@@ -482,6 +482,31 @@
       "region": "국내"
     },
     {
+      "id": "35703307c2b42b0e",
+      "publishedAt": "2026-12-14",
+      "title": "[온실가스 배출권] 12월 14일 KAU26, 34일 만에 3만원대 재진입",
+      "category": "시장·가격",
+      "summary": "[온실가스 배출권] 12월 14일 KAU26, 34일 만에 3만원대 재진입 데일리e뉴스",
+      "source": "데일리e뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOTlNubC13N1V4NjJzcXFIZnExcVVDUHF2LVVfVlVpVGtvck9FNlFDalJydkRWaWdhMFRpMk95Z3BNbTBEMWhRdFhqQ3NBSERiMUVEc3dDdmdWeTFsb0tua2lGS1NhMkVYdGgwT3pIaw?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "데일리e뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "de2d4f420788c135",
       "publishedAt": "2026-12-14",
       "title": "[사이언스 리포트] KIGAM 'CO₂로 석회석 대체'·POSTECH '투명 초음파 지...",
@@ -673,6 +698,29 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "87905c601082dcc2",
+      "publishedAt": "2026-12-14",
+      "title": "EU 탄소시장 개편 협상 결렬…무상할당 확대·ETS2 시행 놓고 회원국 충돌",
+      "category": "제도",
+      "summary": "EU 탄소시장 개편 협상 결렬…무상할당 확대·ETS2 시행 놓고 회원국 충돌 임팩트온",
+      "source": "임팩트온",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LZDUzeEdkWVNFMHREMU9IUFZnMHFnYWpLdWtudS1TVTJORWJjVVpyeHlSRGx4QWk2WUpyRzFtc1RpWDJMdV8zY0d3OEZGSlJYSldQX1h4N1F0SXJyV1JwU2NCM0NRX0xJZWc?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "임팩트온"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
       "region": "해외"
     },
     {
