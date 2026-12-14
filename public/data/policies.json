@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-15T06:24:20+09:00",
+  "lastSync": "2026-12-15T08:15:29+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-15T06:24:20+09:00",
+    "generatedAt": "2026-12-15T08:15:29+09:00",
     "basisLatestDate": "2026-12-02",
     "basisCount": 10,
     "source": "fallback",
@@ -1113,6 +1113,29 @@
   ],
   "items": [
     {
+      "id": "ad67e90d76d0c67a",
+      "publishedAt": "2026-12-15",
+      "title": "“선진국 탄소배출, 中에 3경 3,500조 원 ‘기후 부채’”… 中 연구진 ...",
+      "category": "상쇄·외부사업",
+      "summary": "1996년까지 상쇄 되지 않고 지속됐다고 연구진은 밝혔다. 연구진은 점유 기간과 이전된 온실가스 규모에... 탄소세와 배출권 거래 가격을 기준으로 산정한 별도 계산에서도 비용은 8,510억 달러에서 11조 1,600억...",
+      "source": "g-enews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.g-enews.com/view.php?ud=2026121421141051480c8c1c064d_1",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "g-enews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "575a973753531e42",
       "publishedAt": "2026-12-14",
       "title": "한국형 KEEP 사업 탄력...에너지 다소비 산업의 탈탄소 실험대",
@@ -1507,6 +1530,30 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "2d6af63c05a715e0",
+      "publishedAt": "2026-12-14",
+      "title": "가스 공사, 2032년 캐나다 e-메탄 도입 추진…저탄소 가스 공급망 구축 본...",
+      "category": "제도",
+      "summary": "국내에서도 전 과정 탄소배출량과 원료 적격성 등을 반영한 저탄소 가스 인증체계를 마련하고 국가 온실가스 감축목표(NDC), 배출권 거래제 및 국제 인증제도와의 연계 방안을 검토할 필요가 있다. 경제성 확보 역시...",
+      "source": "energydaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206116",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "energydaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "e2a04a5963c0ed96",
@@ -114641,7 +114688,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "bf2c7b48532214c8",
+      "id": "34bb2d30171c09a1",
       "publishedAt": "2025-04-04",
       "title": "2025년 4월 배출권 유상할당 입찰 공고",
       "category": "유상경매",
@@ -114649,7 +114696,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%9C%A0%EC%83%81%ED%95%A0%EB%8B%B9&menuId=10524&orgCd=&boardMasterId=39&boardId=1735370",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%9C%A0%EC%83%81%ED%95%A0%EB%8B%B9&menuId=10524&orgCd=&boardMasterId=39&boardId=1735370",
       "matchedKeywords": [
         "유상할당",
         "유상 할당",
@@ -313891,10 +313938,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-15T06:24:23+09:00",
-    "itemCount": 3190,
+    "lastMergedAt": "2026-12-15T08:15:32+09:00",
+    "itemCount": 3192,
     "archiveBefore": 3190,
-    "currentBefore": 2959,
+    "currentBefore": 2961,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
