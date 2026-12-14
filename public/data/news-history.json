@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-14T13:16:58+09:00",
+  "generatedAt": "2026-12-14T15:16:57+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3177,
+  "itemCount": 3182,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-14",
   "sourceCommitsScanned": 0,
@@ -29,6 +29,30 @@
       ],
       "duplicateSources": [
         "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "4b173091ad3acced",
+      "publishedAt": "2026-12-14",
+      "title": "한국투자증권, 토큰증권 전 유형 발행 추진··· 온실가스 투자상품으로...",
+      "category": "제도",
+      "summary": "한국투자증권은 2021년 국내 증권사 최초로 온실가스 배출권 거래 시장 조성자로 선정된 바 있다. 회사는 이 외에도 토큰증권 발행, 관리 업무를 맡을 인프라 등을 구축하고 있다. 여러 금융기관이 참여하는 분산원장을...",
+      "source": "womaneconomy.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262298",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "womaneconomy.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -113,6 +137,81 @@
       "region": "국내"
     },
     {
+      "id": "17f4144a7186cbfb",
+      "publishedAt": "2026-12-14",
+      "title": "지질자원硏, 탈황석고로 석회석 대체·탄소 감축량 산정",
+      "category": "상쇄·외부사업",
+      "summary": "온실가스 배출권 거래제 외부사업 방법론으로 등록됐다. 이는 탄소 포집·활용·저장(CCUS) 및 이산화탄소... 이번 방법론 등록으로 해당 기술을 도입한 기업은 배출권 거래제 외부사업 승인을 신청할 수 있으며 감축량...",
+      "source": "amenews.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://amenews.kr/news/view.php?idx=69107",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "amenews.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "8b6457c35caf6b2d",
+      "publishedAt": "2026-12-14",
+      "title": "석탄화력발전소서 버려지는 '탈황석고'에 이산화탄소 저장",
+      "category": "제도",
+      "summary": "기업이 줄인 온실가스는 배출권 거래제를 거쳐 돈이 되는 자산이 될 수 있다. 배출권 거래제는 정부가 기업에 온실가스를 배출할 수 있는 권리인 배출권 을 할당하고 기업이 남는 배출권 은 팔고 모자라는 배출권 은...",
+      "source": "dongascience.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dongascience.com/news/view/81389",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "dongascience.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "9e530b2270ee5dc4",
+      "publishedAt": "2026-12-14",
+      "title": "발전소 폐기물로 탄소 감축… 배출권 확보 길 열렸다",
+      "category": "상쇄·외부사업",
+      "summary": "발전소 부산물인 탈황석고와 배기가스 속 이산화탄소(CO₂)를 재활용해 온실가스를 줄이고 이를 탄소 배출권 ... 온실가스 배출권 거래제 외부사업 방법론으로 등록됐다고 밝혔다. 탄소 포집·활용·저장(CCUS) 및 이산화탄소...",
+      "source": "sedaily.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.sedaily.com/article/20126399?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "sedaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "5bd3050a9f3acd43",
       "publishedAt": "2026-12-14",
       "title": "발전소 부산물로 석회석 대체… 온실가스 감축 실적 인정기반도 마련",
@@ -177,13 +276,16 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "mtnews.net",
+        "chungnamilbo.co.kr",
+        "ccnnews.co.kr",
         "newsam.co.kr",
         "nongup.net"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 5,
       "region": "국내"
     },
     {
@@ -377,6 +479,32 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "52d46facdadc5653",
+      "publishedAt": "2026-12-14",
+      "title": "[단독] LNG 밀어낸 석탄, 전력값 결정 횟수 작년 추월…발전 5사 재무 ‘...",
+      "category": "시장·가격",
+      "summary": "지난 11일 온실가스 배출권거래시장에서 2026년물 배출권( KAU26 )은 t당 2만9850원에 거래를 마쳤다. 올해 첫 거래일인 지난 1월 2일 당시 지표배출권(KAU25) 가격인 1만300원의 약 2.9배다. 기후에너지환경부는 제4차 국가...",
+      "source": "dailian.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dailian.co.kr/news/view/1726919/?sc=Naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU25",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "dailian.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "dedfc8308da2bfea",
@@ -3766,11 +3894,11 @@
         "polinews.co.kr",
         "fetv.co.kr",
         "cnbizm.com",
-        "lcnews.co.kr",
         "g-enews.com",
-        "updownnews.co.kr",
         "enewstoday.co.kr",
         "bizwnews.com",
+        "lcnews.co.kr",
+        "updownnews.co.kr",
         "ttlnews.com",
         "thevaluenews.co.kr",
         "kfenews.co.kr",
@@ -7055,7 +7183,9 @@
       "matchedKeywords": [
         "배출권",
         "탄소배출권",
-        "배출권거래제"
+        "배출권거래제",
+        "KAU26",
+        "탄소시장"
       ],
       "duplicateSources": [
         "mtn.co.kr"
@@ -26096,7 +26226,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "탄소시장",
-        "배출권"
+        "배출권",
+        "유상할당"
       ],
       "duplicateSources": [
         "전기신문",
