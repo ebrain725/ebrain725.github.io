@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-14T12:59:02+09:00",
+  "lastSync": "2026-12-14T13:16:53+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-14T12:59:02+09:00",
+    "generatedAt": "2026-12-14T13:16:53+09:00",
     "basisLatestDate": "2026-12-02",
     "basisCount": 10,
     "source": "fallback",
@@ -27060,11 +27060,13 @@
       ],
       "duplicateSources": [
         "냉동공조저널",
-        "대한일보",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
+        "지디넷코리아",
         "kukinews.com",
+        "세계일보",
+        "segye.com",
         "동아일보",
         "donga.com",
         "hansbiz.co.kr",
@@ -27073,9 +27075,7 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
-        "지디넷코리아",
-        "세계일보",
-        "segye.com",
+        "대한일보",
         "ESG경제",
         "투데이에너지",
         "비건뉴스",
@@ -27616,8 +27616,8 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
-        "biz.chosun.com",
         "www.dt.co.kr",
+        "biz.chosun.com",
         "마켓인",
         "edaily.co.kr",
         "dt.co.kr",
@@ -27672,8 +27672,8 @@
         "아주경제"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 54,
       "region": "국내"
@@ -313567,10 +313567,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-14T12:59:06+09:00",
+    "lastMergedAt": "2026-12-14T13:16:58+09:00",
     "itemCount": 3177,
-    "archiveBefore": 3165,
-    "currentBefore": 2950,
+    "archiveBefore": 3177,
+    "currentBefore": 2946,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {

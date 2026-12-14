@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-14T12:59:06+09:00",
+  "generatedAt": "2026-12-14T13:16:58+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 3177,
@@ -24486,11 +24486,13 @@
       ],
       "duplicateSources": [
         "냉동공조저널",
-        "대한일보",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
+        "지디넷코리아",
         "kukinews.com",
+        "세계일보",
+        "segye.com",
         "동아일보",
         "donga.com",
         "hansbiz.co.kr",
@@ -24499,9 +24501,7 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
-        "지디넷코리아",
-        "세계일보",
-        "segye.com",
+        "대한일보",
         "ESG경제",
         "투데이에너지",
         "비건뉴스",
@@ -25042,8 +25042,8 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
-        "biz.chosun.com",
         "www.dt.co.kr",
+        "biz.chosun.com",
         "마켓인",
         "edaily.co.kr",
         "dt.co.kr",
@@ -25098,8 +25098,8 @@
         "아주경제"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 54,
       "region": "국내"
