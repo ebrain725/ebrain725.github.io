@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-14T23:48:32+09:00",
+  "generatedAt": "2026-12-15T06:24:23+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 3190,
@@ -10808,17 +10808,17 @@
         "유상할당"
       ],
       "duplicateSources": [
+        "뉴시스",
         "newsis.com",
         "경기일보",
         "kyeonggi.com",
         "https://www.2news.co.kr/",
-        "뉴시스",
         "투데이에너지",
         "todayenergy.kr"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 7,
       "region": "국내"
@@ -24812,7 +24812,10 @@
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
+        "지디넷코리아",
         "kukinews.com",
+        "세계일보",
+        "segye.com",
         "동아일보",
         "donga.com",
         "hansbiz.co.kr",
@@ -24821,9 +24824,6 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
-        "지디넷코리아",
-        "세계일보",
-        "segye.com",
         "대한일보",
         "ESG경제",
         "투데이에너지",
