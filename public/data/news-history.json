@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-14T08:19:23+09:00",
+  "generatedAt": "2026-12-14T10:20:56+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3159,
+  "itemCount": 3165,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-14",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,55 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "32410f7db05fff06",
+      "publishedAt": "2026-12-14",
+      "title": "탈황석고·CO₂ 재활용 기술 현장 검증...국내 최초 CCUS 외부사업 방법...",
+      "category": "상쇄·외부사업",
+      "summary": "이로써 해당 기술을 도입한 발전소가 배출권 거래제에서 감축실적을 인정받을 길이 열렸다.... 화학연 연구팀은 CO₂ 활용에 따른 온실가스 감축량의 국제 산정 기준이 마련되기 전부터 약 5년간 배출권 거래제 외부사업...",
+      "source": "etnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etnews.com/20261214000082",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "etnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "07c5980a8b2b2e21",
+      "publishedAt": "2026-12-14",
+      "title": "지질자원연-화학연, 발전소 이산화탄소 자원화로 탄소 감축 맞손",
+      "category": "상쇄·외부사업",
+      "summary": "해당 방법론은 지난 1~2일 기후에너지환경부 제72차 배출량 인증위원회 심의를 거쳐 온실가스 배출권 거래제 외부사업 방법론으로 등록됐다. 탄소 포집·활용·저장(CCUS) 및 이산화탄소 제거(CDR) 분야에서 국내 최초로...",
+      "source": "chungnamilbo.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926557",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "chungnamilbo.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "c13df075d0217896",
       "publishedAt": "2026-12-14",
@@ -35,6 +84,53 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "84f7146ac84d6711",
+      "publishedAt": "2026-12-14",
+      "title": "[토큰증권 시대①] 빌딩·미술품부터 주식·채권까지…자본 시장 의 경계...",
+      "category": "제도",
+      "summary": "음악저작권과 탄소 배출권, 지식재산권 등 일정한 경제적 가치를 창출하는 자산도 새로운 금융상품의 기초자산으로 활용될 가능성이 있다. 심 연구원은 \"국내 토큰증권 시장 이 비금전신탁 수익증권과 투자계약증권을...",
+      "source": "goodkyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294408",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "goodkyung.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "07eabe7d5b948a98",
+      "publishedAt": "2026-12-14",
+      "title": "[분석] 탄소중립 녹색성장 기본계획 2025년도 추진 결과",
+      "category": "제도",
+      "summary": "전체의 온실가스 감축 노력이 어느 지점에 도달해 있는지를 점검하고 향후 개선 및 보완점을 짚어본다.... 특정 과제에 편중된 상황을 관리해 균형을 맞추고 지자체 관리 배출권 이외 추가감축 과제도 적극...",
+      "source": "todayenergy.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306894",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "todayenergy.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "70edc45074361f15",
@@ -77,6 +173,31 @@
       ],
       "duplicateSources": [
         "snmnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "7f10e44e9bf9b595",
+      "publishedAt": "2026-12-14",
+      "title": "EU 탄소시장 확대 무산 [ESG 뉴스 5]",
+      "category": "제도",
+      "summary": "EU 탄소시장 확대 무산 유럽연합(EU)의 배출권 거래제(ETS) 확대 개편안이 회원국 간 이견으로 무산됐다. 12일... EU 배출권 거래제는 연간 400억유로(57조2000억원)의 재원을 창출하는 핵심 기후정책이다. EU는 이번 개편을...",
+      "source": "magazine.hankyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://magazine.hankyung.com/business/article/202612147515b",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장",
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "magazine.hankyung.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -3703,6 +3824,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "a2e74c10bad6d9a5",
+      "publishedAt": "2026-12-08",
+      "title": "한국투자증권, 토큰증권 전 유형 발행 준비…MMF·사모사채 투자자 확보",
+      "category": "상쇄·외부사업",
+      "summary": "비정형증권으로는 탄소배출권 사업에 연계한 투자계약증권을 준비한다. 전기 시내버스 전환 사업에서 생기는 온실가스 감축실적의 매각 수익과 연결하는 상품이다. 기존 탄소배출권 사업에서 쌓은 경험을 활용해...",
+      "source": "bizwnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=154510",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "bizwnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -24043,13 +24188,11 @@
       ],
       "duplicateSources": [
         "냉동공조저널",
+        "대한일보",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
-        "지디넷코리아",
         "kukinews.com",
-        "세계일보",
-        "segye.com",
         "동아일보",
         "donga.com",
         "hansbiz.co.kr",
@@ -24058,7 +24201,9 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
-        "대한일보",
+        "지디넷코리아",
+        "세계일보",
+        "segye.com",
         "ESG경제",
         "투데이에너지",
         "비건뉴스",
@@ -24599,8 +24744,8 @@
         "상쇄배출권"
       ],
       "duplicateSources": [
-        "www.dt.co.kr",
         "biz.chosun.com",
+        "www.dt.co.kr",
         "마켓인",
         "edaily.co.kr",
         "dt.co.kr",
@@ -24655,8 +24800,8 @@
         "아주경제"
       ],
       "searchProviders": [
-        "Google News RSS",
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "duplicateCount": 54,
       "region": "국내"
