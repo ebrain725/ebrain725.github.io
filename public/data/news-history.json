@@ -1,17 +1,41 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-15T18:15:03+09:00",
+  "generatedAt": "2026-12-16T01:58:36+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3249,
+  "itemCount": 3256,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-15",
+  "latestPublishedAt": "2026-12-16",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "fdc284484dac3025",
+      "publishedAt": "2026-12-16",
+      "title": "2040년 온실가스 80% 감축한다는 정부",
+      "category": "제도",
+      "summary": "기업은 2040년 감축 하한(69%)에 맞춰 배출권 거래제 등 규제를 적용받게 된다. 계획서에 ‘원전’ 언급 안 돼 문제는 속도다. 국내 온실가스 순배출량은 2018년 7억4230만t에서 2024년 6억5140만t으로 6년간 9090만t(12.2...",
+      "source": "chosun.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.chosun.com/national/transport-environment/2026/12/16/HS7L4TD6PZHQ7KWHKTY253CLKM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "chosun.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "e4eacc223c601a5c",
       "publishedAt": "2026-12-15",
@@ -174,10 +198,13 @@
       "duplicateSources": [
         "newspim.com",
         "todayeconomic.com",
+        "lawissue.co.kr",
         "breaknews.com",
         "klnews.co.kr",
         "socialvalue.kr",
+        "koreareport.co.kr",
         "thefirstmedia.net",
+        "biztribune.co.kr",
         "bbsi.co.kr",
         "globalepic.co.kr",
         "worktoday.co.kr",
@@ -206,7 +233,7 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 30,
+      "duplicateCount": 33,
       "region": "국내"
     },
     {
@@ -553,6 +580,30 @@
       ],
       "duplicateSources": [
         "klnews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "9f22e9bdf474eeb4",
+      "publishedAt": "2026-12-15",
+      "title": "물류 현장 탄소 감축 실적을 제도권 '탄소자산'으로 전환한다…쿠팡풀...",
+      "category": "제도",
+      "summary": "협약에 따라 양사는 공급망 온실가스 감축 사업 공동 추진을 비롯해 내부 온실가스 감축 활동에 대한 산정 및 인증 협력과 탄소 배출권 ·탄소크레딧 확보 및 활용을 포함한 탄소자산 관리 영역에서 전방위 공조에 나선다....",
+      "source": "thefairnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97688",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "thefairnews.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1036,6 +1087,55 @@
       "region": "국내"
     },
     {
+      "id": "cf9fa79a63398266",
+      "publishedAt": "2026-12-15",
+      "title": "[온실가스 배출권] 12월 15일 KAU26, 50원 오른 3만50원",
+      "category": "시장·가격",
+      "summary": "[온실가스 배출권] 12월 15일 KAU26, 50원 오른 3만50원 데일리e뉴스",
+      "source": "데일리e뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfdVBsblBLMm9GaTZPUmtVdU16U1pyQV84MHRoc0Rva3RWWVoxZzRUUE9uYWNDMUFzOU9IRERjdmp6ZTVKMzNCbHdVM2xFdWZJaEtidzZGSGYwUEhOMFY1MEdqelZKSUhfNGNJM1I3Zw?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "데일리e뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "3229e5c4e092de80",
+      "publishedAt": "2026-12-15",
+      "title": "[사람&스토리]이덕균 오션앤팜테크 부문장 \"바이오차로 농업 경쟁력·탄...",
+      "category": "제도",
+      "summary": "오션앤팜테크는 탄소 배출권 생성이 가능한 것으로 검증된 미이용 바이오매스를 원료로 사용하며 100% 우드칩으로 바이오차를 생산하고 있다. 제조 과정은 원료 선별과 분쇄, 건조, 열분해, 냉각, 포장 순으로 이뤄진다. 두...",
+      "source": "namdonews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.namdonews.com/news/articleView.html?idxno=932424",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "namdonews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "1562900d0b6cf7b7",
       "publishedAt": "2026-12-15",
       "title": "[똑똑한유통] 롯데마트, 11번가, CJ올리브영, 알리익스프레스, 신세계백...",
@@ -1148,13 +1248,15 @@
       ],
       "duplicateSources": [
         "betanews.net",
+        "gukjenews.com",
         "yna.co.kr",
-        "cnbnews.com"
+        "cnbnews.com",
+        "ujeil.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 3,
+      "duplicateCount": 5,
       "region": "국내"
     },
     {
@@ -1172,8 +1274,8 @@
         "배출권"
       ],
       "duplicateSources": [
-        "etoday.co.kr",
-        "ttlnews.com",
+        "thevaluenews.co.kr",
+        "kfenews.co.kr",
         "thefairnews.co.kr",
         "newspim.com",
         "polinews.co.kr",
@@ -1185,12 +1287,14 @@
         "megaeconomy.co.kr",
         "industrynews.co.kr",
         "yna.co.kr",
+        "etoday.co.kr",
+        "ttlnews.com",
         "asiatime.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 14,
+      "duplicateCount": 16,
       "region": "국내"
     },
     {
@@ -1223,6 +1327,29 @@
       ],
       "searchProviders": [
         "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "ead917a73bd3e8cd",
+      "publishedAt": "2026-12-15",
+      "title": "KMI, 세계은행과 한국 블루카본 탄소시장 진입 방안 모색",
+      "category": "제도",
+      "summary": "KMI, 세계은행과 한국 블루카본 탄소시장 진입 방안 모색 해양한국",
+      "source": "해양한국",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VaUQxM0U4NlRYQkZVdEpOMkxwMVpqellHNzZnRksyQVVxZVlXRzV5QWs1S29uODRsanhOT0dCaW9Pa0d0ZjVJX245bzhSQk5pVW5lekFFNjZOUzFqamJYRE5lX2UwV1VLejJZNEFUaWJRZGZSUVZWMXFn?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "해양한국"
+      ],
+      "searchProviders": [
+        "Google News RSS"
       ],
       "region": "국내"
     },
@@ -1268,6 +1395,29 @@
       ],
       "duplicateSources": [
         "dailyt.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "3a0e0e11cd97eab3",
+      "publishedAt": "2026-12-15",
+      "title": "EU CBAM 공제 유효 탄소 가격 기준...한국 유효 탄소 가격은?",
+      "category": "시장·가격",
+      "summary": "명목 탄소 가격 아닌 유효 탄소 가격이 공제 기준 CBAM 공제액을 결정하는 기준은 배출권 시장 에서 형성되는 명목 탄소 가격이 아니라 유효 탄소 가격(Effective Carbon Price·ECP)이다. 유효 탄소 가격은 CBAM 대상 제품...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17780",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1479,7 +1629,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "온실가스 배출권"
+        "온실가스 배출권",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "womaneconomy.co.kr"
@@ -9414,6 +9565,29 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "2c40c0038f855a09",
+      "publishedAt": "2026-12-05",
+      "title": "딜로이트, EU 탄소시장 ‘자문·구매’ 모두 가능...이해충돌 논란",
+      "category": "제도",
+      "summary": "딜로이트, EU 탄소시장 ‘자문·구매’ 모두 가능...이해충돌 논란 넷제로뉴스",
+      "source": "넷제로뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lSEtNYkUweWREMjNrQk5RU2lKMTYyb3VYWl94RmxCdU5CT09PWjY5eklRSTJLWHFkX0tkemdVVnZ2SldWVGxtQ2l5OXFQTE01VjRIOVQ2b3ltYWRmeDhQdGpIUktabGN4U3fSAW5BVV95cUxQX2FxOHdQaktSdm1VUW1uTHc3NlpZYnJIVE9HQldtVFlONDhXd0l0RHpTUVNtb2hEdHBRRGg5bGhoWUxkcTB3b2VPOU14Z1hTVHUzcXhYOHFQaW5waXhJbHVxV2RCWVJKTGNRZGlidw?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "넷제로뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "해외"
     },
     {
       "id": "a608934ec3b7cb39",
