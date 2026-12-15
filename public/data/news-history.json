@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-16T04:51:40+09:00",
+  "generatedAt": "2026-12-16T08:18:19+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3256,
+  "itemCount": 3260,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-16",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,75 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "0bfb968c6a8b13b3",
+      "publishedAt": "2026-12-16",
+      "title": "[충남의 공론장] 탄소 흡수하는 갯벌…어업인 새 소득원 될까",
+      "category": "제도",
+      "summary": "충남 갯벌 탄소시장 가치 연간 26억 추산…기업 ESG 연계방안 주목 편집자 주 = 충남도의회는 지역 현안의 해결 방안을 모색하기 위해 다양한 의정토론회를 열고 있습니다. 도의원과 전문가, 관계기관 등이 머리를 맞대...",
+      "source": "yna.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.yna.co.kr/view/AKR20261215124300063?input=1195m",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "yna.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "910dcba6f5ac1edb",
+      "publishedAt": "2026-12-16",
+      "title": "[오늘의 신문] 한준호 행안부 장관 취임·대법원장 탄핵 영남대 총학생...",
+      "category": "제도",
+      "summary": "충남 갯벌의 탄소시장 가치가 연간 약 26억원에 이를 수 있다는 추산도 제시됐다. 실제 소득사업으로 이어지기 위해서는 탄소흡수량 산정과 인증체계 마련 등이 필요하다.전국 대부분 지역 비…강원 북부 산지 많은 눈...",
+      "source": "kor.theasian.asia",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://kor.theasian.asia/archives/425916",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "kor.theasian.asia"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "cc206f071da999e6",
+      "publishedAt": "2026-12-16",
+      "title": "SK증권, 기업혁신대상 장관상 받아…사업구조·ESG 개선 인정",
+      "category": "제도",
+      "summary": "ESG채권 발행 주관과 탄소시장 참여, 에너지전환 인프라 금융자문·자금조달 주선 등 지속가능금융도 넓히고 있다. 혁신기업에 모험자본을 공급하며, 2023년에는 녹색기후기금(GCF) 인증기구 지위를 확보했다. 이사회...",
+      "source": "bizwnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=155323",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "bizwnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
     {
       "id": "fdc284484dac3025",
       "publishedAt": "2026-12-16",
@@ -812,12 +881,13 @@
         "g-enews.com",
         "e-platform.net",
         "econonews.co.kr",
-        "metroseoul.co.kr"
+        "metroseoul.co.kr",
+        "snmnews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 12,
+      "duplicateCount": 13,
       "region": "국내"
     },
     {
@@ -1394,12 +1464,14 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "데일리환경",
         "dailyt.co.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "해외"
     },
     {
@@ -1561,6 +1633,30 @@
       ],
       "duplicateSources": [
         "megaeconomy.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "740818aa0d92db50",
+      "publishedAt": "2026-12-15",
+      "title": "\"저 탄소 ·녹색철강 생산 전환과 함께 車산업 활용한 수요 기반 동시 확...",
+      "category": "제도",
+      "summary": "김경식 ESG 네트워크 대표는 \"철강산업의 경우 저탄소전환을 위해서는 전기요금과 탄소 배출권 정책이 중요하다. 그런데 현재는 기후부가 정책을 주도하면서 철강산업계의 입장이 잘 반영되지 않는다. 산업통상부가 'K...",
+      "source": "snmnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.snmnews.com/news/articleView.html?idxno=578780",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "snmnews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -26498,6 +26594,7 @@
       ],
       "duplicateSources": [
         "냉동공조저널",
+        "대한일보",
         "Chosunbiz",
         "korea.kr",
         "todayenergy.kr",
@@ -26510,7 +26607,6 @@
         "뉴스;트리",
         "newstree.kr",
         "파인드비",
-        "대한일보",
         "지디넷코리아",
         "세계일보",
         "segye.com",
