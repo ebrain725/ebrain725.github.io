@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "requestedStartDate": "2015-01-01",
-  "verifiedAt": "2026-12-14T13:30:42+09:00",
+  "verifiedAt": "2026-12-15T19:55:51+09:00",
   "keywordExpansionVersion": "2026-09-11-v1-38-topics",
   "keywordRule": {
     "titleAndContent": [
@@ -123,14 +123,14 @@
     "notice": "기후부 공지·공고 전체 이력에서 핵심 7개는 제목·본문, 확대 23개는 제목으로 판정",
     "krx_notice": "한국거래소 배출권시장 공지사항의 2015-01-01 이후 일반 공지 전체"
   },
-  "officialItemCount": 1738,
+  "officialItemCount": 1739,
   "counts": {
     "krx_notice": 316,
     "notice": 448,
-    "press": 974
+    "press": 975
   },
   "directCounts": {
-    "press": 454,
+    "press": 455,
     "notice": 229
   },
   "relatedCounts": {
@@ -145,7 +145,7 @@
   "latest": {
     "krx_notice": "2026-10-14",
     "notice": "2026-12-10",
-    "press": "2026-12-10"
+    "press": "2026-12-15"
   },
   "sourceAudit": [
     {
@@ -153,10 +153,10 @@
       "section": "press",
       "pagesFetched": 1,
       "rawRowsScanned": 1000,
-      "finalMergedItems": 974,
-      "directCount": 12,
-      "relatedCount": 23,
-      "oldestSourceDateSeen": "2026-01-22",
+      "finalMergedItems": 975,
+      "directCount": 13,
+      "relatedCount": 21,
+      "oldestSourceDateSeen": "2026-01-27",
       "crossedRequestedStart": true,
       "complete": true
     },
@@ -166,7 +166,7 @@
       "pagesFetched": 1,
       "rawRowsScanned": 200,
       "finalMergedItems": 448,
-      "directCount": 8,
+      "directCount": 7,
       "relatedCount": 6,
       "oldestSourceDateSeen": "2026-08-06",
       "crossedRequestedStart": true,
@@ -186,11 +186,11 @@
     }
   ],
   "validation": {
-    "itemCount": 1738,
+    "itemCount": 1739,
     "counts": {
+      "press": 975,
       "krx_notice": 316,
-      "notice": 448,
-      "press": 974
+      "notice": 448
     },
     "relatedCounts": {
       "press": 520,
