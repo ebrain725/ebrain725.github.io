@@ -202,7 +202,7 @@
     "motie_notice": 955,
     "motie_press": 1900,
     "notice": 448,
-    "press": 975
+    "press": 977
   },
   "previousSectionCounts": {
     "krx_notice": 316,
@@ -216,7 +216,7 @@
     "motie_notice": 0,
     "motie_press": 0,
     "notice": 1,
-    "press": 1
+    "press": 3
   },
   "scopeCounts": {
     "krx_notice": {
@@ -237,7 +237,7 @@
     },
     "press": {
       "direct": 447,
-      "related": 520
+      "related": 522
     }
   },
   "eventCounts": {
@@ -245,7 +245,7 @@
     "배출권·배출권거래제·ETS": 900,
     "원자력발전·원전": 830,
     "온실가스·배출량·명세서": 732,
-    "탄소중립 선언·기본계획": 584,
+    "탄소중립 선언·기본계획": 585,
     "유상할당 비율": 360,
     "시장안정화·MSR": 272,
     "중국 증설·반덤핑·관세": 238,
@@ -257,14 +257,14 @@
     "낙찰가·응찰배수": 96,
     "수소발전·청정수소": 84,
     "탄소국경조정·CBAM": 77,
-    "석탄발전": 63,
+    "석탄발전": 64,
     "전력수급기본계획·전원구성": 63,
     "증설·상업가동": 59,
     "전력시장·급전(포괄)": 55,
     "시장참여자 확대·시장조성": 51,
     "RE100": 44,
     "상쇄배출권·전환한도": 38,
-    "화재·폭발·침수·가동중단": 34,
+    "화재·폭발·침수·가동중단": 35,
     "유상경매 물량·일정": 32,
     "NDC·국가 감축목표": 27,
     "거래량·거래대금": 19,
@@ -402,17 +402,17 @@
       }
     },
     "press": {
-      "records": 975,
+      "records": 977,
       "earliest": "2015-01-08",
-      "latest": "2026-12-15",
+      "latest": "2026-12-16",
       "scopeCounts": {
         "direct": 447,
-        "related": 520
+        "related": 522
       },
       "eventCounts": {
         "배출권·배출권거래제·ETS": 302,
         "온실가스·배출량·명세서": 246,
-        "탄소중립 선언·기본계획": 237,
+        "탄소중립 선언·기본계획": 238,
         "할당계획·할당량": 119,
         "국제감축·외부사업·감축실적": 101,
         "이행·정산·제출기한": 94,
@@ -422,14 +422,14 @@
         "유상할당 비율": 43,
         "시장참여자 확대·시장조성": 37,
         "탄소국경조정·CBAM": 29,
+        "화재·폭발·침수·가동중단": 25,
         "증설·상업가동": 24,
-        "화재·폭발·침수·가동중단": 24,
         "폭염·한파·전력수요": 20,
         "상쇄배출권·전환한도": 17,
         "거래량·거래대금": 16,
         "추가할당·할당취소": 15,
+        "석탄발전": 14,
         "NDC·국가 감축목표": 13,
-        "석탄발전": 13,
         "이월·차입 한도": 12,
         "EU ETS·EUA": 11,
         "RE100": 8,
@@ -448,14 +448,14 @@
     }
   },
   "validation": {
-    "officialItemCount": 4594,
-    "dashboardOfficialCount": 4594,
+    "officialItemCount": 4596,
+    "dashboardOfficialCount": 4596,
     "sectionCounts": {
       "krx_notice": 316,
       "motie_notice": 955,
       "motie_press": 1900,
       "notice": 448,
-      "press": 975
+      "press": 977
     },
     "scopeCounts": {
       "krx_notice": {
@@ -476,7 +476,7 @@
       },
       "press": {
         "direct": 447,
-        "related": 520
+        "related": 522
       }
     },
     "eventCounts": {
@@ -484,7 +484,7 @@
       "배출권·배출권거래제·ETS": 900,
       "원자력발전·원전": 830,
       "온실가스·배출량·명세서": 732,
-      "탄소중립 선언·기본계획": 584,
+      "탄소중립 선언·기본계획": 585,
       "유상할당 비율": 360,
       "시장안정화·MSR": 272,
       "중국 증설·반덤핑·관세": 238,
@@ -496,14 +496,14 @@
       "낙찰가·응찰배수": 96,
       "수소발전·청정수소": 84,
       "탄소국경조정·CBAM": 77,
-      "석탄발전": 63,
+      "석탄발전": 64,
       "전력수급기본계획·전원구성": 63,
       "증설·상업가동": 59,
       "전력시장·급전(포괄)": 55,
       "시장참여자 확대·시장조성": 51,
       "RE100": 44,
       "상쇄배출권·전환한도": 38,
-      "화재·폭발·침수·가동중단": 34,
+      "화재·폭발·침수·가동중단": 35,
       "유상경매 물량·일정": 32,
       "NDC·국가 감축목표": 27,
       "거래량·거래대금": 19,
@@ -520,7 +520,7 @@
       "대량 매도·보유물량 출회": 1
     },
     "duplicateKeys": 0,
-    "taxonomyMatchedItemCount": 4578,
+    "taxonomyMatchedItemCount": 4580,
     "retainedUnmatchedItemCount": 16,
     "retainedUnmatchedKeys": [
       "climate|1882780",
@@ -544,13 +544,13 @@
   },
   "lastRunDateKst": "2026-12-10",
   "lastRunSlot": "2026-12-10-AM",
-  "publicationVerifiedAt": "2026-12-17T06:31:52+09:00",
+  "publicationVerifiedAt": "2026-12-17T06:53:30+09:00",
   "policySource": {
     "file": "data/policies.json",
-    "sha256": "7b4b577bc0f6feada707bb77112d8a66629af2c7ebf5b49da1199a4a37dd1d12",
+    "sha256": "383f2115d7de593b67303d202299c6981a0b0ef05693d2b8e15873cbc807be57",
     "lastSync": "2026-12-17T06:22:48+09:00",
     "taxonomyVersion": "2026-09-11-v1-user-38-events",
-    "officialItemCount": 4594,
-    "latestOfficialPublishedAt": "2026-12-15"
+    "officialItemCount": 4596,
+    "latestOfficialPublishedAt": "2026-12-16"
   }
 }
