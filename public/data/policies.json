@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-16T13:19:01+09:00",
+  "lastSync": "2026-12-16T15:15:19+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -27,10 +27,10 @@
     "Google News RSS",
     "NAVER API HUB"
   ],
-  "warning": "기후부 보도자료: 키워드별 공식검색과 기본 RSS 복구에 모두 실패했습니다: 배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 배출권거래제: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상할당: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상경매: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 탄소시장: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 시장안정화: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 상쇄배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기본 RSS 복구: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기후부 공지·공고: 키워드별 공식검색과 기본 RSS 복구에 모두 실패했습니다: 배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 배출권거래제: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상할당: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상경매: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 탄소시장: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 시장안정화: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 상쇄배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기본 RSS 복구: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
+  "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-16T13:19:01+09:00",
+    "generatedAt": "2026-12-16T15:15:19+09:00",
     "basisLatestDate": "2026-12-15",
     "basisCount": 10,
     "source": "fallback",
@@ -1159,7 +1159,34 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "seoul.co.kr"
+        "seoul.co.kr",
+        "segye.com",
+        "newslock.co.kr",
+        "biz.heraldcorp.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 4,
+      "region": "국내"
+    },
+    {
+      "id": "cf348b7957faa539",
+      "publishedAt": "2026-12-16",
+      "title": "쿠팡풀필먼트서비스, 리코와 손잡고 물류센터 폐기물 자원화 추진",
+      "category": "제도",
+      "summary": "이어 지난 15일에는 기후핀테크 전문기업 후시파트너스와 업무협약을 맺고 물류·공급망 전반의 온실가스 감축 사업과 탄소 배출권 확보·활용 협력에 나서기로 했다. [팝콘뉴스]",
+      "source": "popcornnews.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=144393",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "popcornnews.net"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1184,6 +1211,75 @@
       ],
       "duplicateSources": [
         "biz.newdaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "d5f0fad73cad34e7",
+      "publishedAt": "2026-12-16",
+      "title": "최태원 \"한국에 남은 시간은 5년...기존 성장 방식 버리고 새판 짜야\"",
+      "category": "제도",
+      "summary": "규제형 배출권 의 한계를 보완해 감축 성과에 보상하는 '환경성과 크레딧(EPC)'을 도입하자는 주장이다. 최태원 회장은 저서를 통해 \"모든 문제에는 다 해법이 있다. 하지만 살던 방식대로는 풀지 못한다\"며 \"이제는...",
+      "source": "ajunews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ajunews.com/view/20261216145406456",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "ajunews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "17e8c1f68e944eff",
+      "publishedAt": "2026-12-16",
+      "title": "중국 코르시아 2단계 제한적 참여...코르시아에 미칠 영향은",
+      "category": "제도",
+      "summary": "중국 적격 크레딧 공급원 될까 이런 가운데, 카본 브리프에 따르면 시장 일각에서는 중국의 자발적 탄소시장 인 중국 인증 배출감축량(CCER) 제도가 코르시아 이행 수단의 대안으로 거론되고 있다. CCER은 2021~2023년...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17792",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "0247ddb8f051bd9a",
+      "publishedAt": "2026-12-16",
+      "title": "유기산업·한국서부발전, 바이오차 활용 온실가스 감축사업 협력",
+      "category": "시장·가격",
+      "summary": "통한 탄소 저장 효과를 실증해 인증 배출권을 확보하기 위해 마련됐다. 유기산업은 바이오차 생산과 품질관리... 배출권 구매가격은 거래 시점의 시장 가격을 기준으로 책정하며 세부 거래 조건과 공급 물량은 별도 계약을...",
+      "source": "nbntv.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029121",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "nbntv.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1255,12 +1351,13 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "shinailbo.co.kr",
         "pressian.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -1312,6 +1409,53 @@
       "region": "국내"
     },
     {
+      "id": "e95245999fb56465",
+      "publishedAt": "2026-12-16",
+      "title": "국가환경정책 2040 청사진 나왔다…탈탄소·에너지 대전환 본격화",
+      "category": "제도",
+      "summary": "온실가스 감축과 재생에너지 확대를 비롯해 녹색금융 활성화, 디지털제품여권 도입, 자연자본 공시체계... 산업 분야에서는 탄소 포집·활용·저장(CCUS) 등 혁신기술 확산을 위한 업종별 전환 경로를 마련하고 배출권 거...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17784",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "416568102ae8f3ed",
+      "publishedAt": "2026-12-16",
+      "title": "【규제트래커】 EU, 기계·배터리 등 9개 분야 제품 규정 개편 추진…SA...",
+      "category": "시장안정",
+      "summary": "EU 배출권 거래제(ETS) 개편 논의는 해를 넘기게 됐다. EU 환경장관들은 지난 11일 환경이사회에서 개편안에... 다만 이사회는 같은 날 시장안정화비축(MSR)에 쌓인 배출권 의 무효화 기준을 4억개에서 7억개로 높이는 별도...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=31155",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
       "id": "6843b8ad4e583bbb",
       "publishedAt": "2026-12-16",
       "title": "“친환경 물류체계 공동 구축”… 쿠팡·기후핀테크 기업 MOU",
@@ -1328,6 +1472,30 @@
       ],
       "duplicateSources": [
         "munhwa.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "97ba312e112d464f",
+      "publishedAt": "2026-12-16",
+      "title": "“ 배출권 가격상한 지나치게 낮다…2030 NDC 달성 저해 우려”",
+      "category": "시장안정",
+      "summary": "권경락 플랜1.5 활동가는 “ 배출권거래제 가 국가 온실가스 배출량의 73%를 관리하는 핵심 감축 규제인 만큼 시장안정화예비분의 운영 기준도 2030년 국가 온실가스 감축목표 달성에 필요한 가격 형성을 중심으로...",
+      "source": "newstree.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newstree.kr/article/view/ntr202612160014",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "newstree.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -29359,6 +29527,42 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "5ac5afc19c45fa30",
+      "publishedAt": "2026-11-17",
+      "title": "韓, 탄소시장연합 공식 가입…“12년 배출권거래제 경험 공유”",
+      "category": "제도",
+      "summary": "2015년부터 12년간 운영해 온 국내 배출권거래제( ETS ) 경험을 바탕으로 시장설계와 산정·보고·검증(MRV)... 한국형 녹색 대전환(K-GX) 전략도 소개했다. 화석연료 기반 경제구조에서 벗어나 무탄소 전원 중심의...",
+      "source": "kukinews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.kukinews.com/article/view/kuk202611170004",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소시장"
+      ],
+      "duplicateSources": [
+        "냉동공조저널",
+        "대한일보",
+        "Chosunbiz",
+        "korea.kr",
+        "todayenergy.kr",
+        "kukinews.com",
+        "동아일보",
+        "donga.com",
+        "뉴스;트리",
+        "newstree.kr",
+        "파인드비"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 11,
       "region": "국내"
     },
     {
@@ -90177,7 +90381,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "c315dd89d2d3d43a",
+      "id": "e7cc74cedb1a7350",
       "publishedAt": "2026-07-24",
       "title": "「배출권거래제 고도화 및 간접배출 관리체계 개선 방안 연구」 입찰 재공고",
       "category": "제도",
@@ -90185,7 +90389,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1879830",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1879830",
       "matchedKeywords": [
         "배출권",
         "배출권거래제"
@@ -91275,7 +91479,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "78ae7cb43ef1e7aa",
+      "id": "58d9ce645cb06946",
       "publishedAt": "2026-07-03",
       "title": "「배출권거래제 고도화 및 간접배출 관리체계 개선 방안 연구」 입찰 공고",
       "category": "제도",
@@ -91283,7 +91487,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1875540",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1875540",
       "matchedKeywords": [
         "배출권",
         "배출권거래제"
@@ -99516,7 +99720,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "eafd57a5985c46be",
+      "id": "45ae9c9285f11d33",
       "publishedAt": "2026-02-25",
       "title": "「배출권거래제 외부사업 활성화 방안 마련 연구」 입찰 공고",
       "category": "상쇄·외부사업",
@@ -99524,7 +99728,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1845320",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1845320",
       "matchedKeywords": [
         "외부사업",
         "외부 사업",
@@ -105867,7 +106071,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "73f36c800861b330",
+      "id": "f1d99a975cb32c41",
       "publishedAt": "2025-11-14",
       "title": "온실가스 배출권거래제 제4차 계획기간 국가 배출권 할당계획 공고",
       "category": "제도",
@@ -105875,7 +106079,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1819470",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1819470",
       "matchedKeywords": [
         "온실가스",
         "할당계획",
@@ -105944,7 +106148,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "b2db31eba5c50b6f",
+      "id": "093fe729da33efbf",
       "publishedAt": "2025-11-14",
       "title": "온실가스 배출권거래제 제3차 계획기간 국가 배출권 할당계획 변경사항 공고",
       "category": "제도",
@@ -105952,7 +106156,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1819480",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1819480",
       "matchedKeywords": [
         "온실가스",
         "할당계획",
@@ -114326,7 +114530,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "d7fb8dedcd1e45ae",
+      "id": "58828e56b31f8f6a",
       "publishedAt": "2025-06-09",
       "title": "배출권거래제 자발적 참여업체 신청 절차 공고",
       "category": "제도",
@@ -114334,7 +114538,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1746990",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1746990",
       "matchedKeywords": [
         "할당대상업체",
         "배출권",
@@ -316082,10 +316286,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-16T13:19:04+09:00",
-    "itemCount": 3273,
-    "archiveBefore": 3263,
-    "currentBefore": 3043,
+    "lastMergedAt": "2026-12-16T15:15:22+09:00",
+    "itemCount": 3281,
+    "archiveBefore": 3273,
+    "currentBefore": 3051,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
