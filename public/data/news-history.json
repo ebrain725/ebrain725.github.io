@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-16T18:16:59+09:00",
+  "generatedAt": "2026-12-16T20:58:22+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3299,
+  "itemCount": 3301,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-16",
   "sourceCommitsScanned": 0,
@@ -83,12 +83,17 @@
         "mhns.co.kr",
         "efnews.co.kr",
         "dailian.co.kr",
-        "epj.co.kr"
+        "epj.co.kr",
+        "energy-news.co.kr",
+        "e-platform.net",
+        "viva100.com",
+        "energydaily.co.kr",
+        "discoverynews.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 4,
+      "duplicateCount": 9,
       "region": "국내"
     },
     {
@@ -270,7 +275,9 @@
       "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17792",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "탄소시장"
+        "탄소시장",
+        "배출권",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "esgeconomy.com"
@@ -297,6 +304,30 @@
       ],
       "duplicateSources": [
         "nbntv.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "f39149f259d8093c",
+      "publishedAt": "2026-12-16",
+      "title": "울산항만공사, 폐안전모 재활용해 신규 안전모 350개 생산",
+      "category": "제도",
+      "summary": "감축한 온실가스 는 약 558kg이다. 이는 울산항만공사에 따르면 소나무 94그루를 심은 것과 비슷한 수준이다.... 탄소 배출권 확보와 비용 절감 효과를 높인다는 방침이다. 울산항만공사 김태환 운영본부장은 \"앞으로의...",
+      "source": "klnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324089",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "klnews.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -807,6 +838,30 @@
         "NAVER API HUB"
       ],
       "region": "국내"
+    },
+    {
+      "id": "83fa3b05cfb4399f",
+      "publishedAt": "2026-12-16",
+      "title": "[사설] 원전 뺀 탄소감축, 목표만 높이고 수단은 안 보인다",
+      "category": "제도",
+      "summary": "정부가 지난 15일 국무회의에서 2040년까지 온실가스 를 2018년 대비 69~80% 줄이는 목표를 담은 '제5차... 기업은 2040년 감축 하한인 69%를 기준으로 배출권 거래제 등 규제를 적용받는다. 철강업계는 중국산 저가 제품과...",
+      "source": "fnnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.fnnews.com/news/202612161840060732",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "fnnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "c5abc1c5b9527cb1",
@@ -5002,7 +5057,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "배출권거래제"
+        "배출권거래제",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "jemin.com"
