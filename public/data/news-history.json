@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-16T08:18:19+09:00",
+  "generatedAt": "2026-12-16T10:15:08+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3260,
+  "itemCount": 3263,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-16",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,29 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "469bb2822d56fdc7",
+      "publishedAt": "2026-12-16",
+      "title": "땡스카본, 글로벌 탄소 인증기관 아이소메트릭과 공급자 계약...\"벼 메탄...",
+      "category": "제도",
+      "summary": "이번 계약을 통해 파리협정 제6.2조 국제감축 사업에서 축적한 현장 실행력을 자발적 탄소시장 (VCM)으로 확장하고, 단기 온난화 완화와 물 절약, 농가 상생에 동참하려는 국내외 기업을 대상으로 고품질 탄소 크레딧...",
+      "source": "businesskorea.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283846",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "businesskorea.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
     {
       "id": "0bfb968c6a8b13b3",
       "publishedAt": "2026-12-16",
@@ -33,6 +56,29 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "c5d0ce2100278ce6",
+      "publishedAt": "2026-12-16",
+      "title": "[정책브리핑] 국가환경종합계획 수정 의결…'탈탄소·에너지대전환' 명...",
+      "category": "제도",
+      "summary": "국내 온실가스 감축사업 등록 ▲ 국내 배출권 전환까지 여러 단계를 거쳐야 한다. 이 중 국내 감축사업 등록에만 6개월에서 길게는 1년이 걸리는 형편이다. A사는 UN 사업등록이 끝난 사업은 UN 감축인증서 발급 전이라도...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17781",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -484,6 +530,29 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "a1dbf4fdae995b8c",
+      "publishedAt": "2026-12-15",
+      "title": "저탄소 철강 ‘첫 손님’ 찾기…정부·철강·車 해법은 제각각",
+      "category": "제도",
+      "summary": "전기요금하고 배출권 ”이라고 지적했다. 김 소장은 “우리나라 고로가 지금 11개인데 솔직히 3개는 지금 꺼야 된다”며 “고로 3개 끄려고 그러면 기할당된 배출권 을 활용하도록 해 줘야 한다”고 주장했다. 고로를...",
+      "source": "segye.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.segye.com/newsView/20261215519476?OutUrl=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "segye.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -1486,7 +1555,9 @@
       "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17780",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "배출권거래제",
+        "유상할당"
       ],
       "duplicateSources": [
         "esgeconomy.com"
