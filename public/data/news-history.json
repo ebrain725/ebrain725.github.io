@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-17T13:15:13+09:00",
+  "generatedAt": "2026-12-17T15:15:54+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3336,
+  "itemCount": 3345,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-17",
   "sourceCommitsScanned": 0,
@@ -282,6 +282,37 @@
       "region": "국내"
     },
     {
+      "id": "77fab4960289d5f9",
+      "publishedAt": "2026-12-17",
+      "title": "올해 증시 30일 폐장…새해 정규장은 1월 4일 오전 10시 개장",
+      "category": "제도",
+      "summary": "3시 45분으로 유지되며 야간거래도 오후 6시부터 정상적으로 진행된다. 일반상품시장 중에서는 KRX금시장과 스타트업 전용 거래시장(KSM)이 오전 10시에 개장한다. 석유시장과 배출권 시장의 거래 시간은 변경되지 않는다.",
+      "source": "imaeil.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.imaeil.com/page/view/2026121714044083837",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 9,
+      "duplicateSources": [
+        "pinpointnews.co.kr",
+        "srtimes.kr",
+        "weekly.hankooki.com",
+        "ajunews.com",
+        "press9.kr",
+        "etnews.com",
+        "the-biz.co.kr",
+        "wowtv.co.kr",
+        "imaeil.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "1c9c7a93a44d0ec1",
       "publishedAt": "2026-12-17",
       "title": "올해 증시 30일 폐장…내년 1월 4일 10시 개장",
@@ -376,6 +407,77 @@
       "region": "국내"
     },
     {
+      "id": "fa60364c634b5abc",
+      "publishedAt": "2026-12-17",
+      "title": "올해 국내 증시 30일 폐장···내년 1월4일 오전 10시 개장",
+      "category": "제도",
+      "summary": "석유시장과 배출권 시장의 거래시간은 변경되지 않는다. 넥스트레이드는 연초 개장일에 프리마켓을 운영하지 않는다. 메인마켓은 기존보다 1시간 늦은 오전 10시30초에 개장해 오후 3시20분에 종료된다. 대량...",
+      "source": "seoulfn.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646063",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "seoulfn.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "de24486fa40e1e20",
+      "publishedAt": "2026-12-17",
+      "title": "오는 31일 증시 쉰다, 새해 4일 오전 10시 개장",
+      "category": "제도",
+      "summary": "돈육선물은 거래시간이 바뀌지 않으며, 야간 거래도 평소처럼 오후 6시에 시작한다. 일반상품시장 가운데 금시장과 KSM(KRX 스타트업마켓)은 오전 10시에 열린다. 석유 시장과 배출권 시장은 거래시간에 변동이 없다.",
+      "source": "sidae.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.sidae.com/article/2026121711365163715",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "sidae.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "92ed9aa97e185daa",
+      "publishedAt": "2026-12-17",
+      "title": "소규모 재생에너지 사업, 국제 탄소시장 참여 문턱 낮아진다",
+      "category": "상쇄·외부사업",
+      "summary": "국제 탄소시장 에서 소규모 재생에너지 발전사업자의 참여 기회가 확대될 전망이다. 17일 업계에 따르면 유엔기후변화협약(UNFCCC) 파리협정 제6.4조 메커니즘(PACM) 방법론 전문가패널(MEP)은 제17차 회의에서 재생에너지...",
+      "source": "electimes.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376215",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 2,
+      "duplicateSources": [
+        "전기신문",
+        "electimes.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "b8955018c577e7fe",
       "publishedAt": "2026-12-17",
       "title": "새해 증시, 1월 4일 오전 10시 개장…1시간 늦춰",
@@ -439,6 +541,30 @@
       ],
       "duplicateSources": [
         "ntoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "f3c0db89d44f3a5d",
+      "publishedAt": "2026-12-17",
+      "title": "남동발전, 2년 연속 종합청렴도 1등급 달성",
+      "category": "제도",
+      "summary": "이날 참석자들은 제31차 유엔기후변화협약 당사국총회(COP31) 주요 협의 내용과 배출권 거래제 대응, 재생에너지 확대, 저탄소에너지 전환 등 핵심 과제를 점검했다. 남동발전은 같은 날 행정안전부 주최 '2026년...",
+      "source": "ekn.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ekn.kr/web/view.php?key=20261217021554758",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "ekn.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -542,6 +668,31 @@
       "region": "국내"
     },
     {
+      "id": "17fafab810f9f65d",
+      "publishedAt": "2026-12-17",
+      "title": "[인터뷰] 버트랑 자블리 S&P글로벌 레이팅스 아·태 지속가능금융 총괄...",
+      "category": "상쇄·외부사업",
+      "summary": "배출권 거래제 4기의 배출 허용 총량 축소, 발전 부문 유상할당 확대, 대형 상장사의 지속가능성 공시 의무화... 탄소 상쇄 에 과도하게 의존하거나, 원단위(집약도) 목표만 설정해 절대 배출량이 증가해도 목표를 달성한...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=31154",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "2407c76b61d44971",
       "publishedAt": "2026-12-17",
       "title": "[이슈] NH투자증권, 기후금융 활용처 넓힌다",
@@ -563,6 +714,31 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "f20c34015512c6d6",
+      "publishedAt": "2026-12-17",
+      "title": "[온실가스 배출권] 11월 17일 KAU26, ,하루 만에 3만원대 복귀",
+      "category": "시장·가격",
+      "summary": "[온실가스 배출권] 11월 17일 KAU26, ,하루 만에 3만원대 복귀 데일리e뉴스",
+      "source": "데일리e뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RWHRESVYxejM3RHBaNHR1cEhpRGhHVlRWSzBUR0JGcnU2bEt3RmR2MmpOVVBjVFphVHdWSjVXNW9vaFRVd29HUHktRXQ1WGE4TFRUYVdzaTk1SnFEblpTcnQtZGFieFpIZnZrSXJYRQ?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "데일리e뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
       "region": "국내"
     },
     {
@@ -590,6 +766,30 @@
       "region": "국내"
     },
     {
+      "id": "6287a1c01eed13ee",
+      "publishedAt": "2026-12-17",
+      "title": "[물류판도라⑧] 바다부터 육지까지…현대글로비스의 '탈탄소 진격'",
+      "category": "제도",
+      "summary": "현대글로비스의 외항선박 온실가스 배출량은 최근 2년 새 약 22만톤 감소했다. 매출액 대비 탄소배출량을... 국내와 유럽의 배출권 거래제 적용 대상 사업을 중심으로 예상 탄소 비용을 산정하고 이를 사업 및 투자...",
+      "source": "hansbiz.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895411",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "hansbiz.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
       "id": "fd15154e440ec27e",
       "publishedAt": "2026-12-17",
       "title": "[기업 실행력 진단⑤] HMM, 저탄소연료비 부담 '따로 또 같이'",
@@ -612,6 +812,31 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "0bd66684838eeb2a",
+      "publishedAt": "2026-12-17",
+      "title": "SK하이닉스, \"탄소는 비용 아닌 자산\"…기업 경영 패러다임 전환",
+      "category": "제도",
+      "summary": "SK하이닉스는 2015년 국내 온실가스 배출권 거래제 시행 이후 에너지 절감과 온실가스 감축 활동을 추진해 왔다. 2022년부터는 탄소관리 관련 위원회를 지원 조직이 아닌 양산총괄 조직 내에 설치하고 제조와 연구개발 활동...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17810",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "b818e5fb2bdaae4c",
