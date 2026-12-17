@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-17T12:29:40+09:00",
+  "generatedAt": "2026-12-17T13:15:13+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3334,
+  "itemCount": 3336,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-17",
   "sourceCommitsScanned": 0,
@@ -258,6 +258,30 @@
       "region": "국내"
     },
     {
+      "id": "a886d4a9a209bc7e",
+      "publishedAt": "2026-12-17",
+      "title": "올해 증시 30일 폐장…새해 첫 거래는 1월 4일 오전 10시",
+      "category": "제도",
+      "summary": "야간시장은 기존과 동일하게 오후 6시부터 다음 날 오전 6시까지 운영된다. 금시장과 한국거래소 스타트업시장(KSM)은 오전 10시부터 오후 3시 30분까지 열린다. 석유시장과 배출권 시장의 거래시간은 변경되지 않는다.",
+      "source": "wowtv.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170060&t=NN",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 2,
+      "duplicateSources": [
+        "wowtv.co.kr",
+        "the-biz.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "1c9c7a93a44d0ec1",
       "publishedAt": "2026-12-17",
       "title": "올해 증시 30일 폐장…내년 1월 4일 10시 개장",
@@ -276,29 +300,6 @@
         "pinpointnews.co.kr",
         "weekly.hankooki.com",
         "etnews.com"
-      ],
-      "searchProviders": [
-        "NAVER API HUB"
-      ],
-      "region": "국내"
-    },
-    {
-      "id": "76ae188c2114fe1f",
-      "publishedAt": "2026-12-17",
-      "title": "올해 증시 30일 폐장… 새해 첫 거래는 1월4일 오전 10시",
-      "category": "제도",
-      "summary": "야간거래도 평소와 같이 오후 6시에 시작한다. 일반상품시장 가운데 금시장과 스타트업 전용 거래시장(KSM)은 오전 10시에 개장한다. 석유시장과 배출권 시장은 거래시간에 변동이 없다.",
-      "source": "the-biz.co.kr",
-      "sourceType": "news",
-      "section": "news",
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733615",
-      "searchProvider": "NAVER API HUB",
-      "matchedKeywords": [
-        "배출권"
-      ],
-      "duplicateCount": 1,
-      "duplicateSources": [
-        "the-biz.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -557,6 +558,30 @@
       ],
       "duplicateSources": [
         "datasom.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "c36fe7656b1113d6",
+      "publishedAt": "2026-12-17",
+      "title": "[서울&] 건물 온실가스 총량제 전국 시행 필요",
+      "category": "제도",
+      "summary": "일본 도쿄도는 배출량 보고를 통해 자료를 쌓은 뒤 2010년부터 대규모 사업소에 감축 의무와 배출권 거래제를... 올해는 서울시와 자치구 소유 건물을 대상으로 배출권 을 사고파는 모의 거래도 시행했다. 서울시...",
+      "source": "seouland.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.seouland.com/arti/society/society_general/25162.html",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "seouland.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -2074,6 +2099,31 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 10,
+      "region": "국내"
+    },
+    {
+      "id": "ab9af30956141b91",
+      "publishedAt": "2026-12-15",
+      "title": "쿠팡풀필먼트서비스, 물류 탄소 감축 성과 자산화 추진",
+      "category": "제도",
+      "summary": "쿠팡풀필먼트서비스(이하 CFS)가 물류·공급망에서 발생하는 온실가스 감축 활동을 산정·인증하고, 탄소배출권 과 탄소크레딧 확보로 연결하는 작업에 착수했다. 물류 운영 과정의 탄소 감축을 체계적인 자산 관리로...",
+      "source": "smartbizn.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=162532",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateCount": 2,
+      "duplicateSources": [
+        "insight.co.kr",
+        "smartbizn.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
