@@ -201,8 +201,8 @@
     "krx_notice": 316,
     "motie_notice": 955,
     "motie_press": 1900,
-    "notice": 448,
-    "press": 977
+    "notice": 449,
+    "press": 980
   },
   "previousSectionCounts": {
     "krx_notice": 316,
@@ -215,8 +215,8 @@
     "krx_notice": 0,
     "motie_notice": 0,
     "motie_press": 0,
-    "notice": 1,
-    "press": 3
+    "notice": 2,
+    "press": 6
   },
   "scopeCounts": {
     "krx_notice": {
@@ -237,15 +237,15 @@
     },
     "press": {
       "direct": 447,
-      "related": 522
+      "related": 524
     }
   },
   "eventCounts": {
     "재생에너지·RPS": 925,
     "배출권·배출권거래제·ETS": 900,
-    "원자력발전·원전": 830,
+    "원자력발전·원전": 831,
     "온실가스·배출량·명세서": 732,
-    "탄소중립 선언·기본계획": 585,
+    "탄소중립 선언·기본계획": 586,
     "유상할당 비율": 360,
     "시장안정화·MSR": 272,
     "중국 증설·반덤핑·관세": 238,
@@ -258,7 +258,7 @@
     "수소발전·청정수소": 84,
     "탄소국경조정·CBAM": 77,
     "석탄발전": 64,
-    "전력수급기본계획·전원구성": 63,
+    "전력수급기본계획·전원구성": 64,
     "증설·상업가동": 59,
     "전력시장·급전(포괄)": 55,
     "시장참여자 확대·시장조성": 51,
@@ -367,9 +367,9 @@
       }
     },
     "notice": {
-      "records": 448,
+      "records": 449,
       "earliest": "2015-01-07",
-      "latest": "2026-12-10",
+      "latest": "2026-12-17",
       "scopeCounts": {
         "direct": 223,
         "related": 219
@@ -402,23 +402,23 @@
       }
     },
     "press": {
-      "records": 977,
+      "records": 980,
       "earliest": "2015-01-08",
-      "latest": "2026-12-16",
+      "latest": "2026-12-17",
       "scopeCounts": {
         "direct": 447,
-        "related": 522
+        "related": 524
       },
       "eventCounts": {
         "배출권·배출권거래제·ETS": 302,
         "온실가스·배출량·명세서": 246,
-        "탄소중립 선언·기본계획": 238,
+        "탄소중립 선언·기본계획": 239,
         "할당계획·할당량": 119,
         "국제감축·외부사업·감축실적": 101,
         "이행·정산·제출기한": 94,
         "재생에너지·RPS": 57,
         "시장안정화·MSR": 49,
-        "원자력발전·원전": 48,
+        "원자력발전·원전": 49,
         "유상할당 비율": 43,
         "시장참여자 확대·시장조성": 37,
         "탄소국경조정·CBAM": 29,
@@ -434,7 +434,7 @@
         "EU ETS·EUA": 11,
         "RE100": 8,
         "수소발전·청정수소": 8,
-        "전력수급기본계획·전원구성": 3,
+        "전력수급기본계획·전원구성": 4,
         "전력시장·급전(포괄)": 3,
         "제도 확정 지연·소송": 3,
         "중국 증설·반덤핑·관세": 3,
@@ -448,14 +448,14 @@
     }
   },
   "validation": {
-    "officialItemCount": 4596,
-    "dashboardOfficialCount": 4596,
+    "officialItemCount": 4600,
+    "dashboardOfficialCount": 4600,
     "sectionCounts": {
       "krx_notice": 316,
       "motie_notice": 955,
       "motie_press": 1900,
-      "notice": 448,
-      "press": 977
+      "notice": 449,
+      "press": 980
     },
     "scopeCounts": {
       "krx_notice": {
@@ -476,15 +476,15 @@
       },
       "press": {
         "direct": 447,
-        "related": 522
+        "related": 524
       }
     },
     "eventCounts": {
       "재생에너지·RPS": 925,
       "배출권·배출권거래제·ETS": 900,
-      "원자력발전·원전": 830,
+      "원자력발전·원전": 831,
       "온실가스·배출량·명세서": 732,
-      "탄소중립 선언·기본계획": 585,
+      "탄소중립 선언·기본계획": 586,
       "유상할당 비율": 360,
       "시장안정화·MSR": 272,
       "중국 증설·반덤핑·관세": 238,
@@ -497,7 +497,7 @@
       "수소발전·청정수소": 84,
       "탄소국경조정·CBAM": 77,
       "석탄발전": 64,
-      "전력수급기본계획·전원구성": 63,
+      "전력수급기본계획·전원구성": 64,
       "증설·상업가동": 59,
       "전력시장·급전(포괄)": 55,
       "시장참여자 확대·시장조성": 51,
@@ -520,8 +520,8 @@
       "대량 매도·보유물량 출회": 1
     },
     "duplicateKeys": 0,
-    "taxonomyMatchedItemCount": 4580,
-    "retainedUnmatchedItemCount": 16,
+    "taxonomyMatchedItemCount": 4582,
+    "retainedUnmatchedItemCount": 18,
     "retainedUnmatchedKeys": [
       "climate|1882780",
       "climate|1882860",
@@ -537,6 +537,8 @@
       "climate|1908320",
       "climate|1914280",
       "climate|1914410",
+      "climate|1916320",
+      "climate|1916560",
       "industry|ATCL3f49a5a8c|172227",
       "industry|ATCL3f49a5a8c|172370"
     ],
@@ -544,13 +546,13 @@
   },
   "lastRunDateKst": "2026-12-10",
   "lastRunSlot": "2026-12-10-AM",
-  "publicationVerifiedAt": "2026-12-18T03:14:52+09:00",
+  "publicationVerifiedAt": "2026-12-18T03:34:27+09:00",
   "policySource": {
     "file": "data/policies.json",
-    "sha256": "b5ae1f935880aa969d8da7d1c99fd5681878657d2163ed757d5d12fc15e62076",
+    "sha256": "a292cdda57fe6ee3d3c3b2a73bc37a7a9685dfea89b7bd94818296a1a077aa48",
     "lastSync": "2026-12-18T03:07:39+09:00",
     "taxonomyVersion": "2026-09-11-v1-user-38-events",
-    "officialItemCount": 4596,
-    "latestOfficialPublishedAt": "2026-12-16"
+    "officialItemCount": 4600,
+    "latestOfficialPublishedAt": "2026-12-17"
   }
 }

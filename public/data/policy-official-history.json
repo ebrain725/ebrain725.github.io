@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "requestedStartDate": "2015-01-01",
   "startedAt": "2026-09-09T19:46:11+09:00",
-  "generatedAt": "2026-12-17T06:52:47+09:00",
+  "generatedAt": "2026-12-18T03:33:10+09:00",
   "scope": {
     "ministry": "기후부 보도자료·공지사항: 핵심 키워드는 제목·본문, 확대 키워드는 제목으로 판정; 이전 이력 보존",
     "krx": "한국거래소 배출권시장 공지사항 일반 게시물 전체",
@@ -126,7 +126,7 @@
     {
       "source": "기후부 보도자료",
       "section": "press",
-      "requestedStartDate": "2026-10-18",
+      "requestedStartDate": "2026-10-19",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -246,13 +246,13 @@
       "pageSize": 1000,
       "pagesFetched": 1,
       "rawRows": 1000,
-      "inRangeMatchedRows": 36,
-      "itemCount": 36,
-      "directCount": 13,
-      "relatedCount": 23,
+      "inRangeMatchedRows": 39,
+      "itemCount": 39,
+      "directCount": 14,
+      "relatedCount": 25,
       "earliest": "2026-10-21",
-      "latest": "2026-12-16",
-      "oldestSeen": "2026-01-28",
+      "latest": "2026-12-17",
+      "oldestSeen": "2026-01-29",
       "newestSeen": "2026-12-17",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
@@ -288,7 +288,7 @@
         "배출권 제출": 0,
         "제출기한": 2,
         "의무이행": 0,
-        "이행연도": 0,
+        "이행연도": 1,
         "거래량": 1,
         "거래대금": 0,
         "대량 매도": 0,
@@ -312,14 +312,14 @@
         "SMP": 0,
         "계통한계가격": 0,
         "원자력발전": 0,
-        "원전": 7,
+        "원전": 8,
         "재생에너지": 4,
         "신재생에너지": 0,
         "RPS": 0,
         "수소발전": 1,
         "청정수소": 0,
         "RE100": 0,
-        "전력수급기본계획": 0,
+        "전력수급기본계획": 1,
         "전원구성": 0,
         "발전믹스": 0,
         "발전제약": 0,
@@ -358,7 +358,7 @@
         "명세서": 0,
         "탄소국경조정": 2,
         "CBAM": 1,
-        "탄소중립": 3,
+        "탄소중립": 4,
         "탄소중립 기본계획": 0,
         "넷제로": 0,
         "확정 지연": 0,
@@ -372,7 +372,7 @@
     {
       "source": "기후부 공지·공고",
       "section": "notice",
-      "requestedStartDate": "2026-10-18",
+      "requestedStartDate": "2026-10-19",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -492,14 +492,14 @@
       "pageSize": 200,
       "pagesFetched": 1,
       "rawRows": 200,
-      "inRangeMatchedRows": 13,
-      "itemCount": 13,
+      "inRangeMatchedRows": 14,
+      "itemCount": 14,
       "directCount": 7,
-      "relatedCount": 6,
+      "relatedCount": 7,
       "earliest": "2026-10-21",
-      "latest": "2026-12-10",
-      "oldestSeen": "2026-08-10",
-      "newestSeen": "2026-12-16",
+      "latest": "2026-12-17",
+      "oldestSeen": "2026-08-12",
+      "newestSeen": "2026-12-17",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
       "complete": true,
@@ -550,7 +550,7 @@
         "전력시장": 0,
         "급전": 0,
         "경제급전": 0,
-        "계통운영": 0,
+        "계통운영": 1,
         "석탄발전": 0,
         "석탄화력": 0,
         "LNG발전": 0,
@@ -635,11 +635,11 @@
   ],
   "warnings": [],
   "coverage": {
-    "itemCount": 1741,
+    "itemCount": 1745,
     "counts": {
       "krx_notice": 316,
-      "notice": 448,
-      "press": 977
+      "notice": 449,
+      "press": 980
     },
     "earliest": {
       "krx_notice": "2015-01-07",
@@ -648,16 +648,16 @@
     },
     "latest": {
       "krx_notice": "2026-10-14",
-      "notice": "2026-12-10",
-      "press": "2026-12-16"
+      "notice": "2026-12-17",
+      "press": "2026-12-17"
     },
     "directCounts": {
-      "press": 455,
+      "press": 456,
       "notice": 229
     },
     "relatedCounts": {
-      "press": 522,
-      "notice": 219
+      "press": 524,
+      "notice": 220
     },
     "labels": {
       "press": "기후부 보도자료",
@@ -666,6 +666,79 @@
     }
   },
   "items": [
+    {
+      "id": "515658fa50a27729",
+      "publishedAt": "2026-12-17",
+      "title": "한중일, 기후위기 극복과 지속가능한 동북아 위해 머리 맞댄다",
+      "category": "제도",
+      "summary": "▷ 12월 19일~20일 일본 요코하마에서 제27차 3국 환경장관회의 개최 ▷ 제4차 공동행동계획(2026~2030) 이행성과 점검 및 환경협력 발전방안 논의 기후에너지환경부(장관 김성환)는 12월 19일부터 20일까지 일본 요코하마 티케이피(TKP) 미나토미라이 컨퍼런스센터에서 열리는 ‘제27차 3국 환경장관회의(TEMM*27)’에 김성환 장관이 참석하여 기후위기 대응, 대기질 개선, 순환경제 등 동북아의 주요 기후·환경 현안을 논의한다고 밝혔다. * TEMM: Tripartite Environment Ministers Meeting among Korea, China and Japan 이번 회의에는 김성환 장관을 비롯해 사사가와 히로요시 일본 환경성 장관, 리융훙 중국 생태환경부 국제협력국장이 참석할 예정이며, 12월 19일 한일 양자면담과 한중 차담회에 이어, 12월 20일 본회의와 다양한 부대행사 등이 진행된다. 3국 환경장관회의는 1999년 우리나라의 제안으로 출범해 매년 3국이 교대로 개최해 온 동북아의 대표적 환경협력체로, 동북아 지역의 환경문제에 공동으로 대응하고 3국 간 환경정책 및 기술 교류를 증진하는 역할을 해왔다. 특히 올해는 지난해 중국 옌타이에서 열린 제26차 회의에서 채택된 제4차 공동행동계획(2026~2030)의 첫 이행 연도로, 8개 우선 협력분야* 별로 협력사업의 추진 성과를 점검하고 향후 발전방안을 논의할 예정이다. * 대기오염, 생물다양성, 순환경제·폐기물, 기후위기, 녹색경제, 환경교육, 화학물질, 생활환경 본회의에서는 3국 대표들이 각국의 주요 기후·환경 정책을 발표한다. 우리나라는 기후에너지환경부 출범 이후 지난 1년여 간의 주요 성과로 △2035년 국가 온실가스 감축목표(NDC), △한국형 녹색대전환(K-GX) 전략, △제1차 순환경제 기본계획 등 탈탄소 녹색대전환을 위한 주요 정책을 소개할 예정이다. 3국의 청년과 산업계 등이 참여하는 다양한 부대행사도 개최된다. 3국 청년대표 15명이 참여하는 ‘청년 토론회(포럼)’에서는 ‘순환경제로 실현하는 미래세대의 더 나은 삶’을 주제로 각국의 순환경제 정책과 실천사례를 공유하고, 미래세대의 시각에서 자원의 지속가능한 이용과 순환경제사회로의 전환을 위한 방안을 모색한다. 또한, 제11차 3국 환경산업 원탁회의(TREB)에서는 ‘복합 환경문제의 동시 해결을 위한 접근법’을 주제로 3국의 정부 관계자와 산업계, 전문가 등이 참여하여 탄소중립, 자연 회복, 순환경제 분야의 정책 및 기술 적용사레를 공유한다. * TREB: Tripartite Roundtable on Environmental Business 김성환 기후에너지환경부 장관은 “한중일 3국은 세계 경제와 산업에서 차지하는 비중이 큰 만큼, 3국의 탄소중립은 국제사회의 기후위기 대응에도 중요한 의미를 갖는다”라며, “이번 회의를 통해 3국의 기후·환경정책이 서로의 발전을 촉진하고, 나아가 아시아의 탈탄소 녹색대전환을 앞당기는 계기가 될 수 있도록 노력하겠다”라고 밝혔다. 붙임 제27차 3국 환경장관 회의 개최 개요. 끝.",
+      "source": "기후부 보도자료",
+      "sourceType": "official",
+      "section": "press",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=1000&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1916320",
+      "matchedKeywords": [
+        "이행연도"
+      ],
+      "matchedFields": [
+        "content"
+      ],
+      "keywordScope": "direct"
+    },
+    {
+      "id": "c224d6766d297765",
+      "publishedAt": "2026-12-17",
+      "title": "탄소중립부터 자연회복·순환경제까지 한중일 환경산업 협력 모색",
+      "category": "제도",
+      "summary": "▷ 제11차 한중일 환경산업 원탁회의 개최, 복합 환경문제 통합 해결방안 논의 및 3국 우수사례 공유 기후에너지환경부(장관 김성환)는 12월 18일 일본 요코하마 제2합동청사에서 우리나라를 비롯해 중국, 일본 정부 관계자와 산업계, 전문가 등이 참여하는 ‘제11차 한중일 환경산업 원탁회의(비즈니스 라운드테이블, TREB11*)’를 개최한다고 밝혔다. * The 11th Tripartite Roundtable on Environmental Business 이번 회의는 12월 19일부터 20일까지 열리는 제27차 한중일 환경장관회의(TEMM27*)의 부대행사로 마련됐으며, ‘환경 문제의 동시 해결을 위한 접근방안’을 주제로 탄소중립, 자연회복, 자원순환 등 서로 얽혀 있는 환경문제에 대한 3국의 통합적 대응 방안을 논의한다. * The 27th Tripartite Environment Ministers Meeting among Korea, China and Japan 이번 회의에서는 △3국 산업계의 탄소중립(넷제로) 실현 노력, △자연회복(네이처 포지티브) 실천 사례, △순환경제 전환을 위한 기업의 실천 방안, △복합 환경문제에 대한 통합적 해결방안 등 4개 의제를 중심으로 3국 정부와 산업계, 전문가들이 발표와 토론을 진행한다. 우리나라에서는 포스코이앤씨, 아름다운환경건설, 아이에스에코솔루션, 에코앤파트너스 등 4개 기업이 의제별 발표자로 참여한다. 포스코이앤씨와 아름다운환경건설은 각각 건설산업의 탄소감축 사례와 토양·지하수 정화 및 자연 복원 사례를 발표한다. 아이에스에코솔루션은 폐배터리 재활용 기술과 사업 유형을 소개하며, 에코앤파트너스는 탄소·자연·자원 관련 환경문제를 통합적으로 관리하는 방안을 제안한다. 중국과 일본의 기업·기관들도 정밀 탄소회계, 해운업 탈탄소, 자연회복(네이처 포지티브) 금융, 재생 알루미늄 등 순환소재 개발, 공급망 전반의 환경경영 사례 등을 공유하며 3국 간 환경산업 협력 가능성을 모색한다. 회의 다음 날인 12월 19일에는 참가자들이 일본 최대 규모의 지역냉난방 시설인 ‘미나토미라이21 지역냉난방 시설’을 방문해 도시 에너지 효율 향상 및 탄소배출 저감을 위한 에너지 공급·운영 사례를 살펴볼 예정이다. 김지영 기후에너지환경부 국제협력관은 “환경문제 해결을 위해서는 개별 국가의 노력과 함께 국가 간 기술과 산업 역량을 공유하는 협력이 중요하다”라며, “한중일의 협력으로 환경문제 해결의 해법을 함께 찾고, 이를 새로운 환경산업의 성장과 기업의 해외 진출 기회로 연결해 나가겠다”라고 밝혔다. 붙임 1. 제11차 한중일 환경산업 비즈니스 라운드테이블 회의 개요. 2. 국내 참여기업 주요 발표 내용. 3. 미나토미라이21 지역냉난방 시설 개요. 끝.",
+      "source": "기후부 보도자료",
+      "sourceType": "official",
+      "section": "press",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=1000&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1916340",
+      "matchedKeywords": [
+        "탄소중립"
+      ],
+      "matchedFields": [
+        "title"
+      ],
+      "keywordScope": "related"
+    },
+    {
+      "id": "40db64ee4842db27",
+      "publishedAt": "2026-12-17",
+      "title": "전력수급기본계획을 위한 원전 공론화 결과",
+      "category": "제도",
+      "summary": "▷ 2040년 전력수요 750TWh 이상시, 원전 발전량 비중 30%~50% 범위로 권고 ▷ 원전과 다른 전력수단과의 역할을 구체화하여, 그에 따른 사회적·환경적 부담에 대응할 것을 권고 ‘전력수급기본계획을 위한 원전 공론화위원회(위원장 은재호, 이하 위원회)’는 12월 17일 시민참여단의 숙의 결과를 바탕으로 한 정책권고안을 기후에너지환경부 장관에게 제출한다고 밝혔다. 이번 공론화에는 시민참여단 319명이 참여했으며, 시민참여단은 숙의자료집 학습, 감축·확대 양측 전문가의 발표, 전문가와의 질의응답 및 분임토의 등을 거쳐 미래 전력수요와 원전 역할·비중에 대해 숙의하고 최종조사에 참여했다. 위원회는 2026년 10월 2일부터 12월 13일까지 공론화를 진행했으며, 권고안의 주요 내용은 다음과 같다. ① 위원회는 원전과 다른 전력수단의 역할을 구체화하고 그에 따른 사회적·환경적 부담에 대응할 것을 권고한다. - 시민참여단은 전력공급을 계획할 때 “앞으로 전기가 얼마나 더 필요할지”(75.9%)를 가장 우선적으로 고려하였으며, 발전원을 비교할 때 “최대 수요 시간대의 공급능력”(41.1%)과 “송전선·저장장치 등 추가 설비의 구축·운영 비용”(29.5%)을 중요하게 생각했다. - 원전의 역할과 관련해서는 “날씨나 계절의 영향을 적게 받으며 꾸준히 전력을 공급하는 역할”(77.4%)과 “태양광·풍력 발전량이 여러날 줄어들 때 부족한 전력을 충당하는 역할”(64.3%)에서 원전이 주로 역할을 맡고 다른 수단이 보완하는 방식을 선택했다. - 시민참여단은 원전 활용을 판단할 때 중요하게 본 사항은 “안전”(37.3%), “에너지 안보”(16.3%), “산업 경쟁력”(13.8%)이었다. ② 위원회는 전력수요 전망과 연계하여 2040년 원전 발전량 비중과 2041년 이후 장기방향을 전력수급기본계획에 반영할 것을 권고한다. - 시민참여단의 81.5%(260명)가 2040년 연간 전력수요가 750TWh 이상이 될 것으로 예상했으며, 이 가운데 85.4%(222명)가 30% 이상의 원전 비중을 선택했다. 또한 전체 응답의 63.3%(202명)가 30% 이상 50% 미만 구간(30~40% 32.3%, 40~50% 31.0%)에 집중되었다. 이에, 위원회는 전기화의 진전, 반도체 등 첨단산업의 성장과 AI 데이터센터 확대 등으로 2040년 전력수요가 750TWh 이상으로 전망될 경우, 원전 발전량 비중을 30% 이상 50% 미만 범위에서 계획할 것을 권고한다. - 한편, 시민참여단의 18.5%(59명)가 2040년 전력수요가 750TWh 미만으로 예상했으며, 원전 발전량 비중 30% 이상을 선택한 비율 52.5%(31명)와 30% 미만을 선택한 비율 47.5%(28명)이 비슷하였고, 개별 구간 중에서는 30% 이상 40% 미만이 41.1%(23명)로 가장 높았다. 이에, 위원회는 2040년 전력수요가 750TWh 미만으로 전망될 경우, 원전 발전량 비중을 30% 이상 40% 미만 구간을 중심으로 계획하되 30% 미만의 비중도 함께 고려할 것을 권고한다. - 또한, 2041년 이후에는 각자가 선택한 2040년 원전 발전량 비중을 비슷한 수준으로 “유지”해야 한다는 의견이 50.5%로 가장 많았고, “확대” 의견(29.5%)이 “축소” 의견(20.1%)보다 높게 나타났다. ③ 전력수급 여건의 변화를 고려하여 원전 발전량 비중과 장기 방향의 적정성을 재검토함으로써 정책의 유연성을 확보할 것을 권고한다. - 시민참여단 88.4%(282명)는 주요 여건이 달라질 경우 2040년 원전 발전량 비중과 2041년이후 장기 방향을 재검토할 필요가 있다고 응답했다. - 재검토 조건으로는 재생에너지 보급 실적·발전기술·발전비용의 변화(57.4%)와 실제 전력수요의 변화(40.4%) 등이 제시되었다. ④ 위원회는 권고 방향과 다른 소수의견을 존중하며, 정부가 향후 정책 수립 및 추진과정에서 각 의견에 담긴 우려와 요구를 검토하고 그 대응방안을 제시할 것을 요청한다. - 2040년 원전 발전량 비중에 대해서는 30% 미만을 선택한 참여자는20.7%(66명), 50% 이상을 선택한 참여자는 16.0%(51명)이었다. - 원전 비중 축소를 선호하는 의견에서는 재생에너지·저장장치·송전망에 대한 투자 확대 등을, 확대를 선호하는 의견에서는 제조업 중심의 산업구조를 고려한 안정적인 전력공급 등을 강조했다. 시민참여단 숙의토론회(12.11~13, 319명)의 2040년 원전 발전량 비중과 2041년 이후 장기방향에 대한 조사 결과는 다음과 같다. ① 2040년 전력수요량 전망 - 750~850TWh 47.3%, 850TWh 이상 34.2%, 650~750TWh 17.6%, 650TWh 미만 0.9% 순으로, 750TWh 이상으로 전망한 응답이 81.5% 수준이다. ② 2040년 적정 원전 발전량 비중 - 30~40%는 32.3%, 40~50%는 31.0%, 50% 이상 16.0%, 20~30%는 13.8%, 10~20%는 5.0%, 10%미만은 1.9% 순이다. - 30% 이상 선택은 79.3%, 40% 이상 선택은 47.0% 수준이다. ③ 2040년 비중 선택시 고려사항 - 안정적인 전력공급·에너지안보 47.3%, 전력수요 큰 폭 증가 가능성 37.3%, 재생에너지·저장장치 보급·기술 발전 21.9%, 전력공급 비용· 전기요금 15.7%, 온실가스 감축·탄소중립 14.7% 등이다 ④ 2041년 이후 원전 발전량 비중 방향 - 2040년 원전 발전량 비중과 비교할 때 비슷한 수준 유지 50.5%, 늘려야 한다 29.5%, 줄여야 한다 20.1% 이다 ⑤ 2041년 이후 원전 발전량 비중 방향 - 안정적인 전력공급·에너지안보 37.9%, 재생에너지·저장장치 보급·기술 발전 32.0%, 전력수요 큰 폭 증가 가능성 27.6%, 원전안전·사고 위험 16.9%, 전력망 확충·계통 안정성 16.0% 등이다. 붙임 1 전력수급기본계획을 위한 원전 공론화 정책권고안. 2 전력수급기본계획을 위한 원전 공론화를 위한 시민참여단 설문지. 끝",
+      "source": "기후부 보도자료",
+      "sourceType": "official",
+      "section": "press",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=1000&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1916310",
+      "matchedKeywords": [
+        "원전",
+        "전력수급기본계획"
+      ],
+      "matchedFields": [
+        "title"
+      ],
+      "keywordScope": "related"
+    },
+    {
+      "id": "90154625b0407ea9",
+      "publishedAt": "2026-12-17",
+      "title": "발전사업세부허가기준, 전기요금산정기준, 전력량계허용오차 및 전력계통운영업무에 관한 고시 일부개정 알림",
+      "category": "제도",
+      "summary": "기후에너지환경부고시 제2026-332호 발전사업세부허가기준, 전기요금산정기준, 전력량계허용오차 및 전력계통운영업무에 관한 고시 일부를 다음과 같이 개정합니다. 2026년 12월 17일 기후에너지환경부장관 ※ 개정문은 첨부파일을 확인해주시기 바랍니다.",
+      "source": "기후부 공지·공고",
+      "sourceType": "official",
+      "section": "notice",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=200&maxIndexPages=10&searchKey=&searchValue=&menuId=10524&orgCd=&boardMasterId=39&boardId=1916560",
+      "matchedKeywords": [
+        "계통운영"
+      ],
+      "matchedFields": [
+        "title"
+      ],
+      "keywordScope": "related"
+    },
     {
       "id": "e6e96dadf3a7ea81",
       "publishedAt": "2026-12-16",
@@ -682,7 +755,28 @@
       "matchedFields": [
         "title"
       ],
-      "keywordScope": "related"
+      "keywordScope": "related",
+      "eventMatches": [
+        {
+          "id": "incident_shutdown",
+          "label": "화재·폭발·침수·가동중단",
+          "scope": "related",
+          "matchedTerms": [
+            "침수"
+          ],
+          "matchedFields": [
+            "title"
+          ]
+        }
+      ],
+      "eventIds": [
+        "incident_shutdown"
+      ],
+      "eventTypes": [
+        "화재·폭발·침수·가동중단"
+      ],
+      "eventPrimary": "화재·폭발·침수·가동중단",
+      "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
       "id": "4ba61b7f7127e308",
@@ -696,12 +790,48 @@
       "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=1000&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1916110",
       "matchedKeywords": [
         "석탄발전",
-        "탄소중립"
+        "탄소중립",
+        "석탄 발전"
       ],
       "matchedFields": [
         "title"
       ],
-      "keywordScope": "related"
+      "keywordScope": "related",
+      "eventMatches": [
+        {
+          "id": "coal_generation",
+          "label": "석탄발전",
+          "scope": "related",
+          "matchedTerms": [
+            "석탄발전",
+            "석탄 발전"
+          ],
+          "matchedFields": [
+            "title"
+          ]
+        },
+        {
+          "id": "carbon_neutral_plan",
+          "label": "탄소중립 선언·기본계획",
+          "scope": "related",
+          "matchedTerms": [
+            "탄소중립"
+          ],
+          "matchedFields": [
+            "title"
+          ]
+        }
+      ],
+      "eventIds": [
+        "coal_generation",
+        "carbon_neutral_plan"
+      ],
+      "eventTypes": [
+        "석탄발전",
+        "탄소중립 선언·기본계획"
+      ],
+      "eventPrimary": "석탄발전",
+      "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
       "id": "359f4c5ea41ade96",
@@ -1529,7 +1659,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "a7c23a39eb3a14fa",
+      "id": "7bc813042c306550",
       "publishedAt": "2026-12-02",
       "title": "2026년 12월 배출권 유상할당 입찰계획 공고",
       "category": "유상경매",
@@ -1537,7 +1667,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1912740",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1912740",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -1667,7 +1797,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "7ce2bfc35dcbc573",
+      "id": "af69e1a5e1f46cbd",
       "publishedAt": "2026-11-26",
       "title": "배출권거래제 한국형 시장안정화예비분(K-MSR) 공개설명회 개최 안내(수정)",
       "category": "시장안정",
@@ -1675,7 +1805,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1910310",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1910310",
       "matchedKeywords": [
         "시장안정화",
         "시장 안정화",
@@ -2481,7 +2611,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "20036b5442f7b124",
+      "id": "6ab5a13c6e96faaa",
       "publishedAt": "2026-11-04",
       "title": "2026년 11월 배출권 유상할당 입찰계획 공고",
       "category": "유상경매",
@@ -2489,7 +2619,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1904300",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1904300",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -3707,7 +3837,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "b02e84ffadc5f7f9",
+      "id": "e174a9a0095fa4b5",
       "publishedAt": "2026-10-06",
       "title": "2026년 10월 배출권 유상할당 입찰계획 공고",
       "category": "유상경매",
@@ -3715,7 +3845,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1896770",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1896770",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -5537,7 +5667,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "d33fc96396cb6c87",
+      "id": "72de1e51f4d234f6",
       "publishedAt": "2026-09-02",
       "title": "2026년 9월 배출권 유상할당 입찰계획 공고",
       "category": "유상경매",
@@ -5545,7 +5675,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1887850",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1887850",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -6552,7 +6682,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "56f944fbce63852f",
+      "id": "0b9002b32f30bdd5",
       "publishedAt": "2026-08-05",
       "title": "2026년 8월 배출권 유상할당 입찰계획 공고",
       "category": "유상경매",
@@ -6560,7 +6690,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1882160",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1882160",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -7805,7 +7935,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "f9193727736429e6",
+      "id": "11c1e93e6210d5a2",
       "publishedAt": "2026-07-01",
       "title": "2026년 7월 배출권 유상할당 입찰계획 공고",
       "category": "유상경매",
@@ -7813,7 +7943,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1874990",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1874990",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -8505,7 +8635,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "08f4f3a19f4809da",
+      "id": "2e0783bcaf745897",
       "publishedAt": "2026-06-12",
       "title": "2026년도 온실가스 배출권 유상할당 경매계획 변경공고",
       "category": "유상경매",
@@ -8513,7 +8643,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1870290",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1870290",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -9392,7 +9522,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "fc612405c097cbd5",
+      "id": "8376cd08edf10460",
       "publishedAt": "2026-06-02",
       "title": "2026년 6월 배출권 유상할당 입찰계획 공고",
       "category": "유상경매",
@@ -9400,7 +9530,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1867940",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1867940",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -10293,7 +10423,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "5e0cc26c991e6663",
+      "id": "efa5a1e042ce1d71",
       "publishedAt": "2026-05-06",
       "title": "2026년 5월 배출권 유상할당 입찰계획 공고",
       "category": "유상경매",
@@ -10301,7 +10431,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1862050",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1862050",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -12093,7 +12223,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "aecde435bc94c71a",
+      "id": "2c50c6739cda14dd",
       "publishedAt": "2026-04-01",
       "title": "2026년 4월 배출권 유상할당 경매 입찰 공고",
       "category": "유상경매",
@@ -12101,7 +12231,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1854410",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1854410",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -13577,7 +13707,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "848d65df4311e692",
+      "id": "f5b6acc067078436",
       "publishedAt": "2026-03-04",
       "title": "2026년 3월 배출권 유상할당 경매 입찰 공고",
       "category": "유상경매",
@@ -13585,7 +13715,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1847110",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1847110",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -14635,7 +14765,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "1804a45bc8c7c11e",
+      "id": "694630b0b6ad7158",
       "publishedAt": "2026-02-04",
       "title": "2026년 2월 배출권 유상할당 경매 입찰 공고",
       "category": "유상경매",
@@ -14643,7 +14773,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1839990",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1839990",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -15455,7 +15585,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "5b742a320674feef",
+      "id": "6fcc689e6811697f",
       "publishedAt": "2026-01-07",
       "title": "2026년 1월 배출권 유상할당 경매 입찰 공고",
       "category": "유상경매",
@@ -15463,7 +15593,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1833770",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1833770",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -15866,7 +15996,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "8cca28f701e28efa",
+      "id": "4814247a562c8770",
       "publishedAt": "2025-12-30",
       "title": "2026년도 온실가스 배출권 유상할당 경매계획",
       "category": "유상경매",
@@ -15874,7 +16004,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1832000",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1832000",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -17312,7 +17442,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "59f1e38c9eac7a4b",
+      "id": "3108785683fa24ad",
       "publishedAt": "2025-12-11",
       "title": "2025년 12월 배출권 유상할당 경매 추가 입찰 공고",
       "category": "유상경매",
@@ -17320,7 +17450,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1827900",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1827900",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -17981,7 +18111,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "864e8185ce45b0b9",
+      "id": "599098f8509ca5e1",
       "publishedAt": "2025-12-03",
       "title": "2025년 12월 배출권 유상할당 경매 입찰 공고",
       "category": "유상경매",
@@ -17989,7 +18119,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1825540",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1825540",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -19894,7 +20024,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "8071a74485fe6bbe",
+      "id": "779bae99c94829d5",
       "publishedAt": "2025-11-05",
       "title": "2025년도 온실가스 배출권 유상할당 경매계획 변경 재공고",
       "category": "유상경매",
@@ -19902,7 +20032,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1774090",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1774090",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -20034,7 +20164,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "54e06f3a6c349520",
+      "id": "33f786a992731aa3",
       "publishedAt": "2025-11-05",
       "title": "2025년 11월 배출권 유상할당 경매 입찰 공고",
       "category": "유상경매",
@@ -20042,7 +20172,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1774080",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1774080",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -22029,7 +22159,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "3f734146ca005abe",
+      "id": "60691124adb8a7a7",
       "publishedAt": "2025-09-03",
       "title": "2025년 9월 배출권 유상할당 입찰 공고",
       "category": "유상경매",
@@ -22037,7 +22167,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1762780",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1762780",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -22734,7 +22864,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "134d8c1f71ac9a59",
+      "id": "64fc92eea5122b1d",
       "publishedAt": "2025-08-07",
       "title": "2025년 8월 배출권 유상할당 입찰 공고",
       "category": "유상경매",
@@ -22742,7 +22872,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1758000",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1758000",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -23567,7 +23697,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "291949ea8411aa85",
+      "id": "efc7ea21df878792",
       "publishedAt": "2025-07-03",
       "title": "2025년도 온실가스 배출권 유상할당 경매계획 변경공고",
       "category": "유상경매",
@@ -23575,7 +23705,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1752110",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1752110",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -23918,7 +24048,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "6971a3d9c1e05ce2",
+      "id": "eeb6a3421d9bdacf",
       "publishedAt": "2025-07-03",
       "title": "2025년 7월 배출권 유상할당 입찰 공고",
       "category": "유상경매",
@@ -23926,7 +24056,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1752120",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1752120",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -24489,7 +24619,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "4eacbe99fc486252",
+      "id": "74156faab8db0e52",
       "publishedAt": "2025-06-04",
       "title": "2025년 6월 배출권 유상할당 입찰 공고",
       "category": "유상경매",
@@ -24497,7 +24627,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1746560",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1746560",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -25266,7 +25396,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "a683b141714c6d9d",
+      "id": "43eb459f5bdf4199",
       "publishedAt": "2025-05-08",
       "title": "2025년 5월 배출권 유상할당 입찰공고",
       "category": "유상경매",
@@ -25274,7 +25404,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1740920",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1740920",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -26471,7 +26601,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "85f0478dcee0de03",
+      "id": "c6967996514b1e52",
       "publishedAt": "2025-03-07",
       "title": "2025년 3월 배출권 유상할당 입찰 공고",
       "category": "유상경매",
@@ -26479,7 +26609,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1728550",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10524&orgCd=&boardMasterId=39&boardId=1728550",
       "matchedKeywords": [
         "추가할당",
         "추가 할당",
@@ -102127,8 +102257,8 @@
     }
   ],
   "collectionMode": "incremental",
-  "queryStartDate": "2026-10-18",
-  "queryEndDate": "2026-12-17",
+  "queryStartDate": "2026-10-19",
+  "queryEndDate": "2026-12-18",
   "climateKeywordExpansion": {
     "version": "2026-09-11-v1-38-topics",
     "sharedWith": "산업부 보도자료·공지사항",
@@ -102249,8 +102379,8 @@
       ]
     },
     "collectionMode": "incremental",
-    "queryStartDate": "2026-10-18",
-    "queryEndDate": "2026-12-17"
+    "queryStartDate": "2026-10-19",
+    "queryEndDate": "2026-12-18"
   },
   "policyEventTaxonomy": {
     "version": "2026-09-11-v1-user-38-events",
@@ -102263,8 +102393,8 @@
     "krxRule": "배출권시장 전용 공지 전체를 direct로 보존하고 세부 이벤트를 태깅"
   },
   "retentionAudit": {
-    "previousUnique": 1739,
-    "currentUnique": 1741,
+    "previousUnique": 1741,
+    "currentUnique": 1745,
     "missing": 0
   }
 }
