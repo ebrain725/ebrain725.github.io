@@ -1,17 +1,65 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-18T03:07:44+09:00",
+  "generatedAt": "2026-12-18T08:16:27+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3362,
+  "itemCount": 3364,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-17",
+  "latestPublishedAt": "2026-12-18",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "2c9cb8efe1d48824",
+      "publishedAt": "2026-12-18",
+      "title": "전력·열·연료전지 손익 '한눈에'…평택E&P, 경영시스템 다시 세웠다 [...",
+      "category": "제도",
+      "summary": "그는 \"이달 전력 매출과 열 매출, 각 매출의 원가, REC와 배출권 거래 현황을 보고 싶었다\"며 \"이제 경영에... 정부가 확정한 제4차 배출권 할당계획에 따라 발전 부문의 유상할당 비율은 2030년까지 50%로 단계적으로...",
+      "source": "it.chosun.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002600",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "it.chosun.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "20dfd0b75d16fbe8",
+      "publishedAt": "2026-12-18",
+      "title": "[양수세미나-토론] 기후부, 양수발전 예타 면제 검토…“전력 시장 개편...",
+      "category": "제도",
+      "summary": "전력 시장 개편 방향도 고려해야 한다는 이유에서다. 차기 사업자 선정은 기존 입찰 방식으로 진행하는 방향으로 실무적인 결론을 내렸다고 설명했다. 또한, 양수발전의 펌핑 과정에서 전력 사용에 따른 탄소 배출권 구매...",
+      "source": "ekn.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ekn.kr/web/view.php?key=20261217026464845",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "ekn.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "ec08db9779dcabe1",
       "publishedAt": "2026-12-17",
@@ -10507,7 +10555,7 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 8,
+      "duplicateCount": 9,
       "duplicateSources": [
         "newscammp.co.kr",
         "연합뉴스",
@@ -10516,7 +10564,8 @@
         "news1.kr",
         "etoday.co.kr",
         "매일경제 마켓",
-        "뉴스1"
+        "뉴스1",
+        "연합뉴스 한민족센터"
       ],
       "searchProviders": [
         "NAVER API HUB",
