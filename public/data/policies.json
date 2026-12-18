@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-18T22:22:09+09:00",
+  "lastSync": "2026-12-19T02:54:53+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -27,10 +27,10 @@
     "Google News RSS",
     "NAVER API HUB"
   ],
-  "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
+  "warning": "기후부 보도자료: 키워드별 공식검색과 기본 RSS 복구에 모두 실패했습니다: 배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 배출권거래제: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상할당: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상경매: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 탄소시장: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 시장안정화: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 상쇄배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기본 RSS 복구: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기후부 공지·공고: 키워드별 공식검색과 기본 RSS 복구에 모두 실패했습니다: 배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 배출권거래제: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상할당: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상경매: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 탄소시장: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 시장안정화: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 상쇄배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기본 RSS 복구: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden | 배출권시장 뉴스: news.google.com: HTTP Error 429: Too Many Requests",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-18T22:22:09+09:00",
+    "generatedAt": "2026-12-19T02:54:53+09:00",
     "basisLatestDate": "2026-12-15",
     "basisCount": 10,
     "source": "fallback",
@@ -1144,6 +1144,29 @@
   ],
   "items": [
     {
+      "id": "4821a9d00df30c8c",
+      "publishedAt": "2026-12-19",
+      "title": "英, 700년 역사 '귀족 상원' 폐지 추진 후폭풍…버킹엄궁 이례적 우려에...",
+      "category": "제도",
+      "summary": "영국과 EU는 지난달 식품 수출 검사 완화, 청년 이동 촉진, 탄소 시장 연계 협정을 체결한 바 있다. 다만 버넘 총리는 프랑스 등 유럽 내 극우 세력 부상을 거론하며 EU 재가입에는 유보적인 태도를 보였고, 재가입 시...",
+      "source": "fnnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.fnnews.com/news/202612190031550756",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "fnnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "해외"
+    },
+    {
       "id": "0f9f44c9a04ce4df",
       "publishedAt": "2026-12-18",
       "title": "포항시, 도시숲 7곳서 30년간 온실가스 2880톤 흡수…전국 최다 외부사업...",
@@ -1645,6 +1668,29 @@
       "duplicateCount": 1,
       "duplicateSources": [
         "dealsite.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "253a25ec6ef95b6e",
+      "publishedAt": "2026-12-18",
+      "title": "[재계투데이] 삼성 갤럭시 워치 '수면 무호흡' 유효성 입증 外",
+      "category": "제도",
+      "summary": "AI 기반 기후테크 기업을 키우고, 자발적 탄소시장 의 신뢰도를 높여 국가 탄소중립 달성과 녹색성장에 기여한다는 취지다. 환경성과 크레딧(EPC)은 탄소감축·제거 성과가 나오기 전에 기술의 가치를 미리 평가해...",
+      "source": "dealsitetv.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://news.dealsitetv.com/articles/180286",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "dealsitetv.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -319522,10 +319568,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-18T22:22:14+09:00",
-    "itemCount": 3398,
-    "archiveBefore": 3393,
-    "currentBefore": 3157,
+    "lastMergedAt": "2026-12-19T02:54:57+09:00",
+    "itemCount": 3400,
+    "archiveBefore": 3398,
+    "currentBefore": 3160,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
