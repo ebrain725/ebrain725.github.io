@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-19T02:54:57+09:00",
+  "generatedAt": "2026-12-19T08:19:09+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3400,
+  "itemCount": 3401,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-19",
   "sourceCommitsScanned": 0,
@@ -425,6 +425,30 @@
       ],
       "searchProviders": [
         "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "6818a5dc5d47794a",
+      "publishedAt": "2026-12-18",
+      "title": "글로벌 탄소배출권 시장, 품질관리 기준 높인다",
+      "category": "제도",
+      "summary": "글로벌 탄소배출권 시장, 품질관리 기준 높인다 넷제로뉴스",
+      "source": "넷제로뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1MkdNRUJfeTF6M1hBelJPMDJxU3k5dFh3cUFDVHF2cFNpZ0xJdW02dWxpX1FjMkxTemtsa3UtZWJCbE8yMVExOFFlc3EwYzByclF0UWMyUWlGVUxWdkFiR19nOVZ2X2gydUHSAW5BVV95cUxNc0xjZ1pjX291M3pydDhVdXBtWnJzVDJueF9OYVk5bTlIcl9Oam9iNDdkcnRZMXJOSkZRckJ5TVlGdlVyVnI4QmRNUzZWeFduN0RYcFd5eVg4RW9hY3BzSDJnY3Y1ZldtTjVpTUs2dw?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "넷제로뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
       ],
       "region": "국내"
     },
@@ -1030,12 +1054,14 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "글로벌이코노믹",
         "g-enews.com"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -7134,13 +7160,14 @@
         "view.asiae.co.kr",
         "해사신문",
         "gukjenews.com",
-        "국제뉴스"
+        "국제뉴스",
+        "쉬핑뉴스넷"
       ],
       "searchProviders": [
         "NAVER API HUB",
         "Google News RSS"
       ],
-      "duplicateCount": 5,
+      "duplicateCount": 6,
       "region": "국내"
     },
     {
