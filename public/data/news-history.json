@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-18T18:16:06+09:00",
+  "generatedAt": "2026-12-18T22:22:14+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3393,
+  "itemCount": 3398,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-18",
   "sourceCommitsScanned": 0,
@@ -33,13 +33,39 @@
         "gukjenews.com",
         "스트레이트뉴스",
         "wikitree.co.kr",
-        "newsis.com"
+        "newsis.com",
+        "betanews.net"
       ],
       "searchProviders": [
         "NAVER API HUB",
         "Google News RSS"
       ],
-      "duplicateCount": 5,
+      "duplicateCount": 6,
+      "region": "국내"
+    },
+    {
+      "id": "48f857dcbda69769",
+      "publishedAt": "2026-12-18",
+      "title": "포항시 도시숲 7곳 온실가스 30년간 2880톤 줄여… 탄소 중립 도시 박차",
+      "category": "상쇄·외부사업",
+      "summary": "도시숲 탄소 흡수원 공인 포항시가 ‘포항철길숲광장 조성사업 도시숲’의 온실가스 배출권거래제 외부사업... 이렇게 인정받은 감축량은 정해진 규정에 따라 시장 에 배출권으로 거래할 수 있어, 환경 보호는 물론...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2662900",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -88,6 +114,31 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "323e6c8e93f88f63",
+      "publishedAt": "2026-12-18",
+      "title": "철길숲 온실가스 배출권 승인..도시숲 7곳 연간 96톤 흡수",
+      "category": "제도",
+      "summary": "포항시는 최근 철길숲이 정부의 온실가스 배출권 거래제 외부 사업으로 승인받아 흡수량 2톤을 인정받는 등 포항의 7개 도시숲에서 연간 96톤, 30년간 2,880톤의 온실가스를 흡수할 것으로 예상된다고 밝혔습니다. 해당...",
+      "source": "phmbc.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=205982&mode=view",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "phmbc.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -613,6 +664,30 @@
       "region": "국내"
     },
     {
+      "id": "abdf3b7247cd2b18",
+      "publishedAt": "2026-12-18",
+      "title": "[경북 브리핑 모음(12월 18일)] 경북소방본부, 직원 290여 명 AI 교육…9...",
+      "category": "상쇄·외부사업",
+      "summary": "배출권 외부사업 승인…연간 96톤 흡수 철길숲광장 도시숲 추가 승인…연간 흡수량 2톤 인정 전국 지자체 중 도시숲 분야 최다 승인…30년간 2880톤 흡수 전망 포항시가 철길숲광장 조성사업 도시숲을 온실가스 배출권 거...",
+      "source": "dnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612180718348220889",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "dnews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "9024c008e54e88bc",
       "publishedAt": "2026-12-18",
       "title": "[N2 기술경영 정석케미칼] 정석케미칼, 베트남서 차열도료 넘어 그린바...",
@@ -787,12 +862,36 @@
         "industrynews.co.kr",
         "nocutnews.co.kr",
         "lcnews.co.kr",
-        "biztribune.co.kr"
+        "biztribune.co.kr",
+        "dealsitetv.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 64,
+      "duplicateCount": 65,
+      "region": "국내"
+    },
+    {
+      "id": "34371fb975769be3",
+      "publishedAt": "2026-12-18",
+      "title": "SK하이닉스, 환경·성장 두 토끼 잡는다",
+      "category": "제도",
+      "summary": "이번 협약은 온실가스 감축 기술을 가진 기후테크 기업을 초기 단계부터 키우고 자발적 탄소시장 의 신뢰도를 높이자는 취지다. 양측은 유망 기업의 기술 발굴과 성장 지원을 비롯해 환경성과 크레딧(EPC) 선구매 모델...",
+      "source": "00news.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.00news.co.kr/news/articleView.html?idxno=108970",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "00news.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -866,6 +965,31 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 50,
+      "region": "국내"
+    },
+    {
+      "id": "0c60c766e7e3aba4",
+      "publishedAt": "2026-12-18",
+      "title": "EU 탄소세 공제에 K-ETS 포함됐지만…한국 철강, 무상할당분은 실제 지불...",
+      "category": "제도",
+      "summary": "유럽연합(EU) 집행위원회가 11월 16일 관보에 게재해 19일 발효한 제3국 탄소비용 공제 이행규정(EU) 2026/2498에 따라 한국 배출권거래제( K-ETS )가 인정 대상에 올랐다. 다만 실제 지불한 순비용만 공제되는 구조여서...",
+      "source": "g-enews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.g-enews.com/view.php?ud=202612181901484182fbbec65dfb_1",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "K-ETS",
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "g-enews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
