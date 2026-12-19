@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-19T18:19:12+09:00",
+  "generatedAt": "2026-12-19T21:45:18+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3408,
+  "itemCount": 3409,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-19",
   "sourceCommitsScanned": 0,
@@ -160,6 +160,30 @@
         "NAVER API HUB"
       ],
       "region": "해외"
+    },
+    {
+      "id": "ea8e85383a5607d7",
+      "publishedAt": "2026-12-19",
+      "title": "[KHARN칸] 배출권거래제 외부사업 활성화 설명회 성료",
+      "category": "상쇄·외부사업",
+      "summary": "[KHARN칸] 배출권거래제 외부사업 활성화 설명회 성료 냉난방공조 신재생 녹색건축 전문저널",
+      "source": "냉난방공조 신재생 녹색건축 전문저널",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rM1RuQlZsSnhEZUxta2FsdVh3SktpZGRuZlpENjRyUV9Db3lvWkpaSnJwdGNLb2xQTDlVSy1hMUtRbjBaTzFTNlpva2F6Sm9PUFlFRllZVzg5eEpnT2c?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "냉난방공조 신재생 녹색건축 전문저널"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
     },
     {
       "id": "1a310c24d2432871",
@@ -8409,6 +8433,7 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "에너지데일리",
         "energydaily.co.kr",
         "newsdream.kr",
         "ccdn.co.kr",
@@ -8430,14 +8455,13 @@
         "greened.kr",
         "digitalbizon.com",
         "wikileaks-kr.org",
-        "에너지데일리",
         "m-i.kr",
         "pressian.com",
         "fnnews.com"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 25,
       "region": "국내"
@@ -15794,8 +15818,8 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
-        "연합뉴스",
         "매일경제 마켓",
+        "연합뉴스",
         "yna.co.kr"
       ],
       "searchProviders": [
