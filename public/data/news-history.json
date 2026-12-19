@@ -1,17 +1,42 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-20T02:21:59+09:00",
+  "generatedAt": "2026-12-20T08:16:10+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3410,
+  "itemCount": 3411,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-19",
+  "latestPublishedAt": "2026-12-20",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "cef63f823d91d121",
+      "publishedAt": "2026-12-20",
+      "title": "포스코·현대제철 탄소비용 내년 2.7배↑…'탄소와의 전쟁' 새 국면",
+      "category": "시장·가격",
+      "summary": "공짜 배출권 줄고 가격은 뛰고…내년 탄소 비용 2.7배 20일 업계에 따르면 올해부터 시작된 국내 온실가스 배출권거래제 제4차 계획기간(2026~2030년)의 배출 허용 총량은 3차 계획기간 최초 계획 대비 약 17% 줄었다....",
+      "source": "news1.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.news1.kr/industry/general-industry/6391900",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "news1.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "ce93b8f3966835d2",
       "publishedAt": "2026-12-19",
@@ -8433,9 +8458,9 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "에너지데일리",
         "energydaily.co.kr",
         "newsdream.kr",
-        "에너지데일리",
         "ccdn.co.kr",
         "ppss.kr",
         "sisaon.co.kr",
@@ -8460,8 +8485,8 @@
         "fnnews.com"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 25,
       "region": "국내"
@@ -15758,8 +15783,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "에너지경제신문",
         "기후에너지데이터뱅크",
+        "에너지경제신문",
         "ekn.kr"
       ],
       "searchProviders": [
