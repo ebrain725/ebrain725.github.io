@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-19T15:16:04+09:00",
+  "generatedAt": "2026-12-19T18:19:12+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3406,
+  "itemCount": 3408,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-19",
   "sourceCommitsScanned": 0,
@@ -36,6 +36,31 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "79b3701482405e32",
+      "publishedAt": "2026-12-19",
+      "title": "포항 도시숲, 향후 30년간 탄소 2,880톤 흡수 전망… 전국 최다 도시숲 ...",
+      "category": "상쇄·외부사업",
+      "summary": "포항시가 도시숲 7곳을 온실가스 배출권 거래제 외부사업으로 승인받아 연간 96톤의 온실가스 흡수량을... 포항시는 기후에너지환경부 배출량 인증위원회 심의를 거쳐 포항철길숲광장 조성사업 도시숲이 온실가스 배출권 ...",
+      "source": "polinews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751221",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "polinews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -135,6 +160,29 @@
         "NAVER API HUB"
       ],
       "region": "해외"
+    },
+    {
+      "id": "1a310c24d2432871",
+      "publishedAt": "2026-12-19",
+      "title": "SK하이닉스, 기후테크 산업 육성·용인 반도체 클러스터 환경관리 강화",
+      "category": "제도",
+      "summary": "인공지능(AI) 기반 기후테크 기업을 육성하고 자발적 탄소시장 의 신뢰도를 높이기 위한 것이다. 이번 협약은 최태원 SK그룹 회장이 제안해 온 환경성과 크레딧(EPC)을 정부와 기업이 공동으로 실행하는 사업이다. EPC는...",
+      "source": "webeconomy.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422181",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "webeconomy.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
     },
     {
       "id": "0f9f44c9a04ce4df",
