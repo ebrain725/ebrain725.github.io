@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-19T08:19:09+09:00",
+  "generatedAt": "2026-12-19T10:18:02+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3401,
+  "itemCount": 3403,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-19",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,30 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "ce93b8f3966835d2",
+      "publishedAt": "2026-12-19",
+      "title": "포항시 도시숲 7곳 탄소 배출권 외부사업 승인… 전국 지자체 최다 기록",
+      "category": "상쇄·외부사업",
+      "summary": "기록, 탄소 중립 선도도시로서의 위상을 한층 굳혔다. 포항시는 기후에너지환경부 배출량 인증위원회 심의를... 인증받은 감축·흡수 실적은 관련 기준과 절차에 따라 시장 에서 배출권으로 거래할 수 있어 환경적 가치뿐만...",
+      "source": "getnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891296",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "getnews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "4821a9d00df30c8c",
       "publishedAt": "2026-12-19",
@@ -2943,6 +2967,31 @@
       "duplicateSources": [
         "energydaily.co.kr",
         "discoverynews.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "11975c5fdc3480ea",
+      "publishedAt": "2026-12-16",
+      "title": "남동발전, CEO 직속 기구 '하반기 KOEN 기후위기대응위원회' 성료",
+      "category": "제도",
+      "summary": "참석자들은 배출권 거래제 대응, 재생에너지 확대, 저탄소에너지 전환 등 핵심 과제의 추진 방향과 세부... 남동발전은 그동안 '2050 탄소중립 로드맵'을 수립·이행하고 배출권 거래제를 적극 활용하는 등 탄소중립 달성을...",
+      "source": "e-platform.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.e-platform.net/news/articleView.html?idxno=107976",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "viva100.com",
+        "e-platform.net"
       ],
       "searchProviders": [
         "NAVER API HUB"
