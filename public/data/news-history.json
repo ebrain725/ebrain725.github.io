@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-19T13:15:37+09:00",
+  "generatedAt": "2026-12-19T15:16:04+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3403,
+  "itemCount": 3406,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-19",
   "sourceCommitsScanned": 0,
@@ -36,6 +36,81 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "d85120daefaee936",
+      "publishedAt": "2026-12-19",
+      "title": "포항 도시숲 7곳 탄소배출권 승인…연 96t 온실가스 흡수",
+      "category": "제도",
+      "summary": "포항시가 도심 녹지공간을 활용해 전국 지방자치단체 가운데 가장 많은 도시숲 분야 온실가스 배출권 거래제... 포항시 관계자는 “이번 추가 승인은 도시숲 조성이 탄소 흡수원으로서 실질적인 가치를 인정받았다는 데...",
+      "source": "kbmaeil.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.kbmaeil.com/article/20261219500116",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "경북매일",
+        "kbmaeil.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "c8581877cb7aba8c",
+      "publishedAt": "2026-12-19",
+      "title": "조선 레버리지 ETF 8.26%↑…천연가스 인버스 ETN 11.98%↑",
+      "category": "제도",
+      "summary": "◇유럽 탄소 배출권 ETF 4% 안팎 상승 탄소 배출권 관련 ETF도 높은 상승률을 기록했다. 11위 SOL 유럽탄소 배출권 선물S&P(H)는 4.13%, 15위 KODEX 유럽탄소 배출권 선물ICE(H)는 3.84% 상승했다. 19위 RISE...",
+      "source": "kjdaily.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.kjdaily.com/article.php?aid=1797654930695830276",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "kjdaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "ec888b2b4bfcf44c",
+      "publishedAt": "2026-12-19",
+      "title": "기후재단-서부발전-로우카본, ' 탄소 순환 숲' 조성한다",
+      "category": "제도",
+      "summary": "협약에 따라 서부발전은 사업 추진을 위한 기부금을 출연하고 카본트리 설치 장소를 발굴·확대하며, 로우카본은 카본트리의 제작·설치·운영을 맡고, 감축 실적을 자발적 탄소시장 에 등록해 얻는 수익을 기후재단에...",
+      "source": "e2news.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.e2news.com/news/articleView.html?idxno=337295",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "e2news.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -15671,8 +15746,8 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
-        "매일경제 마켓",
         "연합뉴스",
+        "매일경제 마켓",
         "yna.co.kr"
       ],
       "searchProviders": [
