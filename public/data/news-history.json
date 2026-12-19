@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-19T10:18:02+09:00",
+  "generatedAt": "2026-12-19T13:15:37+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 3403,
@@ -28,12 +28,14 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "CBN뉴스",
         "getnews.co.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -15669,8 +15671,8 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
-        "연합뉴스",
         "매일경제 마켓",
+        "연합뉴스",
         "yna.co.kr"
       ],
       "searchProviders": [
