@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-20T18:15:54+09:00",
+  "generatedAt": "2026-12-20T21:52:32+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3424,
+  "itemCount": 3428,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-20",
   "sourceCommitsScanned": 0,
@@ -252,6 +252,32 @@
       "region": "국내"
     },
     {
+      "id": "4a6769ad81e6907f",
+      "publishedAt": "2026-12-20",
+      "title": "녹색채권 이자지원 4배로 확대…산업 탈탄소에 민간자본 끌어들인다",
+      "category": "시장·가격",
+      "summary": "탄소 배출권 거래제(K-ETS)다. 탄소가격이 상승하면 기업의 배출비용이 늘어나지만 감축설비에 투자하는 기업의 경제적 편익도 커질 수 있다. 연간 10만t의 온실가스 를 감축하는 설비를 도입할 경우 탄소가격이 t당...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17821",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권",
+        "K-ETS"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "77572c2aa08b29c0",
       "publishedAt": "2026-12-20",
       "title": "기후장관 \"기후변화 극심…한중일 환경협력계획 성과 1년 앞당기자\"[TEM...",
@@ -298,6 +324,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "5450f0d92d9ea756",
+      "publishedAt": "2026-12-20",
+      "title": "SK하이닉스·기획예산처, 탄소 제거 산업 육성 맞손",
+      "category": "제도",
+      "summary": "이번 협약은 인공지능(AI) 기반 기후테크 기업을 육성하고 자발적 탄소시장 의 신뢰도를 높여 국가 탄소중립 달성과 녹색성장에 기여하기 위해 마련됐다. 특히 최태원 SK그룹 회장이 제안해 온 환경성과 크레딧(EPC)을...",
+      "source": "ccdailynews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457605",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 2,
+      "duplicateSources": [
+        "ccdailynews.com",
+        "inews365.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -348,6 +398,29 @@
       "region": "해외"
     },
     {
+      "id": "ee2961f95695ef72",
+      "publishedAt": "2026-12-20",
+      "title": "2조4천억 투입 현대차 中 창저우공장, 매각가 1500억에도 매수자 못 찾아",
+      "category": "제도",
+      "summary": "중국 경제매체 제몐신문에 따르면 베이징현대는 이미 2024년 1~3월 창저우공장의 프레스 생산라인 일부와 엔진공장 설비를 매각 대상으로 내놨으며, 올해 들어서는 주요 오염물질 배출권 도 두 차례에 걸쳐 양도했다....",
+      "source": "autodaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603153",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "autodaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "ce93b8f3966835d2",
       "publishedAt": "2026-12-19",
       "title": "포항시 도시숲 7곳 탄소 배출권 외부사업 승인… 전국 지자체 최다 기록",
@@ -360,7 +433,9 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "탄소배출권"
+        "탄소배출권",
+        "배출권거래제",
+        "온실가스 배출권"
       ],
       "duplicateSources": [
         "CBN뉴스",
@@ -1939,10 +2014,10 @@
       "duplicateSources": [
         "pinpointnews.co.kr",
         "srtimes.kr",
-        "weekly.hankooki.com",
         "insightkorea.co.kr",
         "ajunews.com",
         "press9.kr",
+        "weekly.hankooki.com",
         "etnews.com",
         "the-biz.co.kr",
         "businesspost.co.kr",
@@ -4849,11 +4924,11 @@
       ],
       "duplicateSources": [
         "dailian.co.kr",
-        "ekn.kr",
         "ziksir.com",
         "viva100.com",
         "worktoday.co.kr",
         "edaily.co.kr",
+        "ekn.kr",
         "etoday.co.kr",
         "g-enews.com",
         "e-platform.net",
@@ -14554,6 +14629,30 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "20df1b92f6572e32",
+      "publishedAt": "2026-12-04",
+      "title": "CCUS·CDR 배출권거래제와 연계…탄소 감축·제거 시장 확대 ‘마중물’ 될까",
+      "category": "제도",
+      "summary": "CCUS·CDR 배출권거래제와 연계…탄소 감축·제거 시장 확대 ‘마중물’ 될까 전기신문",
+      "source": "전기신문",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VcGJOdkJFSnE5YWJmeFhsMVFrelJITGdnWUd6N0E1Y0tIMTdVbGZzN3ZncnVsMzBobnYtM3dub0J1Snk1a3dlOE1JTzVEUHEyM0lyUk5YZnZVV3VjamgxeVU2TTkxM1JtQWxSetIBcEFVX3lxTE8yNEtIcXVyc0wtdWJ3T3E1czRkLVFCUEhTTm5vekVXV3VhWE04bXRodXNtemFKOHBvRFBoakpiSndGU0ItdFFuN2drOHRxZkdlUW53c1IyWnJCcmhBMGoybHVTZ1kxVS1EYU5lNFdGeWY?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "전기신문"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
     },
     {
       "id": "3ffd1aa6e46420bb",
