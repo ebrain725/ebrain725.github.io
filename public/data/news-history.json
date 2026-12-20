@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-21T02:32:01+09:00",
+  "generatedAt": "2026-12-21T08:15:52+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3430,
+  "itemCount": 3433,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-21",
   "sourceCommitsScanned": 0,
@@ -36,6 +36,79 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "70eaebc870e8bc07",
+      "publishedAt": "2026-12-21",
+      "title": "[기획] 이투뉴스 선정 2026년 10대 뉴스",
+      "category": "제도",
+      "summary": "국가 온실가스 감축목표(NDC) 확정, 5차 국가환경종합계획 수정 의결 등 최상위 법정계획에 탈탄소를... 국내 역시 올해 1월 배출권 거래제 4차 계획기간에 들어가 배출허용총량을 22% 줄이면서, 수출기업의 공급망 탄소...",
+      "source": "e2news.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.e2news.com/news/articleView.html?idxno=337289",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "e2news.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "04de579da6dbadad",
+      "publishedAt": "2026-12-21",
+      "title": "[Who Is ?] 장선익 동국제강 경영부문장 사장",
+      "category": "시장·가격",
+      "summary": "H형강은 단면이 H자 모양인 건축용 강재로 국내 시장 은 현대제철과 동국제강이 주도하고 있다.... 실무를 익히고 있는 임원으로서 역할을 성실히 수행하겠다.\" \"시황 하락세와 더불어 탄소 배출권 이슈로 인해 원료...",
+      "source": "businesspost.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454889",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "businesspost.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "3f44847269d4bbd3",
+      "publishedAt": "2026-12-21",
+      "title": "EU, 탄소 배출권 수익 27억 2000만 유로 10개국 청정에너지 36개 사업에 투...",
+      "category": "제도",
+      "summary": "유럽연합(EU) 집행위원회와 유럽투자은행(EIB)이 탄소 배출권 거래제 (ETS) 수익금을 재원으로 하는 현대화 기금 27억 2000만 유로(약 3조 9017억원)를 10개 회원국의 청정에너지 사업 36건에 배분한다. 미국 에너지...",
+      "source": "g-enews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.g-enews.com/view.php?ud=2026122107343795952bd56fbc3c_1",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "g-enews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "5f16ef06609158bc",
@@ -165,13 +238,14 @@
         "세명일보",
         "kmib.co.kr",
         "dtnews24.com",
-        "kyongbuk.co.kr"
+        "kyongbuk.co.kr",
+        "웹플러스뉴스"
       ],
       "searchProviders": [
         "NAVER API HUB",
         "Google News RSS"
       ],
-      "duplicateCount": 6,
+      "duplicateCount": 7,
       "region": "국내"
     },
     {
@@ -4216,7 +4290,8 @@
       "matchedKeywords": [
         "배출권",
         "배출권거래제",
-        "탄소배출권"
+        "탄소배출권",
+        "유상할당"
       ],
       "duplicateSources": [
         "s-journal.co.kr"
@@ -16271,8 +16346,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "에너지경제신문",
         "기후에너지데이터뱅크",
+        "에너지경제신문",
         "ekn.kr"
       ],
       "searchProviders": [
