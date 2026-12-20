@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-20T08:16:10+09:00",
+  "generatedAt": "2026-12-20T10:17:04+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3411,
+  "itemCount": 3413,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-20",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,31 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "ecb55224ab5dd6f3",
+      "publishedAt": "2026-12-20",
+      "title": "포항 도시숲 7곳, 연간 온실가스 96t 흡수 인정",
+      "category": "상쇄·외부사업",
+      "summary": "온실가스 배출권 거래제 외부사업 승인을 받아 연간 96t의 온실가스 흡수량을 인정받았다. 포항시는 포항철길숲광장 조성사업으로 만든 도시숲이 기후에너지환경부 배출량 인증위원회 심의를 거쳐 온실가스 배출권 거래제...",
+      "source": "dtnews24.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.dtnews24.com/news/articleView.html?idxno=818748",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "dtnews24.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "cef63f823d91d121",
       "publishedAt": "2026-12-20",
@@ -30,6 +55,31 @@
       ],
       "duplicateSources": [
         "news1.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "624c0a8f49f0af76",
+      "publishedAt": "2026-12-20",
+      "title": "[남성현의 산림르네상스(47)] K-GX와 국가환경종합계획 시대, 대한민국 ...",
+      "category": "제도",
+      "summary": "국가 온실가스 배출량을 2018년 대비 69~80% 감축하겠다는 도전적 목표를 제시했다. 아울러 채굴에 의존하지... 나아가 K-GX가 예고한 1,000조 원 규모의 기후금융과 고도화된 배출권 거래제(K-ETS)에 산림 탄소흡수원 사업이...",
+      "source": "lecturernews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.lecturernews.com/news/articleView.html?idxno=215709",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "K-ETS"
+      ],
+      "duplicateSources": [
+        "lecturernews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -920,7 +970,8 @@
       "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526680",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "ilyoseoul.co.kr"
@@ -15783,8 +15834,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "기후에너지데이터뱅크",
         "에너지경제신문",
+        "기후에너지데이터뱅크",
         "ekn.kr"
       ],
       "searchProviders": [

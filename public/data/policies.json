@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-20T08:16:06+09:00",
+  "lastSync": "2026-12-20T10:17:01+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-20T08:16:06+09:00",
+    "generatedAt": "2026-12-20T10:17:01+09:00",
     "basisLatestDate": "2026-12-15",
     "basisCount": 10,
     "source": "fallback",
@@ -1144,6 +1144,31 @@
   ],
   "items": [
     {
+      "id": "ecb55224ab5dd6f3",
+      "publishedAt": "2026-12-20",
+      "title": "포항 도시숲 7곳, 연간 온실가스 96t 흡수 인정",
+      "category": "상쇄·외부사업",
+      "summary": "온실가스 배출권 거래제 외부사업 승인을 받아 연간 96t의 온실가스 흡수량을 인정받았다. 포항시는 포항철길숲광장 조성사업으로 만든 도시숲이 기후에너지환경부 배출량 인증위원회 심의를 거쳐 온실가스 배출권 거래제...",
+      "source": "dtnews24.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.dtnews24.com/news/articleView.html?idxno=818748",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "dtnews24.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "cef63f823d91d121",
       "publishedAt": "2026-12-20",
       "title": "포스코·현대제철 탄소비용 내년 2.7배↑…'탄소와의 전쟁' 새 국면",
@@ -1161,6 +1186,31 @@
       ],
       "duplicateSources": [
         "news1.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "624c0a8f49f0af76",
+      "publishedAt": "2026-12-20",
+      "title": "[남성현의 산림르네상스(47)] K-GX와 국가환경종합계획 시대, 대한민국 ...",
+      "category": "제도",
+      "summary": "국가 온실가스 배출량을 2018년 대비 69~80% 감축하겠다는 도전적 목표를 제시했다. 아울러 채굴에 의존하지... 나아가 K-GX가 예고한 1,000조 원 규모의 기후금융과 고도화된 배출권 거래제(K-ETS)에 산림 탄소흡수원 사업이...",
+      "source": "lecturernews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.lecturernews.com/news/articleView.html?idxno=215709",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "K-ETS"
+      ],
+      "duplicateSources": [
+        "lecturernews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -2051,7 +2101,8 @@
       "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526680",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "ilyoseoul.co.kr"
@@ -17881,8 +17932,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "기후에너지데이터뱅크",
         "에너지경제신문",
+        "기후에너지데이터뱅크",
         "ekn.kr"
       ],
       "searchProviders": [
@@ -319841,10 +319892,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-20T08:16:10+09:00",
-    "itemCount": 3411,
-    "archiveBefore": 3410,
-    "currentBefore": 3170,
+    "lastMergedAt": "2026-12-20T10:17:04+09:00",
+    "itemCount": 3413,
+    "archiveBefore": 3411,
+    "currentBefore": 3172,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
