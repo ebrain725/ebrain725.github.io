@@ -1,17 +1,42 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-20T21:52:32+09:00",
+  "generatedAt": "2026-12-21T02:32:01+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3428,
+  "itemCount": 3430,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-20",
+  "latestPublishedAt": "2026-12-21",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "3691142683038230",
+      "publishedAt": "2026-12-21",
+      "title": "철강도시 포항, ‘도시숲’으로 연간 탄소 96t 흡수",
+      "category": "상쇄·외부사업",
+      "summary": "경북 포항시가 도시숲 7곳에 대한 온실가스 배출권 거래제 외부사업 승인을 받아 연간 96t 규모의 탄소 흡수 기반을 확보했다. 포항시는 기후에너지환경부 배출량 인증위원회 심의를 거쳐 ‘포항철길숲광장 도시숲’을...",
+      "source": "kmib.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.kmib.co.kr/article/20261220501217",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "kmib.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "5f16ef06609158bc",
       "publishedAt": "2026-12-20",
@@ -136,8 +161,8 @@
       ],
       "duplicateSources": [
         "kbsm.net",
-        "세명일보",
         "dkilbo.com",
+        "세명일보",
         "kmib.co.kr",
         "dtnews24.com",
         "kyongbuk.co.kr"
@@ -518,6 +543,30 @@
       ],
       "duplicateSources": [
         "kjdaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "544f216ca87b0e5f",
+      "publishedAt": "2026-12-19",
+      "title": "이찬일의 글로벌 경제 브리프 241-1",
+      "category": "시장·가격",
+      "summary": "EU, 철강·화학·시멘트 탄소비용 부담 완화 추진 EU가 철강, 화학, 시멘트 업종 등에 무상으로 지급하는 탄소 배출권 의 축소속도를 늦추기로 했다. 높은 에너지 가격과 인건비에 시달리는 기업들이 생산시설을...",
+      "source": "woodkorea.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93284",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "woodkorea.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -2909,7 +2958,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "탄소배출권"
+        "탄소배출권",
+        "상쇄배출권"
       ],
       "duplicateSources": [
         "mt.co.kr",
@@ -16221,8 +16271,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "기후에너지데이터뱅크",
         "에너지경제신문",
+        "기후에너지데이터뱅크",
         "ekn.kr"
       ],
       "searchProviders": [
