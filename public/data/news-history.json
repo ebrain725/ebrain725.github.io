@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-20T13:18:59+09:00",
+  "generatedAt": "2026-12-20T15:15:22+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3416,
+  "itemCount": 3420,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-20",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,31 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "5f16ef06609158bc",
+      "publishedAt": "2026-12-20",
+      "title": "포항철길숲, 온실가스 배출권 거래 승인…“연 2톤 흡수”",
+      "category": "상쇄·외부사업",
+      "summary": "시는 포항철길숲 조성사업 도시숲이 온실가스 배출권 거래제 외부사업으로 추가 승인받으며 연간 온실가스... 온실가스 배출권 거래가 이뤄지게 된다. 연간 온실가스 흡수량은 총 96t으로, 30년간 약 2880t의 온실가스를...",
+      "source": "seoul.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.seoul.co.kr/news/society/2026/12/20/20261220500063?wlog_tag3=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "seoul.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "b8b46e65ce32ef0b",
       "publishedAt": "2026-12-20",
@@ -90,6 +115,34 @@
       "region": "국내"
     },
     {
+      "id": "cec590fb9eba323b",
+      "publishedAt": "2026-12-20",
+      "title": "포항 도시숲 7곳 탄소 배출권 승인…전국 지자체 최다",
+      "category": "상쇄·외부사업",
+      "summary": "경북 포항시가 전국 지자체 가운데 도시숲 분야 온실가스 배출권 거래제 외부사업 최다 승인 기록을 세웠다.... 온실가스 배출권 거래제 외부사업은 거래제 비대상 사업자가 자발적으로 감축 사업을 추진해 정부 인증을...",
+      "source": "imaeil.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.imaeil.com/page/view/2026122011233873473",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "매일신문",
+        "imaeil.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
       "id": "cef63f823d91d121",
       "publishedAt": "2026-12-20",
       "title": "포스코·현대제철 탄소비용 내년 2.7배↑…'탄소와의 전쟁' 새 국면",
@@ -139,6 +192,30 @@
       "region": "국내"
     },
     {
+      "id": "77572c2aa08b29c0",
+      "publishedAt": "2026-12-20",
+      "title": "기후장관 \"기후변화 극심…한중일 환경협력계획 성과 1년 앞당기자\"[TEM...",
+      "category": "제도",
+      "summary": "이어 \"2035~2045년까지 5년 단위 중장기 온실가스 감축 목표를 법률에 명시해 2050년 탄소중립을 향해 흔들림 없이 나아갈 것\"이라며 \"목표 실현을 위한 핵심 수단 중 하나가 배출권 거래제로, 현재 국가 온실가스 배출량 74...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2663066",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "624c0a8f49f0af76",
       "publishedAt": "2026-12-20",
       "title": "[남성현의 산림르네상스(47)] K-GX와 국가환경종합계획 시대, 대한민국 ...",
@@ -161,6 +238,29 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "a9f51020f1a651f1",
+      "publishedAt": "2026-12-20",
+      "title": "SK하이닉스-기획예산처 ' 탄소 제거 산업 육성' 업무협약 체결",
+      "category": "제도",
+      "summary": "이번 협약은 AI 기반 기후테크 기업을 키우고, 자발적 탄소시장 의 신뢰도를 높여 국가 탄소중립 달성과 녹색성장에 기여한다는 취지다. 이 시장에서 거래되는 '탄소크레딧'은 온실가스를 줄이거나 없앤 성과를 검증해...",
+      "source": "inews365.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.inews365.com/news/article.html?no=948616",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "inews365.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -3905,7 +4005,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "배출권거래제"
+        "배출권거래제",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "s-journal.co.kr"
@@ -8585,9 +8686,9 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "에너지데일리",
         "energydaily.co.kr",
         "newsdream.kr",
-        "에너지데일리",
         "ccdn.co.kr",
         "ppss.kr",
         "sisaon.co.kr",
@@ -8612,8 +8713,8 @@
         "fnnews.com"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 25,
       "region": "국내"
@@ -15910,8 +16011,8 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "에너지경제신문",
         "기후에너지데이터뱅크",
+        "에너지경제신문",
         "ekn.kr"
       ],
       "searchProviders": [
