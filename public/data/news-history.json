@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-20T15:15:22+09:00",
+  "generatedAt": "2026-12-20T18:15:54+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3420,
+  "itemCount": 3424,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-20",
   "sourceCommitsScanned": 0,
@@ -29,12 +29,14 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "서울신문",
         "seoul.co.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -63,6 +65,59 @@
       "region": "국내"
     },
     {
+      "id": "f3d0045ba88b9c87",
+      "publishedAt": "2026-12-20",
+      "title": "포항 도시숲, 탄소흡수원 넘어 수익 창출 자원으로",
+      "category": "상쇄·외부사업",
+      "summary": "포항시가 도시숲을 온실가스 감축과 배출권 거래를 통한 수익 창출 자원으로 활용한다. 정부로부터 온실가스 배출권 거래제 외부사업 승인을 받은 도시숲은 7곳으로 연간 96t의 온실가스를 흡수할 전망이다. 20일 포항시에...",
+      "source": "hidomin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734612",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "hidomin.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "c8bb02618c2eb579",
+      "publishedAt": "2026-12-20",
+      "title": "포항 도시숲, 탄소배출권 '전국 최다' 승인…연 96t 흡수",
+      "category": "상쇄·외부사업",
+      "summary": "경북 포항시가 포항철길숲광장 조성사업 도시숲이 온실가스 배출권 거래제 외부사업으로 추가 승인을... 포항시 관계자는 \"이번 추가 승인은 도시숲 조성이 탄소 흡수원으로서 실질적인 가치를 인정받았다는 데 의미가...",
+      "source": "newspim.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspim.com/news/view/20261220000041",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "뉴스핌",
+        "newspim.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
       "id": "4ce6d4c760638f21",
       "publishedAt": "2026-12-20",
       "title": "포항 도시숲 7곳, 탄소 배출권 외부사업 승인…연간 96t 흡수",
@@ -80,13 +135,18 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
+        "kbsm.net",
+        "세명일보",
+        "dkilbo.com",
         "kmib.co.kr",
-        "dtnews24.com"
+        "dtnews24.com",
+        "kyongbuk.co.kr"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 6,
       "region": "국내"
     },
     {
@@ -262,6 +322,30 @@
         "NAVER API HUB"
       ],
       "region": "국내"
+    },
+    {
+      "id": "91e113f1cfcf437a",
+      "publishedAt": "2026-12-20",
+      "title": "EU, 인도 산업 탈탄소화에 5억 유로 지원…FTA 결합한 '기후통상' 본격화",
+      "category": "제도",
+      "summary": "EU는 그동안 배출권 거래제(ETS)와 CBAM을 통해 탄소배출에 비용을 부과하고 역내외 기업의 탄소비용 격차를... 지금까지 국내 산업계의 관심은 한국 배출권 거래제에서 기업이 부담한 탄소비용을 EU의 CBAM 인증서...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17838",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "ce93b8f3966835d2",
@@ -3217,7 +3301,8 @@
       "url": "https://www.tokenpost.kr/news/general/456025",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "유상할당"
       ],
       "duplicateSources": [
         "tokenpost.kr"
@@ -4654,7 +4739,8 @@
       "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448643",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "배출권거래제"
       ],
       "duplicateSources": [
         "viva100.com",
@@ -4762,8 +4848,8 @@
         "배출권"
       ],
       "duplicateSources": [
-        "ekn.kr",
         "dailian.co.kr",
+        "ekn.kr",
         "ziksir.com",
         "viva100.com",
         "worktoday.co.kr",
@@ -4829,6 +4915,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "61127a962ece904b",
+      "publishedAt": "2026-12-15",
+      "title": "기업들, 해외 탄소감축 실적 인정 절차 간소화·저탄소 철강 공공구매 ...",
+      "category": "제도",
+      "summary": "김정일 대한상의 상근부회장(오른쪽 여섯번째)과 이호현 기후부 제2차관(오른쪽 일곱번째)이 참석자들과 기념촬영을 하고 있다.(사진=대한상의) 배출권거래제 를 비롯한 기후·에너지 정책 전반에 대해서도 현장의 의견을...",
+      "source": "worktoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93823",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "worktoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -5352,7 +5462,8 @@
       "matchedKeywords": [
         "배출권",
         "배출권거래제",
-        "탄소배출권"
+        "탄소배출권",
+        "유상할당"
       ],
       "duplicateSources": [
         "데일리환경",
