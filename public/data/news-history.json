@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-22T06:21:10+09:00",
+  "generatedAt": "2026-12-22T08:19:19+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3472,
+  "itemCount": 3475,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-22",
   "sourceCommitsScanned": 0,
@@ -30,6 +30,75 @@
       ],
       "duplicateSources": [
         "donga.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "8e948e7064e20d1f",
+      "publishedAt": "2026-12-22",
+      "title": "[우분투칼럼］안탈리아의 실패…아디스아바바가 던지는 질문",
+      "category": "제도",
+      "summary": "한국이 주도하는 글로벌 고신뢰 탄소시장 (GVCM)에는 지난달 14일 한국을 포함한 9개국이 공동 참여 의향서에 서명했다. 그중 모로코·부르키나파소·우간다·코트디부아르 4개국이 아프리카 국가다. GVCM은 여러 나라가...",
+      "source": "yna.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.yna.co.kr/view/AKR20261215112700898?input=1195m",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "yna.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "c4f8df418025ba43",
+      "publishedAt": "2026-12-22",
+      "title": "[AI for Good | 해양공학] 바다의 생명을 품는 스마트 해조류 양식과 해...",
+      "category": "제도",
+      "summary": "블루카본을 국가 탄소중립 정책이나 탄소시장 과 연계하려면 탄소제거 효과를 과학적으로 측정, 보고, 검증하는 MRV(Measurement, Reporting and Verification) 체계가 필수적이다. AI는 이 과정의 효율을 높여 주지만, 생물의 탄소...",
+      "source": "ntoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131766",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "ntoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "add8d49c4537b2e8",
+      "publishedAt": "2026-12-22",
+      "title": "[2027 전망]⑧ 관세 벽 넘은 K철강…美 쿼터·EU 탄소비용 시험대",
+      "category": "시장·가격",
+      "summary": "인증서 가격은 EU 배출권 가격에 연동된다. 올해 1·2분기 이산화탄소 1톤당 75유로대였던 가격은 3분기 82.32유로로 올랐다. 현행 제도상 EU가 역내 철강사에 주는 배출권 무상할당은 2034년까지 단계적으로 사라지는...",
+      "source": "ceoscoredaily.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ceoscoredaily.com/page/view/2026121714370397746",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "ceoscoredaily.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
