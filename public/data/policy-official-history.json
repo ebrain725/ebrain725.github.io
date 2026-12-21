@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "requestedStartDate": "2015-01-01",
   "startedAt": "2026-09-09T19:46:11+09:00",
-  "generatedAt": "2026-12-21T02:53:35+09:00",
+  "generatedAt": "2026-12-22T06:46:57+09:00",
   "scope": {
     "ministry": "기후부 보도자료·공지사항: 핵심 키워드는 제목·본문, 확대 키워드는 제목으로 판정; 이전 이력 보존",
     "krx": "한국거래소 배출권시장 공지사항 일반 게시물 전체",
@@ -126,7 +126,7 @@
     {
       "source": "기후부 보도자료",
       "section": "press",
-      "requestedStartDate": "2026-10-22",
+      "requestedStartDate": "2026-10-23",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -250,10 +250,10 @@
       "itemCount": 38,
       "directCount": 14,
       "relatedCount": 24,
-      "earliest": "2026-10-22",
-      "latest": "2026-12-17",
-      "oldestSeen": "2026-02-01",
-      "newestSeen": "2026-12-20",
+      "earliest": "2026-10-23",
+      "latest": "2026-12-21",
+      "oldestSeen": "2026-02-02",
+      "newestSeen": "2026-12-22",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
       "complete": true,
@@ -312,7 +312,7 @@
         "SMP": 0,
         "계통한계가격": 0,
         "원자력발전": 0,
-        "원전": 8,
+        "원전": 7,
         "재생에너지": 4,
         "신재생에너지": 0,
         "RPS": 0,
@@ -358,7 +358,7 @@
         "명세서": 0,
         "탄소국경조정": 2,
         "CBAM": 1,
-        "탄소중립": 4,
+        "탄소중립": 5,
         "탄소중립 기본계획": 0,
         "넷제로": 0,
         "확정 지연": 0,
@@ -372,7 +372,7 @@
     {
       "source": "기후부 공지·공고",
       "section": "notice",
-      "requestedStartDate": "2026-10-22",
+      "requestedStartDate": "2026-10-23",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -498,8 +498,8 @@
       "relatedCount": 7,
       "earliest": "2026-10-27",
       "latest": "2026-12-17",
-      "oldestSeen": "2026-08-18",
-      "newestSeen": "2026-12-18",
+      "oldestSeen": "2026-08-20",
+      "newestSeen": "2026-12-21",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
       "complete": true,
@@ -635,11 +635,11 @@
   ],
   "warnings": [],
   "coverage": {
-    "itemCount": 1745,
+    "itemCount": 1746,
     "counts": {
       "krx_notice": 316,
       "notice": 449,
-      "press": 980
+      "press": 981
     },
     "earliest": {
       "krx_notice": "2015-01-07",
@@ -649,14 +649,14 @@
     "latest": {
       "krx_notice": "2026-10-14",
       "notice": "2026-12-17",
-      "press": "2026-12-17"
+      "press": "2026-12-21"
     },
     "directCounts": {
       "press": 456,
       "notice": 230
     },
     "relatedCounts": {
-      "press": 524,
+      "press": 525,
       "notice": 219
     },
     "labels": {
@@ -666,6 +666,24 @@
     }
   },
   "items": [
+    {
+      "id": "e177db722622b84c",
+      "publishedAt": "2026-12-21",
+      "title": "탄소중립·환경관리 우수 지방정부 6곳 시상",
+      "category": "제도",
+      "summary": "▷ 제12회 환경관리 우수 지방정부(그린시티) 시상식 개최 ▷ 경북 예천군(대통령상), 경남 김해시(국무총리상) 등 6곳 수상 기후에너지환경부(장관 김성환)는 탄소중립과 환경관리에 모범을 보인 기초 지방정부를 선정하여 시상하는 ‘제12회 환경관리 우수 지방정부(이하 그린시티)’ 시상식을 12월 22일 오후 경북 예천군청(예천군 예천읍 소재)에서 개최한다고 밝혔다. 그린시티 시상식은 탄소중립·환경관리 등에서 우수한 성과를 보인 기초 지방정부를 선정하여 상을 수여함으로써 친환경 지방행정을 활성화하기 위한 행사로, 2004년부터 2년마다 실시해 왔다. 올해는 지난 4월부터 7월까지 28개 기초 지방정부의 공모 신청을 받아 11월까지 △기후변화 완화, △기후위기 적응, △흡수원 조성, △자원순환, △물순환, △녹지확충, △대기질 개선, △환경교육, △ 기타 대표 환경시책 등을 종합적으로 평가했으며, 성과가 우수한 6개 지방정부가 선정됐다. 이들 지방정부 중에서 △경상북도 예천군은 대통령상을, △경상남도 김해시는 국무총리상, △경기도 수원시·양평군과 전남광주통합특별시 광산구 및 대전광역시 서구는 기후에너지환경부 장관상을 각각 수상한다. 상을 받는 6개 지방정부의 주요 성과는 다음과 같다. 대통령상을 수상하는 예천군은 2021년 ‘클린예천 만들기’ 종합 대책을 세우고, 모든 세대가 일상생활에서 쉽게 실천할 수 있는 주민참여형 환경운동을 지속적으로 확대했다. 주민 주도 환경정화 운동인 ‘쓰담달리기(플로깅)’, 캔과 페트병을 지역사랑상품권으로 바꾸어 주는 이동식 재활용장터인 ‘클린예천 보물마차’ 등 주민 주도형 환경 정책을 추진하여 ‘클린예천’을 지역 대표 환경운동의 상징으로 정착시켜 왔다. 국무총리상을 수상하는 김해시는 훼손되었던 화포천습지를 지역사회와 주민이 함께 20여 년간 복원하여 2025년 1월 람사르 습지도시 국제 인증을 받았고, 공원묘원 4곳의 플라스틱 조화사용 근절과 장례식장에 다회용기를 보급하는 등 생활 속 탈플라스틱 시책을 이끄는 성과를 보였다. 기후에너지환경부 장관상을 수상하는 4개 지방정부의 경우, △수원시는 수소전기버스를 이동 환경교실로 꾸민 ‘찾아가는 수원 기후마법학교’ 운영, △양평군은 공공 다회용기 세척시설인 ‘리:워시 양평세척센터’ 건립과 1회용품 없는 특화지구 조성, △전남광주 광산구는 시민광장·복지관 건물녹화와 경로당 쿨루프 설치 등 기후약자 맞춤형 보호 정책 추진, △대전 서구는 ‘노루벌 적십자 생태원’과 갑천 생태 자연환경을 활용한 환경교육체계를 구축한 점이 주요 성과로 인정받았다. 이번 그린시티에 선정되지는 않았으나 △창원시의 탄소중립포인트제와 연계한 공영 전기자전거 운영, △세종특별자치시의 매월 시민이 참여하는 소등행사 등 다른 지방정부로 확산할 만한 우수한 환경 정책 사례도 다수 발굴되었다. 오일영 기후에너지환경부 기후에너지정책실장은 “이번에 선정된 6곳은 주민과 지역사회가 함께 지방정부의 여건에 맞는 탄소중립·환경시책을 펼쳐 온 곳들로, 이러한 사례가 여러 곳으로 널리 퍼져 지역 차원의 기후위기 대응과 지속가능한 환경 조성에 밑거름이 되기를 기대한다”라고 밝혔다. 붙임 1. 제12회 그린시티 선정 개요 2. 제12회 그린시티 시상식 개최계획. 끝.",
+      "source": "기후부 보도자료",
+      "sourceType": "official",
+      "section": "press",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=1000&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1917160",
+      "matchedKeywords": [
+        "탄소중립"
+      ],
+      "matchedFields": [
+        "title"
+      ],
+      "keywordScope": "related"
+    },
     {
       "id": "515658fa50a27729",
       "publishedAt": "2026-12-17",
@@ -102332,8 +102350,8 @@
     }
   ],
   "collectionMode": "incremental",
-  "queryStartDate": "2026-10-22",
-  "queryEndDate": "2026-12-21",
+  "queryStartDate": "2026-10-23",
+  "queryEndDate": "2026-12-22",
   "climateKeywordExpansion": {
     "version": "2026-09-11-v1-38-topics",
     "sharedWith": "산업부 보도자료·공지사항",
@@ -102454,8 +102472,8 @@
       ]
     },
     "collectionMode": "incremental",
-    "queryStartDate": "2026-10-22",
-    "queryEndDate": "2026-12-21"
+    "queryStartDate": "2026-10-23",
+    "queryEndDate": "2026-12-22"
   },
   "policyEventTaxonomy": {
     "version": "2026-09-11-v1-user-38-events",
@@ -102469,7 +102487,7 @@
   },
   "retentionAudit": {
     "previousUnique": 1745,
-    "currentUnique": 1745,
+    "currentUnique": 1746,
     "missing": 0
   }
 }
