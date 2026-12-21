@@ -29,13 +29,13 @@
     "full_quote_comparison": "unavailable"
   },
   "last_quote_attempt": {
-    "status": "no_matching_rows",
+    "status": "upstream_error",
     "requested_trade_date": "2026-12-21",
     "observed_trade_date": null,
     "source_type": "authorized_open_api",
-    "detail": "HTTP_200_EMPTY_PRICE_LIST; site=HTTP_403",
-    "attempted_at": "2026-12-21T10:06:14+09:00",
-    "workflow_run_id": "50705093935"
+    "detail": "HTTP_403",
+    "attempted_at": "2026-12-21T11:06:17+09:00",
+    "workflow_run_id": "50711770643"
   },
-  "collected_at": "2026-12-21T10:06:15+09:00"
+  "collected_at": "2026-12-21T11:06:17+09:00"
 }
