@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-21T18:15:28+09:00",
+  "generatedAt": "2026-12-21T21:15:58+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3468,
+  "itemCount": 3471,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-21",
   "sourceCommitsScanned": 0,
@@ -476,6 +476,32 @@
       "region": "국내"
     },
     {
+      "id": "9ba114dc2c8f7c6f",
+      "publishedAt": "2026-12-21",
+      "title": "양산하수처리장 교반기 80대 교체, 전력사용량 79% 절감",
+      "category": "제도",
+      "summary": "전체 사업대상 설비의 연간 소비전력은 3090.7MWh에서 650.3MWh로 약 79%의 에너지 절감률이 예상되며, 전력비와 유지관리비, 탄소 배출권 관련 비용 등을 포함한 경제적 효과는 연간 약 4억900만원, 교반기 내용연수 15년...",
+      "source": "gndomin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.gndomin.com/news/articleView.html?idxno=502028",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "etoday.co.kr",
+        "asiatoday.co.kr",
+        "gndomin.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 3,
+      "region": "국내"
+    },
+    {
       "id": "0f95c777c1328d99",
       "publishedAt": "2026-12-21",
       "title": "수소경제, 보급 중심에서 산업 수요·경제성 중심으로…제2차 기본계획...",
@@ -647,7 +673,7 @@
       "matchedKeywords": [
         "배출권"
       ],
-      "duplicateCount": 17,
+      "duplicateCount": 18,
       "duplicateSources": [
         "sedaily.com",
         "todayenergy.kr",
@@ -665,7 +691,8 @@
         "mhns.co.kr",
         "edaily.co.kr",
         "nocutnews.co.kr",
-        "epj.co.kr"
+        "epj.co.kr",
+        "gndomin.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -908,6 +935,32 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "291a14d51f126bf1",
+      "publishedAt": "2026-12-21",
+      "title": "6000억 RE100 펀드 뜯어보니…정책금융으로 태양광·풍력 집중 투자",
+      "category": "시장·가격",
+      "summary": "여기에 탄소 배출권 거래제(K-ETS)가 적절한 탄소가격 신호를 제공하면 기업의 온실가스 감축투자를 유도할 수 있다. 녹색금융을 통한 자본조달 비용 절감, 재생에너지 공급 확대, 탄소가격을 통한 감축 유인이 유기적으로...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17843",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권",
+        "K-ETS"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "2338554be204cf3f",
@@ -1583,6 +1636,31 @@
       ],
       "searchProviders": [
         "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "59f58e452df4cef7",
+      "publishedAt": "2026-12-19",
+      "title": "\"온실가스 배출권거래제 손본다\"...환경부, 배출권거래제 선진화 협의체 운영",
+      "category": "제도",
+      "summary": "\"온실가스 배출권거래제 손본다\"...환경부, 배출권거래제 선진화 협의체 운영 토목신문",
+      "source": "토목신문",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42dW8yQXIxQU5QcmN0aVljXzVPS1dXSDlGaVcyaHhnRkZNUkZWcnZZRjhmYWVCOHEtMTJLRVYtS2Qwb3BaeGhnQ0lHZXNhbVBzQ0FrbUl2Mjhhb29kRF9pQkFYUUhjSUJ2RUE?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "토목신문"
+      ],
+      "searchProviders": [
+        "Google News RSS"
       ],
       "region": "국내"
     },
