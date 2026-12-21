@@ -1,17 +1,42 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-22T01:07:51+09:00",
+  "generatedAt": "2026-12-22T06:21:10+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3471,
+  "itemCount": 3472,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-21",
+  "latestPublishedAt": "2026-12-22",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "a899d9832c9511a4",
+      "publishedAt": "2026-12-22",
+      "title": "위기의 EU 2040년엔… “사실상 해체될 것” “英 복귀로 더 강화”",
+      "category": "제도",
+      "summary": "이달 EU 환경장관회의에선 이탈리아가 환경 규제 완화를 원하는 회원국들을 규합하면서 탄소 배출권 거래제 개편안 합의가 무산되기도 했다. 유럽외교협회(ECFR)는 EU 회원국 간 이해관계 충돌로 의사결정이 마비되는 현...",
+      "source": "donga.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.donga.com/news/Inter/article/all/20261222/135242527/2",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "donga.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
     {
       "id": "16e2a89b60873007",
       "publishedAt": "2026-12-21",
@@ -227,12 +252,16 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "m-i.kr",
+        "metroseoul.co.kr",
+        "서울일보",
         "tbc.co.kr"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 4,
       "region": "국내"
     },
     {
@@ -2866,12 +2895,14 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "gndomin.com"
+        "gndomin.com",
+        "newsmaker.or.kr",
+        "newscj.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -5347,10 +5378,10 @@
         "lawissue.co.kr",
         "breaknews.com",
         "klnews.co.kr",
-        "socialvalue.kr",
         "koreareport.co.kr",
         "thefirstmedia.net",
         "biztribune.co.kr",
+        "socialvalue.kr",
         "bbsi.co.kr",
         "globalepic.co.kr",
         "worktoday.co.kr",
