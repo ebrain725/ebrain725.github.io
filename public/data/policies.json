@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-21T21:15:54+09:00",
+  "lastSync": "2026-12-22T01:07:47+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-21T21:15:54+09:00",
+    "generatedAt": "2026-12-22T01:07:47+09:00",
     "basisLatestDate": "2026-12-15",
     "basisCount": 10,
     "source": "fallback",
@@ -1624,12 +1624,13 @@
       "duplicateSources": [
         "etoday.co.kr",
         "asiatoday.co.kr",
-        "gndomin.com"
+        "gndomin.com",
+        "ulsanpress.net"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 3,
+      "duplicateCount": 4,
       "region": "국내"
     },
     {
@@ -1804,7 +1805,7 @@
       "matchedKeywords": [
         "배출권"
       ],
-      "duplicateCount": 18,
+      "duplicateCount": 19,
       "duplicateSources": [
         "sedaily.com",
         "todayenergy.kr",
@@ -1823,7 +1824,8 @@
         "edaily.co.kr",
         "nocutnews.co.kr",
         "epj.co.kr",
-        "gndomin.com"
+        "gndomin.com",
+        "busan.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -122103,7 +122105,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "34bb2d30171c09a1",
+      "id": "bf2c7b48532214c8",
       "publishedAt": "2025-04-04",
       "title": "2025년 4월 배출권 유상할당 입찰 공고",
       "category": "유상경매",
@@ -122111,7 +122113,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%9C%A0%EC%83%81%ED%95%A0%EB%8B%B9&menuId=10524&orgCd=&boardMasterId=39&boardId=1735370",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%9C%A0%EC%83%81%ED%95%A0%EB%8B%B9&menuId=10524&orgCd=&boardMasterId=39&boardId=1735370",
       "matchedKeywords": [
         "유상할당",
         "유상 할당",
@@ -321353,9 +321355,9 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-21T21:15:58+09:00",
+    "lastMergedAt": "2026-12-22T01:07:51+09:00",
     "itemCount": 3471,
-    "archiveBefore": 3468,
+    "archiveBefore": 3471,
     "currentBefore": 3220,
     "gitRecoveryEnabled": false
   },

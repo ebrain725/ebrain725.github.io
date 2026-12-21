@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-21T21:15:58+09:00",
+  "generatedAt": "2026-12-22T01:07:51+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 3471,
@@ -493,12 +493,13 @@
       "duplicateSources": [
         "etoday.co.kr",
         "asiatoday.co.kr",
-        "gndomin.com"
+        "gndomin.com",
+        "ulsanpress.net"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 3,
+      "duplicateCount": 4,
       "region": "국내"
     },
     {
@@ -673,7 +674,7 @@
       "matchedKeywords": [
         "배출권"
       ],
-      "duplicateCount": 18,
+      "duplicateCount": 19,
       "duplicateSources": [
         "sedaily.com",
         "todayenergy.kr",
@@ -692,7 +693,8 @@
         "edaily.co.kr",
         "nocutnews.co.kr",
         "epj.co.kr",
-        "gndomin.com"
+        "gndomin.com",
+        "busan.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
