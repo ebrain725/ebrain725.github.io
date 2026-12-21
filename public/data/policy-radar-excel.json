@@ -1,37 +1,37 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-12-21T10:32:19+09:00",
+  "generatedAt": "2026-12-21T13:24:17+09:00",
   "file": "data/ets-policy-radar-events.xlsx",
   "fixedFile": "data/ets-policy-radar-events-fixed.xlsx",
   "fileName": "ets-policy-radar-events.xlsx",
-  "fileBytes": 5852973,
+  "fileBytes": 5857221,
   "sheetCount": 11,
-  "totalEventCount": 8102,
+  "totalEventCount": 8112,
   "counts": {
     "기후부 보도자료": 980,
     "기후부 공지사항": 449,
     "산업부 보도자료": 1900,
     "산업부 공지사항": 955,
     "한국거래소 공지사항": 316,
-    "뉴스": 3444,
+    "뉴스": 3454,
     "기관일정": 34,
     "발의법률안": 20,
     "국회의원 세미나 일정": 4,
-    "전체 이벤트": 8102
+    "전체 이벤트": 8112
   },
   "generator": "artifact_tool-template-v2",
   "policySource": {
     "file": "data/policies.json",
-    "sha256": "421eb763c9ee727ed83ce5109bb641eb179f89bf53e06a280a00c299368faea6",
-    "lastSync": "2026-12-21T10:24:53+09:00",
+    "sha256": "a6486338d1dabe9fcd32fc35a9cda8005c31c205951156946610eb02c354742e",
+    "lastSync": "2026-12-21T13:15:37+09:00",
     "taxonomyVersion": "2026-09-11-v1-user-38-events",
     "officialItemCount": 4600,
     "latestOfficialPublishedAt": "2026-12-17"
   },
-  "fileSha256": "b5e14fc7633b40c8db05568ea7f67ee83b74cff532e55b6ebf479af5f55b0050",
+  "fileSha256": "370e091cc00daa31cd7b8736d3ed38e22e88188c95f79088a874b77b0a2cdc69",
   "sourceLastSync": {
-    "정책자료": "2026-12-21T10:24:53+09:00",
-    "발의법률안": "2026-12-21T10:30:59+09:00",
-    "국회 세미나": "2026-12-21T10:31:04+09:00"
+    "정책자료": "2026-12-21T13:15:37+09:00",
+    "발의법률안": "2026-12-21T13:23:27+09:00",
+    "국회 세미나": "2026-12-21T13:23:35+09:00"
   }
 }

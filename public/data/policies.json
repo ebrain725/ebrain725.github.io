@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-21T10:24:53+09:00",
+  "lastSync": "2026-12-21T13:15:37+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-21T10:24:53+09:00",
+    "generatedAt": "2026-12-21T13:15:37+09:00",
     "basisLatestDate": "2026-12-15",
     "basisCount": 10,
     "source": "fallback",
@@ -1210,12 +1210,13 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "m-i.kr",
         "metroseoul.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -1236,6 +1237,31 @@
       ],
       "duplicateSources": [
         "sports.donga.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "316f8498b1b89de9",
+      "publishedAt": "2026-12-21",
+      "title": "포항 도시숲 7곳, 탄소흡수원 공식 인정…30년간 2,880톤 흡수 전망",
+      "category": "상쇄·외부사업",
+      "summary": "온실가스 배출권거래제 외부사업으로 추가 승인되면서 포항시의 도시숲 탄소흡수 사업이 모두 7곳으로 확대됐다. 이번에 추가로 인정된 온실가스 흡수량은 연간 2톤이다. 기존 사업을 포함한 7개 도시숲의 연간 흡수량은...",
+      "source": "pressian.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.pressian.com/pages/articles/2026122110213888859?utm_source=naver&utm_medium=search",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "pressian.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1269,6 +1295,31 @@
       "region": "국내"
     },
     {
+      "id": "b07b3419459ec84d",
+      "publishedAt": "2026-12-21",
+      "title": "포항 도시숲 7곳, 연간 온실가스 흡수량 96톤…향후 30년간 2,880톤 예상",
+      "category": "상쇄·외부사업",
+      "summary": "포항시가 포항철길숲광장 조성사업 도시숲을 온실가스 배출권 거래제 외부사업으로 추가 승인받으며... 온실가스 배출권 거래제 외부사업은 배출권 거래제 대상이 아닌 사업자가 자발적으로 온실가스 감축사업을 추진하고...",
+      "source": "bbsi.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126092",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "bbsi.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "3691142683038230",
       "publishedAt": "2026-12-21",
       "title": "철강도시 포항, ‘도시숲’으로 연간 탄소 96t 흡수",
@@ -1291,6 +1342,29 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "f2758b782520c00b",
+      "publishedAt": "2026-12-21",
+      "title": "전주시, 시민 참여형 기후총회 추진… 탄소 중립 정책 발굴",
+      "category": "제도",
+      "summary": "2부에서는 전주시 탄소중립 기본계획과 기후위기 적응 현황을 비롯해 지자체 탄소중립 계획 추진 상황 분석 및 개선 방향, 자발적 탄소시장 (VCM)에 대한 지자체 대응 방안 등이 논의됐다. 특히 장남정...",
+      "source": "newspim.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspim.com/news/view/20261221000493",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "newspim.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -1318,6 +1392,31 @@
       "region": "해외"
     },
     {
+      "id": "b9da45e1621212ba",
+      "publishedAt": "2026-12-21",
+      "title": "양산하수처리장 교반기 80대 교체…전력사용량 79% 줄인다",
+      "category": "제도",
+      "summary": "확보… 온실가스 배출량 연간 1135tCO₂eq 감축 양산시가 공공하수처리시설의 노후 교반기 80대를 고효율... 전력비와 유지관리비, 탄소 배출권 관련 비용 등을 합산한 경제적 효과는 연간 약 4억900만원으로 추산됐다....",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2663371",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "etoday.co.kr",
+        "asiatoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
       "id": "7c97573111240b8a",
       "publishedAt": "2026-12-21",
       "title": "양산하수처리장 교반기 80대 교체…양산시 전력 소비 79% 줄인다",
@@ -1342,6 +1441,55 @@
       "region": "국내"
     },
     {
+      "id": "5cf3b353a27c75dd",
+      "publishedAt": "2026-12-21",
+      "title": "도심 숲이 탄소 흡수 효자 노릇… 포항시, 배출권 외부사업 승인 7곳으...",
+      "category": "상쇄·외부사업",
+      "summary": "철강 산업 도시 포항이 도심 속 녹지 공간을 활용해 탄소 중립 선도도시로 발돋움할 발판을 한층 넓혔다. 경북... 인정받은 감축 실적은 정해진 절차에 따라 시장 에서 배출권으로 매각할 수 있어 지자체의 추가 재원 확보도...",
+      "source": "inews24.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.inews24.com/view/2039203",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "inews24.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "93992ae5315908fd",
+      "publishedAt": "2026-12-21",
+      "title": "누수 10% 잡으면 전기료 연간 410억원 절감…배출권 수익은 '덤'",
+      "category": "시장·가격",
+      "summary": "지난 18일 기준 국내 배출권( KAU26 ) 종가는 t당 3만200원으로, 이를 적용하면 약 51억원 규모의 잠재적 판매 수익을 기대할 수 있다. 이는 물관리 사업의 성과를 물 절약뿐 아니라 에너지 절감과 나아가 탄소 감축으로까지...",
+      "source": "electimes.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376339",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "전기신문",
+        "electimes.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
       "id": "f1b1035515193871",
       "publishedAt": "2026-12-21",
       "title": "남동발전, 해남 400MW 태양광 금융약정… 국민성장펀드 1000억원 유치",
@@ -1363,6 +1511,38 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "377d245abdbcf392",
+      "publishedAt": "2026-12-21",
+      "title": "남동발전, 국내 최대 400MW 해남 태양광 사업 본격화",
+      "category": "제도",
+      "summary": "이를 통해 해당 기업의 온실가스 배출권 부담을 줄이고 RE100(재생에너지 100% 사용) 달성과 수출 경쟁력 강화에 기여할 것으로 회사 측은 기대하고 있다. 국내 태양광 산업 생태계 활성화를 위해 태양광 모듈과 인버터 등...",
+      "source": "hansbiz.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896564",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "sedaily.com",
+        "todayenergy.kr",
+        "hansbiz.co.kr",
+        "einfomax.co.kr",
+        "e2news.com",
+        "viva100.com",
+        "dailian.co.kr",
+        "pinpointnews.co.kr",
+        "e-platform.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 9,
       "region": "국내"
     },
     {
@@ -1405,6 +1585,52 @@
       "duplicateCount": 1,
       "duplicateSources": [
         "energydaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "b553299c9b542ffd",
+      "publishedAt": "2026-12-21",
+      "title": "[기후테크이니셔티브]“흔들리는 감축 공조, 韓 기후테크엔 기회…전용...",
+      "category": "제도",
+      "summary": "오지헌 법무법인 원 ESG센터장은 민관의 탄소제거(CDR) 선구매와 환경기준 강화, 바이오차 등 탄소제거 기술 인증, 자발적 탄소시장 (VCM)이 새로운 수요 창출로 이어질 수 있다고 전망했다. ◇전력망 기술 '제값' 받고...",
+      "source": "etnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etnews.com/20261221000206",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "etnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "30dcd7c2605fc5dd",
+      "publishedAt": "2026-12-21",
+      "title": "[기후테크이니셔티브] SMR·전기차·메가와트 충전·시민 태양광· 탄소 저...",
+      "category": "제도",
+      "summary": "혁신형 소형모듈원자로(SMR)와 전기차, 메가와트(㎿)급 초급속 충전시스템, 시민 참여형 태양광 발전, 탄소저장형 도로 등 독자적인 기술과 사업모델을 확보한 국내 기후테크 기업들이 탈 탄소 시장 을 확대하고 있다....",
+      "source": "etnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etnews.com/20261221000207",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "etnews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1482,6 +1708,29 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "2338554be204cf3f",
+      "publishedAt": "2026-12-21",
+      "title": "30억 들여 해초 숲 11곳 복원하는 포르투갈",
+      "category": "제도",
+      "summary": "해당 프로젝트는 유럽 최초로 해초 숲 복원을 통해 저장되는 탄소를 글로벌 탄소시장 에서 공식 인증받고 장기적으로 탄소 크레딧으로 활용하기 위한 절차를 함께 추진 중이다. 이러한 정부와 연구센터 주도의...",
+      "source": "newspenguin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22608",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "newspenguin.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "해외"
     },
     {
@@ -3657,11 +3906,11 @@
         "srtimes.kr",
         "insightkorea.co.kr",
         "ajunews.com",
-        "press9.kr",
         "weekly.hankooki.com",
         "etnews.com",
         "businesspost.co.kr",
         "busan.com",
+        "press9.kr",
         "the-biz.co.kr",
         "etoday.co.kr",
         "wowtv.co.kr",
@@ -5407,7 +5656,8 @@
       "matchedKeywords": [
         "배출권",
         "배출권거래제",
-        "탄소배출권"
+        "탄소배출권",
+        "유상할당"
       ],
       "duplicateSources": [
         "kbmaeil.com"
@@ -320671,10 +320921,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-21T10:24:57+09:00",
-    "itemCount": 3444,
-    "archiveBefore": 3433,
-    "currentBefore": 3201,
+    "lastMergedAt": "2026-12-21T13:15:40+09:00",
+    "itemCount": 3454,
+    "archiveBefore": 3444,
+    "currentBefore": 3208,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
