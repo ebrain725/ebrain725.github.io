@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-23T04:40:42+09:00",
+  "generatedAt": "2026-12-23T08:16:07+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3501,
+  "itemCount": 3503,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-23",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,31 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "f0767c3929d49ec9",
+      "publishedAt": "2026-12-23",
+      "title": "[세계의 창] EU 장기 예산안 합의 불발… 공동의 약속, 비용은 누구 몫인...",
+      "category": "제도",
+      "summary": "국방비·채무 상환 부담 가중 우크라 안정적 지원 과제로 농업·지역 개발 예산 비중 축소 탄소 배출권 등 새... 코스타 의장은 탄소국경조정제도(CBAM)를 통해 거둔 수입을 활용하고 EU 탄소 배출권 거래제(ETS) 수입의 일부를...",
+      "source": "newscj.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3459159",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "newscj.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
     {
       "id": "cf81562021928ba3",
       "publishedAt": "2026-12-23",
@@ -388,6 +413,30 @@
       "region": "국내"
     },
     {
+      "id": "95835a93e93d208b",
+      "publishedAt": "2026-12-22",
+      "title": "수소경제 기본계획 5년, 보급 목표와 시장 성장은 '따로'",
+      "category": "제도",
+      "summary": "생산차액지원과 전환금융, 저탄소 제품 생산 지원 등을 연계하고, 청정수소 사용에 따른 온실가스 감축 실적을 배출권 거래제에 합리적으로 반영하는 등 실제 수요를 창출할 제도적 유인도 마련해야 한다고 강조했다....",
+      "source": "gasnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.gasnews.com/news/articleView.html?idxno=128324",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "gasnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "185f561acf42ec26",
       "publishedAt": "2026-12-22",
       "title": "서울대, 데이터센터보다 온실가스 많이 배출…배출권 구매에만 21억원",
@@ -399,7 +448,9 @@
       "url": "https://www.ekn.kr/web/view.php?key=20261222024266657",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
       ],
       "duplicateSources": [
         "기후에너지데이터뱅크",
@@ -3555,7 +3606,8 @@
       "matchedKeywords": [
         "배출권",
         "배출권거래제",
-        "온실가스 배출권"
+        "온실가스 배출권",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "에너지경제신문",
