@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-22T18:17:37+09:00",
+  "generatedAt": "2026-12-22T21:03:54+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3495,
+  "itemCount": 3498,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-22",
   "sourceCommitsScanned": 0,
@@ -29,6 +29,54 @@
       ],
       "duplicateSources": [
         "e2news.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "c52ec063ddf357a2",
+      "publishedAt": "2026-12-22",
+      "title": "한국남동발전, 해남 400MW 태양광 사업에 5819억원 금융조달",
+      "category": "제도",
+      "summary": "한국남동발전은 이를 통해 해당 기업의 온실가스 배출권 부담을 줄이고 RE100 달성과 수출 경쟁력 강화에 기여할 것으로 기대하고 있다. 태양광 모듈과 인버터 등 주요 기자재는 100% 국산 제품을 적용할 계획이다....",
+      "source": "newsmaker.or.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.newsmaker.or.kr/news/articleView.html?idxno=188093",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "newsmaker.or.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "bc92567d912493d5",
+      "publishedAt": "2026-12-22",
+      "title": "충남도, 전국 첫 'CBAM 대응 지원 조례' 제정…철강 등 배출량 검증지원",
+      "category": "시장·가격",
+      "summary": "인증서 가격은 EU 배출권 거래제(EU-ETS) 가격과 연동되고, EU 역내 기업에 주던 무상할당은 2026년부터 2034년까지 단계적으로 사라진다. 시간이 갈수록 수입 철강재의 탄소비용 부담이 커지는 구조다. 철강은 CBAM 대상...",
+      "source": "snmnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.snmnews.com/news/articleView.html?idxno=579094",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "snmnews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -413,6 +461,29 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "547c911d13785810",
+      "publishedAt": "2026-12-22",
+      "title": "그린테크 중국 경제 기여도는?...성장과 무역흑자 견인",
+      "category": "제도",
+      "summary": "올해 튀르키예에서 열린 제31회 유엔 기후변화협약 당사국총회(COP 31)에서 중국이 탄소시장 연합체 등 일부 이니셔티브에서 다른 나라와 협력하기도 했으나, 중국의 주된 관심은 자국의 녹색제품 수출이나 자국 제품을...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17881",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "해외"
     },
     {
       "id": "8e948e7064e20d1f",
@@ -2738,7 +2809,9 @@
       "url": "https://www.impacton.net/news/articleView.html?idxno=31185",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "배출권거래제",
+        "K-ETS"
       ],
       "duplicateSources": [
         "impacton.net"
