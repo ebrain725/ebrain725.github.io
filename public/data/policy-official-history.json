@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "requestedStartDate": "2015-01-01",
   "startedAt": "2026-09-09T19:46:11+09:00",
-  "generatedAt": "2026-12-22T06:46:57+09:00",
+  "generatedAt": "2026-12-23T05:00:54+09:00",
   "scope": {
     "ministry": "기후부 보도자료·공지사항: 핵심 키워드는 제목·본문, 확대 키워드는 제목으로 판정; 이전 이력 보존",
     "krx": "한국거래소 배출권시장 공지사항 일반 게시물 전체",
@@ -126,7 +126,7 @@
     {
       "source": "기후부 보도자료",
       "section": "press",
-      "requestedStartDate": "2026-10-23",
+      "requestedStartDate": "2026-10-24",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -246,13 +246,13 @@
       "pageSize": 1000,
       "pagesFetched": 1,
       "rawRows": 1000,
-      "inRangeMatchedRows": 38,
-      "itemCount": 38,
+      "inRangeMatchedRows": 37,
+      "itemCount": 37,
       "directCount": 14,
-      "relatedCount": 24,
-      "earliest": "2026-10-23",
+      "relatedCount": 23,
+      "earliest": "2026-10-28",
       "latest": "2026-12-21",
-      "oldestSeen": "2026-02-02",
+      "oldestSeen": "2026-02-05",
       "newestSeen": "2026-12-22",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
@@ -313,7 +313,7 @@
         "계통한계가격": 0,
         "원자력발전": 0,
         "원전": 7,
-        "재생에너지": 4,
+        "재생에너지": 3,
         "신재생에너지": 0,
         "RPS": 0,
         "수소발전": 1,
@@ -372,7 +372,7 @@
     {
       "source": "기후부 공지·공고",
       "section": "notice",
-      "requestedStartDate": "2026-10-23",
+      "requestedStartDate": "2026-10-24",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -498,8 +498,8 @@
       "relatedCount": 7,
       "earliest": "2026-10-27",
       "latest": "2026-12-17",
-      "oldestSeen": "2026-08-20",
-      "newestSeen": "2026-12-21",
+      "oldestSeen": "2026-08-21",
+      "newestSeen": "2026-12-22",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
       "complete": true,
@@ -682,7 +682,28 @@
       "matchedFields": [
         "title"
       ],
-      "keywordScope": "related"
+      "keywordScope": "related",
+      "eventMatches": [
+        {
+          "id": "carbon_neutral_plan",
+          "label": "탄소중립 선언·기본계획",
+          "scope": "related",
+          "matchedTerms": [
+            "탄소중립"
+          ],
+          "matchedFields": [
+            "title"
+          ]
+        }
+      ],
+      "eventIds": [
+        "carbon_neutral_plan"
+      ],
+      "eventTypes": [
+        "탄소중립 선언·기본계획"
+      ],
+      "eventPrimary": "탄소중립 선언·기본계획",
+      "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
       "id": "515658fa50a27729",
@@ -102350,8 +102371,8 @@
     }
   ],
   "collectionMode": "incremental",
-  "queryStartDate": "2026-10-23",
-  "queryEndDate": "2026-12-22",
+  "queryStartDate": "2026-10-24",
+  "queryEndDate": "2026-12-23",
   "climateKeywordExpansion": {
     "version": "2026-09-11-v1-38-topics",
     "sharedWith": "산업부 보도자료·공지사항",
@@ -102472,8 +102493,8 @@
       ]
     },
     "collectionMode": "incremental",
-    "queryStartDate": "2026-10-23",
-    "queryEndDate": "2026-12-22"
+    "queryStartDate": "2026-10-24",
+    "queryEndDate": "2026-12-23"
   },
   "policyEventTaxonomy": {
     "version": "2026-09-11-v1-user-38-events",
@@ -102486,7 +102507,7 @@
     "krxRule": "배출권시장 전용 공지 전체를 direct로 보존하고 세부 이벤트를 태깅"
   },
   "retentionAudit": {
-    "previousUnique": 1745,
+    "previousUnique": 1746,
     "currentUnique": 1746,
     "missing": 0
   }
