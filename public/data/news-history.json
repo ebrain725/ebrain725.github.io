@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-22T15:16:03+09:00",
+  "generatedAt": "2026-12-22T18:17:37+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3493,
+  "itemCount": 3495,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-22",
   "sourceCommitsScanned": 0,
@@ -269,9 +269,11 @@
       "duplicateSources": [
         "fnnews.com",
         "pinpointnews.co.kr",
+        "seoultimes.news",
         "industrynews.co.kr",
         "etoday.co.kr",
         "m-i.kr",
+        "popcornnews.net",
         "megaeconomy.co.kr",
         "joongangenews.com",
         "press9.kr",
@@ -282,12 +284,12 @@
         "view.asiae.co.kr",
         "businessplus.kr",
         "pointe.co.kr",
-        "popcornnews.net"
+        "thevaluenews.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 16,
+      "duplicateCount": 18,
       "region": "국내"
     },
     {
@@ -389,6 +391,30 @@
       "region": "국내"
     },
     {
+      "id": "8d9954d042b639a4",
+      "publishedAt": "2026-12-22",
+      "title": "기업 10곳 중 9곳 탄소감축 목표 세웠지만…실행력 확보 과제",
+      "category": "제도",
+      "summary": "6% 감축 이행 지연…초기 투자비·재생에너지 조달 부담 배출권 부족 예상 82.4%…사업·투자 의사결정 연계... 올해는 2028년 지속가능성 공시 대상 기업과 배출권 거래제 적용 기업을 중심으로 156개사에 서한을 보냈으며...",
+      "source": "news2day.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.news2day.co.kr/article/20261222500227",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "news2day.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "8e948e7064e20d1f",
       "publishedAt": "2026-12-22",
       "title": "[우분투칼럼］안탈리아의 실패…아디스아바바가 던지는 질문",
@@ -456,6 +482,30 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "e7dc43ee0b5dbef0",
+      "publishedAt": "2026-12-22",
+      "title": "[2027 경제정책] 철강·석화·정유·시멘트 탈탄소 속도…전기차 보조금...",
+      "category": "제도",
+      "summary": "하반기에는 발전부문 배출권 유상할당 비율 상향과 교통세 일몰 연장 여부 등 기후대응기금의 수입구조 개선 방안도 검토한다. 업종별 녹색전환 로드맵을 반영해 전환금융 모범규준을 보완하고 내년 61조3000억원...",
+      "source": "view.asiae.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://view.asiae.co.kr/article/2026122210532813833",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "view.asiae.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "2df080d41fed4650",
