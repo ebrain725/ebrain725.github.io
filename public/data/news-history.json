@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-23T02:10:52+09:00",
+  "generatedAt": "2026-12-23T04:40:42+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 3501,
@@ -10694,9 +10694,9 @@
         "탄소배출권"
       ],
       "duplicateSources": [
+        "에너지데일리",
         "energydaily.co.kr",
         "newsdream.kr",
-        "에너지데일리",
         "ccdn.co.kr",
         "ppss.kr",
         "sisaon.co.kr",
@@ -10721,8 +10721,8 @@
         "fnnews.com"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 25,
       "region": "국내"
