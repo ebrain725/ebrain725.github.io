@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-22T10:23:05+09:00",
+  "generatedAt": "2026-12-22T13:04:57+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3480,
+  "itemCount": 3486,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-22",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,30 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "a9adfb304036c40f",
+      "publishedAt": "2026-12-22",
+      "title": "해외 도입 무게 뒀던 청정수소, 국내 생산으로 중심축 이동",
+      "category": "시장·가격",
+      "summary": "향후 생산단가 하락과 탄소 배출권 가격 상승에 맞춰 지원 규모를 조정하는 방식이다. 그는 \"매년 예산심의를 거쳐야 하는 현행 재정구조로는 기업의 투자금 회수를 뒷받침할 10~15년 이상의 장기 지원을 확약하기 어려운...",
+      "source": "e2news.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.e2news.com/news/articleView.html?idxno=337359",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "e2news.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "a899d9832c9511a4",
       "publishedAt": "2026-12-22",
@@ -110,6 +134,30 @@
       "region": "국내"
     },
     {
+      "id": "0bd90eecc091552e",
+      "publishedAt": "2026-12-22",
+      "title": "신한운용, 투자기업 156개사에 탄소중립 주주서한…\"회신율 역대 최고\"",
+      "category": "제도",
+      "summary": "올해는 2028년 지속가능성 공시 대상 기업과 배출권 거래제 적용 기업을 중심으로 여섯 번째 주주서한을 발송했다. 회신 기업 120개사 중 110개사(91.7%)가 온실가스 감축목표를 수립했으며 이 중 104개사는 2030년까지 단기...",
+      "source": "newsis.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newsis.com/view/NISX20261222_0003918744",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "newsis.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "1121584a0da183cc",
       "publishedAt": "2026-12-22",
       "title": "신한운용, 120개사 탄소중립 점검...156개사 가운데 회신율 76%",
@@ -149,18 +197,47 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "industrynews.co.kr",
         "etoday.co.kr",
         "m-i.kr",
         "joongangenews.com",
         "press9.kr",
+        "sedaily.com",
+        "ftoday.co.kr",
         "newsis.com",
         "mt.co.kr",
-        "view.asiae.co.kr"
+        "view.asiae.co.kr",
+        "businessplus.kr",
+        "pointe.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 7,
+      "duplicateCount": 12,
+      "region": "국내"
+    },
+    {
+      "id": "1c0a3768e26ab0cf",
+      "publishedAt": "2026-12-22",
+      "title": "기업 92% 온실가스 감축목표 수립···비용 부담에 실행 지연",
+      "category": "제도",
+      "summary": "올해는 2028년 지속가능성 공시 대상 기업과 배출권 거래제 적용 기업을 중심으로 156곳에 서한을 보냈다. 이 중 120곳이 회신했다. 회신율은 76.9%로 역대 최고치를 기록했다. 손미지 신한자산운용 SDGs 전략팀장은...",
+      "source": "thereport.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94587",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "thereport.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -231,6 +308,77 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "2df080d41fed4650",
+      "publishedAt": "2026-12-22",
+      "title": "[2027 경제정책] 산업별 탈탄소 가속…'녹색국채' 세부계획 마련",
+      "category": "제도",
+      "summary": "발전부문의 배출권 유상할당 비율을 기존 15%에서 20%로 올리고, 내년 말인 교통세 일몰을 연장할지 논의하겠다고 설명했다. 내년 2월께 확정될 것으로 예상되는 제12차 전력수급기본계획(전기본)에서는 내년도...",
+      "source": "yna.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.yna.co.kr/view/AKR20261221165200530?input=1195m",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "yna.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "5f3ef8f67fc870d8",
+      "publishedAt": "2026-12-22",
+      "title": "[2027 경방] 해외수주 3조원 펀드 조성…방산·원전·AI 초대형 프로젝트...",
+      "category": "제도",
+      "summary": "이와 함께 글로벌 고신뢰 탄소시장 (GVCM) 정착과 탄소금융허브 기반 조성을 위한 추진방안을 2027년 하반기까지 마련한다. 중소기업의 개발금융 참여를 확대하기 위해 전용차관 한도 확대와 혁신조달기업 연계채널 구축...",
+      "source": "dailian.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dailian.co.kr/news/view/1730340/?sc=Naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "dailian.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "3edf789c0fd7ee92",
+      "publishedAt": "2026-12-22",
+      "title": "\"시민이 제안한 기후정책 70건, 정부 외면 막을 장치 없어\"",
+      "category": "제도",
+      "summary": "권고안은 기업 온실가스 감축 촉진 19건, 일회용품 줄이기 등 자원순환 강화 28건, 기후교육·시민참여 활성화... 기업에 적용되는 배출권 거래제에는 이 하한이 쓰인다. 연구진은 시민의회의 영향력이 숙의 설계보다 정치적...",
+      "source": "newspenguin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22618",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "newspenguin.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "16e2a89b60873007",
@@ -2626,7 +2774,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "온실가스 배출권"
+        "온실가스 배출권",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "dnews.co.kr"
