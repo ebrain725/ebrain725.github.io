@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-22T13:21:54+09:00",
+  "generatedAt": "2026-12-22T15:16:03+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3486,
+  "itemCount": 3493,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-22",
   "sourceCommitsScanned": 0,
@@ -35,6 +35,76 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "28149380ab0701b4",
+      "publishedAt": "2026-12-22",
+      "title": "정부, 전기차 보조금 2.1조원…철강·석화 저 탄소 전환 속도",
+      "category": "제도",
+      "summary": "전기차 지원 확대 및 저 탄소 시장 조성 본격화 정부는 내년 전기차 구매보조금을 올해 1조7000억원에서 2조1000억원으로 확대한다. 보조금 지급 기준에는 공급망 안정과 국내 산업생태계 기여도를 반영하는 등 사업자...",
+      "source": "economist.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://economist.co.kr/article/view/ecn202612220031",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "economist.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "b0e2d4755ff32bda",
+      "publishedAt": "2026-12-22",
+      "title": "전주시의회 신인철 의원, 시민 참여형 기후위기 대응 정책 마련에 힘 보...",
+      "category": "제도",
+      "summary": "세미나에서는 전주시 탄소중립 기본계획과 기후위기 적응 현황, 온실가스 감축 방안, 에너지 전환, 자발적 탄소시장 추진 현황 등도 주요 의제로 다뤄졌다. 또한 시민들이 생활 속에서 실천할 수 있는 온실가스 감축 방안과...",
+      "source": "metroseoul.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.metroseoul.co.kr/article/20261222500162",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "metroseoul.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "5b12052434031948",
+      "publishedAt": "2026-12-22",
+      "title": "유럽도 녹색전환 후퇴…전기차·수소·CCS 정책까지 '흔들'",
+      "category": "제도",
+      "summary": "EU 기후정책의 핵심인 배출권 거래제(EU ETS) 개편도 난항을 겪고 있다. EU 환경장관들은 지난 11일부터 배출권 거래제 개편안을 논의했으나 합의에 실패했다. 1990년 대비 2040년 순온실가스 배출량을 90% 감축한다는 목표에...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17845",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "a899d9832c9511a4",
@@ -197,9 +267,12 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "fnnews.com",
+        "pinpointnews.co.kr",
         "industrynews.co.kr",
         "etoday.co.kr",
         "m-i.kr",
+        "megaeconomy.co.kr",
         "joongangenews.com",
         "press9.kr",
         "sedaily.com",
@@ -208,12 +281,87 @@
         "mt.co.kr",
         "view.asiae.co.kr",
         "businessplus.kr",
-        "pointe.co.kr"
+        "pointe.co.kr",
+        "popcornnews.net"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 12,
+      "duplicateCount": 16,
+      "region": "국내"
+    },
+    {
+      "id": "185f561acf42ec26",
+      "publishedAt": "2026-12-22",
+      "title": "서울대, 데이터센터보다 온실가스 많이 배출…배출권 구매에만 21억원",
+      "category": "제도",
+      "summary": "배출권을 시장 에서 구매해야 한다. 22일 서울 여의도 국회의원회관에서 신정훈 더불어민주당 의원이 주최하고 전국 대학 탄소 중립 학생 협의체(이하 협의체)가 주관한 '대학 온실가스 감축의 현실과 제도 개선...",
+      "source": "ekn.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ekn.kr/web/view.php?key=20261222024266657",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "기후에너지데이터뱅크",
+        "ekn.kr"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "bea069f62700cfd1",
+      "publishedAt": "2026-12-22",
+      "title": "기후금융 전도사 카니의 변신…탄소중립에 경제성 앞세우기",
+      "category": "제도",
+      "summary": "개선, 배출권 거래제의 실효성 확보, 전환금융 활성화가 중요하다. 정부의 녹색산업 지원도 단순한 투자액이나 설비 보급량이 아니라 실제 온실가스 감축량과 생산원가 절감, 수출 경쟁력 향상 등의 성과를 중심으로...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17877",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "9cedba4093cf7d60",
+      "publishedAt": "2026-12-22",
+      "title": "기후금융 42조원 풀었는데…쓰임새 공개 0.54% 불과",
+      "category": "제도",
+      "summary": "대규모 지원 계획과 달리 온실가스 배출권 거래제 개선 방향이나 산업전환에 나서지 않는 기업에 대한 조치가 구체화되지 않았다는 지적이다. ▲ 기업 감축 의무 명확히…데이터센터 RE100 조건 제시 연구소는...",
+      "source": "hansbiz.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897217",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "hansbiz.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -2141,6 +2289,32 @@
       "searchProviders": [
         "Google News RSS"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "61b0896090fbc5ef",
+      "publishedAt": "2026-12-18",
+      "title": "포항 도시 숲 '온실가스 96t 흡수'…지자체 중 최다",
+      "category": "제도",
+      "summary": "경북 포항시가 포항 철길 숲 광장 조성 사업 도시 숲을 온실가스 배출권 거래제 외부 사업 추가 승인으로... 온실가스 배출권 거래제 외부 사업은 배출권 거래제 대상이 아닌 사업자가 자발적으로 온실가스 감축 사업을...",
+      "source": "newsis.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newsis.com/view/NISX20261218_0003915500",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "nocutnews.co.kr",
+        "newsis.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -4330,7 +4504,8 @@
       "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=365508",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "배출권거래제"
       ],
       "duplicateSources": [
         "gukjenews.com",
