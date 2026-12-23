@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-23T08:16:07+09:00",
+  "generatedAt": "2026-12-23T10:24:20+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3503,
+  "itemCount": 3506,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-23",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,53 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "74c43557a06f4027",
+      "publishedAt": "2026-12-23",
+      "title": "기고/ 2027 글로벌 공급망 전망과 한국 물류산업의 전략적 대응",
+      "category": "유상경매",
+      "summary": "인증서 가격은 EU 배출권 거래제 경매가격을 기준으로 산정되며, 2027년부터 주간 평균가격이 적용되므로 탄소가격의 변동이 수입자의 구매조건과 한국 수출기업의 가격협상에도 보다 직접적으로 반영될 수 있다. 기업의...",
+      "source": "ksg.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148761",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "ksg.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "86c0215f7b6dce59",
+      "publishedAt": "2026-12-23",
+      "title": "[해외브리핑] 체코, EU ETS2 배출권 경매 연기 요청…재검토 촉구",
+      "category": "유상경매",
+      "summary": "사진=홈페이지 캡쳐 체코, EU ETS2 경매 배출권 연기 요청…재검토 촉구 체코 정부가 내년 1월... com/business/environment/czech-pm-babis-asks-eu-delay-first-auctions-new-carbon-trading-system-2026-12-22/ 싱가포르, 온실가스 ...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17884",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
     {
       "id": "f0767c3929d49ec9",
       "publishedAt": "2026-12-23",
@@ -59,6 +106,30 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "54afc66d9ba13311",
+      "publishedAt": "2026-12-23",
+      "title": "\"재무제표 너머의 신뢰를 읽다\"…임욱빈 한성대 비즈니스컨설팅학과 교...",
+      "category": "제도",
+      "summary": "특히 실적 개선에도 재무제표를 의심하는 투자자 심리, 새로운 산업 질서로서의 탄소 배출권 , AI 도입 기업의... 기업가치, 온실가스 배출량 외부 검증과 자본비용 등 회계·재무와 ESG를 결합한 탐구를 이어오고 있다. 연구...",
+      "source": "dailysmart.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134485",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "dailysmart.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "e90ab468d822c2cf",
@@ -10746,9 +10817,9 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "에너지데일리",
         "energydaily.co.kr",
         "newsdream.kr",
+        "에너지데일리",
         "ccdn.co.kr",
         "ppss.kr",
         "sisaon.co.kr",
@@ -10773,8 +10844,8 @@
         "fnnews.com"
       ],
       "searchProviders": [
-        "Google News RSS",
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "duplicateCount": 25,
       "region": "국내"
