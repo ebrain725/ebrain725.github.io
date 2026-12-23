@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-23T12:33:11+09:00",
+  "generatedAt": "2026-12-23T13:16:44+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3513,
+  "itemCount": 3514,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-23",
   "sourceCommitsScanned": 0,
@@ -144,6 +144,30 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권"
+      ],
+      "duplicateSources": [
+        "newstree.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "f19535fb33d07e9b",
+      "publishedAt": "2026-12-23",
+      "title": "‘재생에너지 늘리면 전기료 오른다’…사실일까?",
+      "category": "시장·가격",
+      "summary": "이는 재생에너지가 전력 가격을 낮추는 직접적인 요인이 되더라도 천연가스와 탄소배출권 가격 등 다른 요인이 가격의 변수가 될 수 있다는 의미다. 스페인에서는 두 지표의 변화가 더욱 뚜렷하게 맞물렸다. 2023년...",
+      "source": "newstree.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newstree.kr/article/view/ntr202612090018",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "newstree.kr"
@@ -6379,13 +6403,13 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "newspim.com",
         "todayeconomic.com",
         "lawissue.co.kr",
         "klnews.co.kr",
         "koreareport.co.kr",
         "thefirstmedia.net",
         "biztribune.co.kr",
+        "newspim.com",
         "breaknews.com",
         "socialvalue.kr",
         "bbsi.co.kr",
