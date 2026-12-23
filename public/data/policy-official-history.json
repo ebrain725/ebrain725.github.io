@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "requestedStartDate": "2015-01-01",
   "startedAt": "2026-09-09T19:46:11+09:00",
-  "generatedAt": "2026-12-23T05:00:54+09:00",
+  "generatedAt": "2026-12-24T04:40:38+09:00",
   "scope": {
     "ministry": "기후부 보도자료·공지사항: 핵심 키워드는 제목·본문, 확대 키워드는 제목으로 판정; 이전 이력 보존",
     "krx": "한국거래소 배출권시장 공지사항 일반 게시물 전체",
@@ -126,7 +126,7 @@
     {
       "source": "기후부 보도자료",
       "section": "press",
-      "requestedStartDate": "2026-10-24",
+      "requestedStartDate": "2026-10-25",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -246,14 +246,14 @@
       "pageSize": 1000,
       "pagesFetched": 1,
       "rawRows": 1000,
-      "inRangeMatchedRows": 37,
-      "itemCount": 37,
+      "inRangeMatchedRows": 38,
+      "itemCount": 38,
       "directCount": 14,
-      "relatedCount": 23,
+      "relatedCount": 24,
       "earliest": "2026-10-28",
-      "latest": "2026-12-21",
-      "oldestSeen": "2026-02-05",
-      "newestSeen": "2026-12-22",
+      "latest": "2026-12-23",
+      "oldestSeen": "2026-02-08",
+      "newestSeen": "2026-12-23",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
       "complete": true,
@@ -352,7 +352,7 @@
         "생산동향": 0,
         "가동률": 0,
         "업종별 생산": 0,
-        "온실가스": 4,
+        "온실가스": 5,
         "온실가스 배출량": 0,
         "배출량 명세서": 0,
         "명세서": 0,
@@ -372,7 +372,7 @@
     {
       "source": "기후부 공지·공고",
       "section": "notice",
-      "requestedStartDate": "2026-10-24",
+      "requestedStartDate": "2026-10-25",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -498,8 +498,8 @@
       "relatedCount": 7,
       "earliest": "2026-10-27",
       "latest": "2026-12-17",
-      "oldestSeen": "2026-08-21",
-      "newestSeen": "2026-12-22",
+      "oldestSeen": "2026-08-24",
+      "newestSeen": "2026-12-23",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
       "complete": true,
@@ -635,11 +635,11 @@
   ],
   "warnings": [],
   "coverage": {
-    "itemCount": 1746,
+    "itemCount": 1747,
     "counts": {
       "krx_notice": 316,
       "notice": 449,
-      "press": 981
+      "press": 982
     },
     "earliest": {
       "krx_notice": "2015-01-07",
@@ -649,14 +649,14 @@
     "latest": {
       "krx_notice": "2026-10-14",
       "notice": "2026-12-17",
-      "press": "2026-12-21"
+      "press": "2026-12-23"
     },
     "directCounts": {
       "press": 456,
       "notice": 230
     },
     "relatedCounts": {
-      "press": 525,
+      "press": 526,
       "notice": 219
     },
     "labels": {
@@ -666,6 +666,24 @@
     }
   },
   "items": [
+    {
+      "id": "1c8179f0cd4f8cb4",
+      "publishedAt": "2026-12-23",
+      "title": "2024년 지역 온실가스 총배출량, 전년 대비 2.3% 감소한 6억 9,020만 톤 확정",
+      "category": "제도",
+      "summary": "▷ 온실가스종합정보센터, 전국 지방정부 배출 특성 한눈에 정리 기후에너지환경부 소속 온실가스종합정보센터(센터장 최민지)는 ‘지역 온실가스 통계관리위원회’ 심의를 거쳐 2024년 지역 온실가스 총배출량(직접배출량)을 전년보다 2.3% 감소한 6억 9,020만 톤으로 확정했다고 밝혔다. 이번 통계는 ‘기후위기 대응을 위한 탄소중립·녹색성장 기본법’ 제36조에 따라 전국 245개 광역 및 시군구의 2010~2024년 배출·흡수량을 산정했다. 시도별로는 충남(1억 3,650만 톤), 전남광주(9,850만 톤), 경기(8,680만 톤) 순으로 배출량이 많았다. 전년보다 가장 많이 줄어든 곳은 발전 부문 배출이 줄어든 강원(1,650만 톤, 27.1%)이며, 경북(220만 톤)·충북(190만 톤)이 뒤를 이었다. 반면 철강·석유화학 생산이 늘어난 전남광주(280만 톤, 3.0%)와 경기(130만 톤)는 배출량이 늘었다. * 지역별 활동자료가 없어 시·도에 배분하지 못한 냉매 등 배출량(35.9백만톤, “기타”)은 그림에서 제외 ※ LULUCF(Land Use, Land-Use Change and Forestry) : 토지이용, 토지이용변화 및 임업 ※ 전남광주는 ’26.7월 출범한 전남광주통합특별시 기준으로, 전라남도와 광주광역시 배출량을 합산 ※ 2024년 국가 총배출량(691.6백만톤)과 약 1.4백만톤 차이 : 산정방법은 같으나 활동자료 구축 방식 차이 한편, 전기·열 소비와 폐기물 발생을 기준으로 따로 산정하는 간접배출량*은 2억 5,280만 톤으로, 전기·열 소비 2억 3,220만 톤(전기 2억 2,230만 톤, 열 980만 톤)과 폐기물 2,070만 톤으로, 전년 대비 각각 6.0%, 0.8% 줄었다. * 전기·열 소비 및 폐기물 발생 등 직접배출의 원인이 되는 행위 기준의 배출량으로 ‘국가 온실가스 통계’에는 산정하지 않으나, 전기·열·폐기물의 생산·소비 및 발생·처리 지역이 구분되는 특성상 ‘지역 온실가스 통계’에는 산정 경남(698천ha) (산림청 「2025 산림기본통계」) 최민지 온실가스종합정보센터장은 “최근 지역 주도의 탄소중립 이행 강화로 지역 온실가스 통계의 중요성이 높아지고 있다.”라며, “지역 배출특성을 정량적으로 파악한 지역 온실가스 배출 목록(인벤토리) 보고서를 발간하고, 지역 잠정배출량을 발표하는 등 각 지역의 배출 특성과 증감 요인에 대한 분석을 강화하고 통계 공개 범위를 확대하여 지방정부가 지역 여건에 맞는 탄소중립 감축정책을 실효성 있게 수립·이행할 수 있도록 적극 지원하겠다”라고 밝혔다. 붙임 1. 2024년 지역 온실가스 배출량(요약). 2. 2024년 지역 온실가스 배출량(확정). 3. 전문용어 설명. 끝.",
+      "source": "기후부 보도자료",
+      "sourceType": "official",
+      "section": "press",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=1000&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1917670",
+      "matchedKeywords": [
+        "온실가스"
+      ],
+      "matchedFields": [
+        "title"
+      ],
+      "keywordScope": "related"
+    },
     {
       "id": "e177db722622b84c",
       "publishedAt": "2026-12-21",
@@ -102371,8 +102389,8 @@
     }
   ],
   "collectionMode": "incremental",
-  "queryStartDate": "2026-10-24",
-  "queryEndDate": "2026-12-23",
+  "queryStartDate": "2026-10-25",
+  "queryEndDate": "2026-12-24",
   "climateKeywordExpansion": {
     "version": "2026-09-11-v1-38-topics",
     "sharedWith": "산업부 보도자료·공지사항",
@@ -102493,8 +102511,8 @@
       ]
     },
     "collectionMode": "incremental",
-    "queryStartDate": "2026-10-24",
-    "queryEndDate": "2026-12-23"
+    "queryStartDate": "2026-10-25",
+    "queryEndDate": "2026-12-24"
   },
   "policyEventTaxonomy": {
     "version": "2026-09-11-v1-user-38-events",
@@ -102508,7 +102526,7 @@
   },
   "retentionAudit": {
     "previousUnique": 1746,
-    "currentUnique": 1746,
+    "currentUnique": 1747,
     "missing": 0
   }
 }
