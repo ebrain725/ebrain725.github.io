@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-23T23:20:19+09:00",
+  "generatedAt": "2026-12-24T04:20:41+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3527,
+  "itemCount": 3528,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-23",
   "sourceCommitsScanned": 0,
@@ -299,6 +299,30 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "75dd16271229071c",
+      "publishedAt": "2026-12-23",
+      "title": "고양 킨텍스 남측 ' 탄소 제로 특화구역' 시범검토 대상지로",
+      "category": "제도",
+      "summary": "탄소 감축과 탄소 흡수, 재생에너지 생산, 자원순환 등을 통해 창출되는 환경적 가치를 정량적으로 측정하고, 향후 관련 제도와 검증 기준에 부합하는 성과를 탄소 배출권 시장 과 연계함으로써 도시의 녹색경제 기반을...",
+      "source": "mygoyang.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.mygoyang.com/news/articleView.html?idxno=91835",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "mygoyang.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "0ddd42e0ed9abcf3",
@@ -2478,9 +2502,9 @@
       ],
       "duplicateSources": [
         "kbsm.net",
+        "세명일보",
         "kyongbuk.co.kr",
         "dkilbo.com",
-        "세명일보",
         "kmib.co.kr",
         "dtnews24.com",
         "웹플러스뉴스"
@@ -6725,11 +6749,11 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "todayeconomic.com",
         "lawissue.co.kr",
         "koreareport.co.kr",
         "thefirstmedia.net",
         "biztribune.co.kr",
+        "todayeconomic.com",
         "klnews.co.kr",
         "newspim.com",
         "breaknews.com",
