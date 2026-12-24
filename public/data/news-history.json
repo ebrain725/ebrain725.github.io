@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-24T23:25:20+09:00",
+  "generatedAt": "2026-12-25T04:10:06+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 3548,
@@ -1519,13 +1519,14 @@
       ],
       "duplicateSources": [
         "기후에너지데이터뱅크",
-        "ekn.kr"
+        "ekn.kr",
+        "에너지경제신문"
       ],
       "searchProviders": [
         "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "region": "국내"
     },
     {
@@ -2962,9 +2963,9 @@
       ],
       "duplicateSources": [
         "kbsm.net",
+        "세명일보",
         "kyongbuk.co.kr",
         "dkilbo.com",
-        "세명일보",
         "kmib.co.kr",
         "dtnews24.com",
         "웹플러스뉴스"
@@ -13424,11 +13425,13 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
+        "에너지플랫폼뉴스",
         "e-platform.net"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
       "region": "국내"
