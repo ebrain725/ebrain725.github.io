@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-24T20:56:53+09:00",
+  "generatedAt": "2026-12-24T23:25:20+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 3548,
@@ -391,12 +391,14 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "경향신문",
         "khan.co.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
