@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-24T18:22:02+09:00",
+  "generatedAt": "2026-12-24T20:56:53+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3547,
+  "itemCount": 3548,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-24",
   "sourceCommitsScanned": 0,
@@ -91,7 +91,7 @@
       "publishedAt": "2026-12-24",
       "title": "포항 전기료 15.4원 인하 전망…저탄소 철강 전환 청신호",
       "category": "제도",
-      "summary": "올해 시작된 제4차 온실가스 배출권 거래제 계획기간(2026~2030년)의 배출 허용 총량이 직전 제3차 계획기간의 최초 할당계획 대비 16.8% 조정되는 등 환경 변화가 빨라지면서, 업계의 저탄소 공정 전환도 한층 탄력을...",
+      "summary": "올해 시작된 제4차 온실가스 배출권 거래제 계획기간(2026~2030년)의 배출 허용 총량이 직전 제3차 계획기간의 최초 할당계획 대비 16.8% 조정되는 등 환경 변화가 빨라지면서, 업계의 저탄소 공정 전환도 한층 탄력을 받는...",
       "source": "kbmaeil.com",
       "sourceType": "news",
       "section": "news",
@@ -373,6 +373,30 @@
       "searchProviders": [
         "Google News RSS"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "efffc41187f990f0",
+      "publishedAt": "2026-12-24",
+      "title": "[김경식의 이세계 ESG] 배출권 가격표만 손본다고 감축투자 늘까",
+      "category": "시장·가격",
+      "summary": "2040년 국가 온실가스 배출량을 2018년보다 69~80% 줄이겠다는 목표가 담겼다. 2030년 40%, 2035년 53~61%라는 기존 목표보다 한층 가파른 길이다. 그러나 선언만으로 배출이 줄 리 없다. 2015년부터 도입된 배출권 거래제가 제대로...",
+      "source": "khan.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.khan.co.kr/article/202612242013005",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "khan.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -2936,9 +2960,9 @@
       ],
       "duplicateSources": [
         "kbsm.net",
-        "세명일보",
         "kyongbuk.co.kr",
         "dkilbo.com",
+        "세명일보",
         "kmib.co.kr",
         "dtnews24.com",
         "웹플러스뉴스"
