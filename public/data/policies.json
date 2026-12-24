@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-24T08:17:58+09:00",
+  "lastSync": "2026-12-24T10:21:52+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-24T08:17:58+09:00",
+    "generatedAt": "2026-12-24T10:21:52+09:00",
     "basisLatestDate": "2026-12-15",
     "basisCount": 10,
     "source": "fallback",
@@ -1188,6 +1188,54 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "806ffc418fdacb05",
+      "publishedAt": "2026-12-24",
+      "title": "삼천리, 도시 가스 1위 넘어 종합에너지기업 도약…탄소중립으로 미래사...",
+      "category": "제도",
+      "summary": "탄소 배출권 사업 역시 새로운 사업 영역이다. 산업체가 기존 유류 연료를 도시 가스 로 전환할 때 발생하는 온실가스 감축량을 인증받을 수 있도록 지원하고 있다. 관련 컨설팅까지 사업 범위에 포함하면서 에너지 공급을...",
+      "source": "megaeconomy.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570737354829",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "megaeconomy.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "0bfbe595217b5b07",
+      "publishedAt": "2026-12-24",
+      "title": "비트버니 퀴즈 12월 24일 정답은",
+      "category": "제도",
+      "summary": "' 비트버니 퀴즈 12월 24일 정답은 바로 ' 배출권거래제 '이다. 한편 최근 스마트폰의 앱을 이용한 '앱테크'가 인기를 끌고 있다. 앱테크란 '애플리케이션(Application)'과 '재테크(Tech)'의 합성어로, 스마트폰 앱을 활용해...",
+      "source": "namdonews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.namdonews.com/news/articleView.html?idxno=933044",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "namdonews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -8344,8 +8392,8 @@
       "duplicateSources": [
         "lawissue.co.kr",
         "koreareport.co.kr",
-        "thefirstmedia.net",
         "biztribune.co.kr",
+        "thefirstmedia.net",
         "todayeconomic.com",
         "klnews.co.kr",
         "newspim.com",
@@ -9713,6 +9761,30 @@
       ],
       "duplicateCount": 1,
       "region": "해외"
+    },
+    {
+      "id": "30ca337d3f70d0bb",
+      "publishedAt": "2026-12-15",
+      "title": "CFS, 온실가스 감축· 탄소 자산 관리 추진…'친환경 물류체계 구축' 속도",
+      "category": "제도",
+      "summary": "이번 협약은 물류·공급망 전반의 온실가스 감축 기반을 넓히고 탄소배출권 및 탄소크레딧 확보·활용을 위한 협력 방안을 모색하기 위해 마련됐다. 협약에 따라 양사는 ▲공급망 온실가스 감축사업 공동 추진 ▲내부...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17778",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
     },
     {
       "id": "fd149fff154c0fb7",
@@ -322984,10 +323056,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-24T08:18:02+09:00",
-    "itemCount": 3534,
-    "archiveBefore": 3528,
-    "currentBefore": 3281,
+    "lastMergedAt": "2026-12-24T10:21:55+09:00",
+    "itemCount": 3537,
+    "archiveBefore": 3534,
+    "currentBefore": 3284,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
