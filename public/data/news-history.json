@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-25T13:15:56+09:00",
+  "generatedAt": "2026-12-25T15:20:16+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3549,
+  "itemCount": 3550,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-25",
   "sourceCommitsScanned": 0,
@@ -29,6 +29,30 @@
       ],
       "duplicateSources": [
         "naeil.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "2259c6c4d7f4c2a0",
+      "publishedAt": "2026-12-25",
+      "title": "[ESG경영 사례분석] 신한투자증권, 이선훈의 지배구조 혁신…비상장 증...",
+      "category": "시장·가격",
+      "summary": "■ 환경= 온실가스 7.8%·금융배출량 3.8% 감축…재생에너지 비중 54% 환경 부문에서는 자체 사업장과 금융... 2021년 탄소 배출권 시장조성자로 선정된 이후 시장조성 역할도 이어가고 있으며, 지난해 배출권 거래량은...",
+      "source": "news2day.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.news2day.co.kr/article/20261222500107",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "news2day.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
