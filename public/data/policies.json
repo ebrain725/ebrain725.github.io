@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-25T12:21:21+09:00",
+  "lastSync": "2026-12-25T13:15:53+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-25T12:21:21+09:00",
+    "generatedAt": "2026-12-25T13:15:53+09:00",
     "basisLatestDate": "2026-12-15",
     "basisCount": 10,
     "source": "fallback",
@@ -1143,6 +1143,30 @@
     }
   ],
   "items": [
+    {
+      "id": "7d18475c1ac656ce",
+      "publishedAt": "2026-12-25",
+      "title": "한성대 임욱빈 교수, 제8회 KAA-한경 언론상 수상",
+      "category": "제도",
+      "summary": "특히 재무제표의 신뢰성, 탄소 배출권 시장과 기업 경쟁력, 인공지능(AI) 도입에 따른 이사회의 책임... 기업가치, 온실가스 배출 정보의 외부 검증과 자본비용 등에 관한 연구를 수행하고 있다. 임욱빈 교수는 “회계학은...",
+      "source": "naeil.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.naeil.com/news/read/613655?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "naeil.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "3c8c4c0a94c96378",
       "publishedAt": "2026-12-24",
@@ -323368,10 +323392,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-25T12:21:24+09:00",
-    "itemCount": 3548,
+    "lastMergedAt": "2026-12-25T13:15:56+09:00",
+    "itemCount": 3549,
     "archiveBefore": 3548,
-    "currentBefore": 3295,
+    "currentBefore": 3296,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {

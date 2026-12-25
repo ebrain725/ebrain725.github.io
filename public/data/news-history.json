@@ -1,17 +1,41 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-25T12:21:24+09:00",
+  "generatedAt": "2026-12-25T13:15:56+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3548,
+  "itemCount": 3549,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-24",
+  "latestPublishedAt": "2026-12-25",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "7d18475c1ac656ce",
+      "publishedAt": "2026-12-25",
+      "title": "한성대 임욱빈 교수, 제8회 KAA-한경 언론상 수상",
+      "category": "제도",
+      "summary": "특히 재무제표의 신뢰성, 탄소 배출권 시장과 기업 경쟁력, 인공지능(AI) 도입에 따른 이사회의 책임... 기업가치, 온실가스 배출 정보의 외부 검증과 자본비용 등에 관한 연구를 수행하고 있다. 임욱빈 교수는 “회계학은...",
+      "source": "naeil.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.naeil.com/news/read/613655?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "naeil.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "3c8c4c0a94c96378",
       "publishedAt": "2026-12-24",
