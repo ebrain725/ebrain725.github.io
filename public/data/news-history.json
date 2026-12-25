@@ -1,17 +1,41 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-26T03:58:33+09:00",
+  "generatedAt": "2026-12-26T08:15:12+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3550,
+  "itemCount": 3551,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-25",
+  "latestPublishedAt": "2026-12-26",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "b0de8b4bef677e65",
+      "publishedAt": "2026-12-26",
+      "title": "[다음주 재정경제부 등 경제부처 일정]",
+      "category": "시장안정",
+      "summary": "(10:00) ※ 온실가스 배출권 가격 급등락 막는'한국형 시장안정화예비분' 내년 본격 시행(16:30) *12월29일(화) ▲10:00 장관 국무회의(정부세종청사) ▲10:30 차관 제11차 재정투자평가위원회(비공개) ▲12:00 차관...",
+      "source": "einfomax.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451339",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "einfomax.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "7d18475c1ac656ce",
       "publishedAt": "2026-12-25",
@@ -2807,12 +2831,14 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "글로벌이코노믹",
         "g-enews.com"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "해외"
     },
     {
