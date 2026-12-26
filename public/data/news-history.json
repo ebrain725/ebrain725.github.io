@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-26T08:15:12+09:00",
+  "generatedAt": "2026-12-26T10:18:10+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3551,
+  "itemCount": 3552,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-26",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,30 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "dbc7220544fdbe52",
+      "publishedAt": "2026-12-26",
+      "title": "[청년발언대] 폭염·홍수 넘어 건강·일자리까지 흔드는 '온난화'…한국...",
+      "category": "제도",
+      "summary": "있다 ◆ 온실가스 가 바꾸는 지구의 기온 지구온난화는 대기 중 온실가스 농도가 높아져 지표에서 방출되는... 다만 배출권 거래제 등 핵심 규제를 감축목표의 하한인 53%에 연동한 점을 두고, 녹색당은 감축 부담을 미래...",
+      "source": "youthdaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=231639",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "youthdaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "b0de8b4bef677e65",
       "publishedAt": "2026-12-26",
@@ -221,11 +245,13 @@
       "matchedKeywords": [
         "탄소시장"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "duplicateSources": [
+        "동아일보",
         "donga.com"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
       "region": "국내"
