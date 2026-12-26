@@ -1,17 +1,41 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-26T22:42:59+09:00",
+  "generatedAt": "2026-12-27T02:52:58+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3558,
+  "itemCount": 3559,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-26",
+  "latestPublishedAt": "2026-12-27",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "c614e043a1a00180",
+      "publishedAt": "2026-12-27",
+      "title": "체코, 탈석탄 속도 '지역난방 현대화'에 12조원 투입...韓기업에 기회",
+      "category": "제도",
+      "summary": "지난해 지역난방의 석탄 비중은 47.5%로 절반에 육박했으나 탄소 배출권 비용 부담과 노후화로 2017년(59.4%)보다 감소했다. 같은 기간 바이오매스는 6.4%에서 13.9%로 늘었고, 폐열 활용 열공급량도 전년 대비 56...",
+      "source": "theguru.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.theguru.co.kr/news/article.html?no=111399",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "theguru.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "11e1534d051d79b3",
       "publishedAt": "2026-12-26",
@@ -7429,9 +7453,9 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "lawissue.co.kr",
         "koreareport.co.kr",
         "biztribune.co.kr",
+        "lawissue.co.kr",
         "thefirstmedia.net",
         "todayeconomic.com",
         "klnews.co.kr",
