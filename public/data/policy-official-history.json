@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "requestedStartDate": "2015-01-01",
   "startedAt": "2026-09-09T19:46:11+09:00",
-  "generatedAt": "2026-12-25T04:37:18+09:00",
+  "generatedAt": "2026-12-27T03:16:05+09:00",
   "scope": {
     "ministry": "기후부 보도자료·공지사항: 핵심 키워드는 제목·본문, 확대 키워드는 제목으로 판정; 이전 이력 보존",
     "krx": "한국거래소 배출권시장 공지사항 일반 게시물 전체",
@@ -126,7 +126,7 @@
     {
       "source": "기후부 보도자료",
       "section": "press",
-      "requestedStartDate": "2026-10-26",
+      "requestedStartDate": "2026-10-28",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -372,7 +372,7 @@
     {
       "source": "기후부 공지·공고",
       "section": "notice",
-      "requestedStartDate": "2026-10-26",
+      "requestedStartDate": "2026-10-28",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -492,11 +492,11 @@
       "pageSize": 200,
       "pagesFetched": 1,
       "rawRows": 200,
-      "inRangeMatchedRows": 14,
-      "itemCount": 14,
+      "inRangeMatchedRows": 13,
+      "itemCount": 13,
       "directCount": 6,
-      "relatedCount": 8,
-      "earliest": "2026-10-27",
+      "relatedCount": 7,
+      "earliest": "2026-10-28",
       "latest": "2026-12-24",
       "oldestSeen": "2026-09-01",
       "newestSeen": "2026-12-24",
@@ -598,7 +598,7 @@
         "생산동향": 0,
         "가동률": 0,
         "업종별 생산": 0,
-        "온실가스": 3,
+        "온실가스": 2,
         "온실가스 배출량": 0,
         "배출량 명세서": 0,
         "명세서": 0,
@@ -682,7 +682,28 @@
       "matchedFields": [
         "title"
       ],
-      "keywordScope": "related"
+      "keywordScope": "related",
+      "eventMatches": [
+        {
+          "id": "renewables_rps",
+          "label": "재생에너지·RPS",
+          "scope": "related",
+          "matchedTerms": [
+            "재생에너지"
+          ],
+          "matchedFields": [
+            "title"
+          ]
+        }
+      ],
+      "eventIds": [
+        "renewables_rps"
+      ],
+      "eventTypes": [
+        "재생에너지·RPS"
+      ],
+      "eventPrimary": "재생에너지·RPS",
+      "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
       "id": "1c8179f0cd4f8cb4",
@@ -102430,8 +102451,8 @@
     }
   ],
   "collectionMode": "incremental",
-  "queryStartDate": "2026-10-26",
-  "queryEndDate": "2026-12-25",
+  "queryStartDate": "2026-10-28",
+  "queryEndDate": "2026-12-27",
   "climateKeywordExpansion": {
     "version": "2026-09-11-v1-38-topics",
     "sharedWith": "산업부 보도자료·공지사항",
@@ -102552,8 +102573,8 @@
       ]
     },
     "collectionMode": "incremental",
-    "queryStartDate": "2026-10-26",
-    "queryEndDate": "2026-12-25"
+    "queryStartDate": "2026-10-28",
+    "queryEndDate": "2026-12-27"
   },
   "policyEventTaxonomy": {
     "version": "2026-09-11-v1-user-38-events",
@@ -102566,7 +102587,7 @@
     "krxRule": "배출권시장 전용 공지 전체를 direct로 보존하고 세부 이벤트를 태깅"
   },
   "retentionAudit": {
-    "previousUnique": 1747,
+    "previousUnique": 1748,
     "currentUnique": 1748,
     "missing": 0
   }
