@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-27T02:52:58+09:00",
+  "generatedAt": "2026-12-27T08:19:19+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3559,
+  "itemCount": 3560,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-27",
   "sourceCommitsScanned": 0,
@@ -29,6 +29,30 @@
       ],
       "duplicateSources": [
         "theguru.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "43d9fe74f898b353",
+      "publishedAt": "2026-12-27",
+      "title": "공시 의무화 앞둔 '보이지 않는 탄소' 스코프 3, 먼저 계산해 보니 18배...",
+      "category": "제도",
+      "summary": "배출권 거래제라고 해서 기업들이 배출하는 탄소 배출량을 측정하는 거에 대한 검증도 하고 있고요. 또 감축... 또 이걸 가지고 배출량을 산정하는 기준들에 대한 부분들도 GHG( 온실가스 ) 프로토콜이라는 국제 기준에서도...",
+      "source": "nocutnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.nocutnews.co.kr/news/6627317?utm_source=naver&utm_medium=article&utm_campaign=20261227050047",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "nocutnews.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
