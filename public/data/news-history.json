@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-26T13:19:14+09:00",
+  "generatedAt": "2026-12-26T15:19:37+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3555,
+  "itemCount": 3556,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-26",
   "sourceCommitsScanned": 0,
@@ -543,6 +543,29 @@
         "Google News RSS"
       ],
       "region": "국내"
+    },
+    {
+      "id": "d42cf18102241538",
+      "publishedAt": "2026-12-24",
+      "title": "[박윤옥 논설위원] 늘어난 규칙, 비어 있는 책임",
+      "category": "제도",
+      "summary": "유럽은 해운사가 올해 배출분부터 적용 대상 배출량 전부에 해당하는 배출권 을 내도록 했고, 이 비용은 할증료로 운임에 얹히고 있다. 국제 합의가 늦어질수록 지역별 규제의 청구서는 수출기업에 먼저 날아온다. 이 모든...",
+      "source": "ilyoseoul.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527008",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "ilyoseoul.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "해외"
     },
     {
       "id": "efffc41187f990f0",
