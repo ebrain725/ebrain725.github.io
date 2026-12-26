@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-26T20:18:50+09:00",
+  "generatedAt": "2026-12-26T22:42:59+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3557,
+  "itemCount": 3558,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-26",
   "sourceCommitsScanned": 0,
@@ -30,6 +30,31 @@
       ],
       "duplicateSources": [
         "gukjenews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "ecda9f8e5b95f3c0",
+      "publishedAt": "2026-12-26",
+      "title": "한국석회석신소재연구소, '탄소 중립 전환 컨설팅'",
+      "category": "제도",
+      "summary": "온실가스 배출권 거래제 대응 방안, 산업 부산물 처리 방법 등을 안내했다. 연구소는 기업별 기술 수요에 맞는... 이번 참여 기업들은 이번 컨설팅이 자사에 적합한 정부 지원사업을 찾고 배출권 거래제 등 관련 제도를...",
+      "source": "ccdailynews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2458520",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "ccdailynews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
