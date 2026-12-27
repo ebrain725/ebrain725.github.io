@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-27T13:19:35+09:00",
+  "generatedAt": "2026-12-27T15:20:04+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3569,
+  "itemCount": 3572,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-27",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,33 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "18641450ed3b7c25",
+      "publishedAt": "2026-12-27",
+      "title": "한국석회석신소재연구소, 충북 석회·시멘트 기업 대상 '탄소중립 맞춤...",
+      "category": "제도",
+      "summary": "이번 컨설팅에서는 기업별 경영·기술 분야 애로사항을 파악하고 친환경 인증 취득 절차, 온실가스 배출권 거... ㈜규조토월드를 비롯한 참여 기업들은 이번 컨설팅이 자사에 적합한 정부 지원사업 탐색과 배출권 거래제 등...",
+      "source": "inews365.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.inews365.com/news/article.html?no=949489",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "inews365.com",
+        "cctimes.kr",
+        "dynews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 3,
+      "region": "국내"
+    },
     {
       "id": "c614e043a1a00180",
       "publishedAt": "2026-12-27",
@@ -61,6 +88,29 @@
       "region": "해외"
     },
     {
+      "id": "9343f9abc9d2aba7",
+      "publishedAt": "2026-12-27",
+      "title": "세계 화석연료 CO₂ 배출 0.4% 감소 전망…산림 훼손에 전체 배출은 증가",
+      "category": "제도",
+      "summary": "정부는 2035년까지 국가 온실가스 순배출량을 2018년 대비 53~61% 줄인다는 목표를 확정했다. 기후부에 따르면 2030년 감축목표 달성을 위해서도 2025년 수준에서 1억4900만t을 추가 감축해야 한다. 발전 부문 배출권 ...",
+      "source": "dailyt.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dailyt.co.kr/article/view/dlt202612270001",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "dailyt.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "abb6996121ebb13d",
       "publishedAt": "2026-12-27",
       "title": "녹색기업 해외 진출에 70억원 지원…과제당 최대 5억원",
@@ -82,6 +132,31 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "aa64f15854bf02ee",
+      "publishedAt": "2026-12-27",
+      "title": "녹색기술 해외 실증에 70억 원… 과제당 지원 한도 5억 원으로",
+      "category": "제도",
+      "summary": "일본에서는 자스텍엠이 운송트럭 150대에 탄소 배출량 측정 단말기를 달아 안전성 검사를 통과했다. 이 회사는 일본 국책연구기관의 700억 원 규모 실증사업과 운송 분야 배출권거래제(GX-ETS) 시장 진입을 추진하고 있다....",
+      "source": "weeklytrade.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=107&item=&no=102916",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "weeklytrade.co.kr",
+        "mtnews.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
       "region": "해외"
     },
     {
