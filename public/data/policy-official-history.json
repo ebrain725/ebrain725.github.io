@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "requestedStartDate": "2015-01-01",
   "startedAt": "2026-09-09T19:46:11+09:00",
-  "generatedAt": "2026-12-27T03:16:05+09:00",
+  "generatedAt": "2026-12-28T03:32:45+09:00",
   "scope": {
     "ministry": "기후부 보도자료·공지사항: 핵심 키워드는 제목·본문, 확대 키워드는 제목으로 판정; 이전 이력 보존",
     "krx": "한국거래소 배출권시장 공지사항 일반 게시물 전체",
@@ -126,7 +126,7 @@
     {
       "source": "기후부 보도자료",
       "section": "press",
-      "requestedStartDate": "2026-10-28",
+      "requestedStartDate": "2026-10-29",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -250,18 +250,18 @@
       "itemCount": 38,
       "directCount": 14,
       "relatedCount": 24,
-      "earliest": "2026-10-28",
-      "latest": "2026-12-23",
-      "oldestSeen": "2026-02-08",
-      "newestSeen": "2026-12-24",
+      "earliest": "2026-10-29",
+      "latest": "2026-12-27",
+      "oldestSeen": "2026-02-10",
+      "newestSeen": "2026-12-27",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
       "complete": true,
       "keywordHits": {
-        "배출권": 5,
-        "배출권거래제": 5,
+        "배출권": 6,
+        "배출권거래제": 6,
         "K-ETS": 2,
-        "ETS": 3,
+        "ETS": 4,
         "할당계획": 1,
         "할당량": 1,
         "배출허용총량": 1,
@@ -294,7 +294,7 @@
         "대량 매도": 0,
         "보유물량 출회": 0,
         "시장참여자": 1,
-        "시장조성": 1,
+        "시장조성": 0,
         "시장조성자": 0,
         "EU ETS": 0,
         "EUA": 0,
@@ -372,7 +372,7 @@
     {
       "source": "기후부 공지·공고",
       "section": "notice",
-      "requestedStartDate": "2026-10-28",
+      "requestedStartDate": "2026-10-29",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -492,11 +492,11 @@
       "pageSize": 200,
       "pagesFetched": 1,
       "rawRows": 200,
-      "inRangeMatchedRows": 13,
-      "itemCount": 13,
+      "inRangeMatchedRows": 12,
+      "itemCount": 12,
       "directCount": 6,
-      "relatedCount": 7,
-      "earliest": "2026-10-28",
+      "relatedCount": 6,
+      "earliest": "2026-10-30",
       "latest": "2026-12-24",
       "oldestSeen": "2026-09-01",
       "newestSeen": "2026-12-24",
@@ -558,7 +558,7 @@
         "SMP": 0,
         "계통한계가격": 0,
         "원자력발전": 0,
-        "원전": 1,
+        "원전": 0,
         "재생에너지": 4,
         "신재생에너지": 0,
         "RPS": 0,
@@ -635,11 +635,11 @@
   ],
   "warnings": [],
   "coverage": {
-    "itemCount": 1748,
+    "itemCount": 1749,
     "counts": {
       "krx_notice": 316,
       "notice": 450,
-      "press": 982
+      "press": 983
     },
     "earliest": {
       "krx_notice": "2015-01-07",
@@ -649,10 +649,10 @@
     "latest": {
       "krx_notice": "2026-10-14",
       "notice": "2026-12-24",
-      "press": "2026-12-23"
+      "press": "2026-12-27"
     },
     "directCounts": {
-      "press": 456,
+      "press": 457,
       "notice": 230
     },
     "relatedCounts": {
@@ -666,6 +666,50 @@
     }
   },
   "items": [
+    {
+      "id": "e13236e3ce1004bf",
+      "publishedAt": "2026-12-27",
+      "title": "70억 원 규모로 ‘2027년 케이-녹색기술 해외 현지실증’ 신규 모집",
+      "category": "제도",
+      "summary": "▷ 12월 28일부터 신규 과제 접수… 2027년 1월 6일 온라인 사업설명회 개최 ▷ 과제당 최대 보조금액을 5억 원으로 상향, ‘패키지형 기술융합’ 발굴 본격화 ▷ 올해 수출 실적 약 2,100억 원(전년 대비 129%)… 대형 본사업 수주 가시화 기후에너지환경부(장관 김성환)와 한국환경산업기술원(원장 남광우)은 국내 우수 녹색기업의 해외 진출을 지원하는 ‘2027년 녹색기술 해외 현지실증 지원사업’의 신규 과제를 올해(2026년) 12월 28일부터 내년(2027년) 1월 29일까지 모집한다고 밝혔다. 이번 지원사업의 예산은 총 70억 원 규모이며, 공고 세부 내용은 모집일부터 한국환경산업기술원 누리집(keiti.re.kr)에서 확인할 수 있다. 참여 희망 기업을 위한 온라인 사업설명회는 내년 1월 6일 오후 2시에 화상회의(줌, Zoom) 방식으로 개최되며, 접속 링크는 공고문에서 확인 가능하다. ‘녹색기술 해외 현지실증 지원사업’은 녹색기술의 특성상 해외 구매처(바이어)의 현지 검증 요구가 높은 점을 고려하여, 국내 중소·중견기업의 현지 실증 설비 구축·운영, 현지 인허가·인증·특허 확보 등을 지원하는 사업이다. 선정 기업은 국고보조금 외에도, 해외 진출 시 애로가 큰 통관·관세, 회계, 해외 특허 등 ‘3대 적극행정 상담(컨설팅)’도 받을 수 있다. 내년에는 고난도 현지실증에 역량을 집중하고자 과제당 지원 한도를 기존 4억 5천만 원에서 최대 5억 원으로 상향한다. 아울러 해외 발주처가 단일 기술이 아닌 통합 솔루션을 요구하는 추세에 맞춰 이종 기술 간 ‘한묶음(패키지)형 기술융합 과제’ 발굴에도 본격 착수한다. 실제로 올해 중소 녹색기업인 비티이의 베트남 구매처가 현지 산업단지를 구축하는 과정에서 식수 공급과 그린수소 생산용 초순수 확보 수요가 동시에 제기됐다. 이에 기후에너지환경부와 한국환경산업기술원은 수처리 수행기업과 수소생산 수행기업 간 기술융합형 컨소시엄을 구성해 공동 대응을 추진하고 있다. 이 지원사업은 매년 가파른 수출 성장세를 이어가며 국내 녹색기업의 해외 진출 교두보 역할을 하고 있다. 올해 11월 말 기준 수출 실적은 전년(1,624억 원) 대비 약 129% 성장한 약 2,100억 원으로 역대 최대치를 기록했으며, 최근 5년간('22~'26년) 누적 수출액은 6,780억 원에 이른다. 특히 올해는 3대 적극행정 상담을 통해 총 12억 9천만 원의 비용을 절감하고, 수입통관 지연이나 행정 오류로 인한 사업 차질을 사전에 예방했다. 올해 지원한 34개 과제 가운데 베트남, 일본 등 5건*의 주요 현장에서는 대형 본사업 수주로 이어지는 성과도 기대되고 있다. ①바이오나노코리아: 베트남에서 왕겨재 기반 저온·상압 실리카 생산 기술을 입증하고, 1,000억 원 규모의 플랜트 사업을 추진 중 ②오투엔비: 베트남에서 전기흡착식(MCDI*) 정수장치(100t/일)를 실증하며, 현지 지자체 및 기업과 정수장 인수 및 생수 사업을 협의 중 * Membrane Capacitive Deionization, 막 전기흡착식 탈염 기술 ③비티이: 베트남 닌투언성 리조트에 독립형 그린수소 생산·저장·충전 인프라를 실증하고, 현지 재생에너지 분야 대기업과 수소 관련 후속사업(2MW, 200억원 규모)을 협의 중 ④자스텍엠: 일본 운송트럭 150대에 탄소배출량 측정 단말기를 장착해 안전성 검사를 통과했으며, 일본 국책연구기관의 700억 원 규모 실증사업 및 운송분야 배출권거래제(GX-ETS) 시장 진입을 추진 중 ⑤리셋컴퍼니: 일본 야마구치현에서 무인 폐 태양광 패널 자동 해체 로봇을 시연하고, 현지 재활용 전문기업과 대리점 유통 계약을 추진 중 김지영 기후에너지환경부 국제협력관은 “현지 실증은 녹색기술 해외 진출의 필수 관문이자 강력한 무기”라며, “올해의 수출 성과와 기술융합 협업 모델을 발판 삼아 ‘팀 코리아’의 진출을 더욱 확대할 계획인 만큼, 이번신규 공모에 유망 녹색산업체의 많은 도전을 기대한다”라고 밝혔다. 붙임 2027년 녹색기술 해외 현지실증 지원사업 개요. 끝.",
+      "source": "기후부 보도자료",
+      "sourceType": "official",
+      "section": "press",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10598&orgCd=&boardMasterId=939&boardId=1918210",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "ETS"
+      ],
+      "matchedFields": [
+        "content",
+        "evidence"
+      ],
+      "keywordScope": "direct",
+      "eventMatches": [
+        {
+          "id": "ets_system",
+          "label": "배출권·배출권거래제·ETS",
+          "scope": "direct",
+          "matchedTerms": [
+            "배출권",
+            "배출권거래제"
+          ],
+          "matchedFields": [
+            "content",
+            "evidence"
+          ]
+        }
+      ],
+      "eventIds": [
+        "ets_system"
+      ],
+      "eventTypes": [
+        "배출권·배출권거래제·ETS"
+      ],
+      "eventPrimary": "배출권·배출권거래제·ETS",
+      "taxonomyVersion": "2026-09-11-v1-user-38-events"
+    },
     {
       "id": "828faf24403a32b0",
       "publishedAt": "2026-12-24",
@@ -2723,7 +2767,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "c67b544ee0092c46",
+      "id": "d722d915d16e0a53",
       "publishedAt": "2026-11-11",
       "title": "「배출권선물 도입을 위한 배출권거래법령 마련 및 자본시장법 정합성 확보 연구」 입찰 공고",
       "category": "제도",
@@ -2731,7 +2775,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1906260",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1906260",
       "matchedKeywords": [
         "배출권"
       ],
@@ -18760,7 +18804,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "59c187c1846bd4fd",
+      "id": "1754468216cbfcf5",
       "publishedAt": "2025-11-26",
       "title": "배출권 거래 시장 참여자별 배출권 보유 한도 공고",
       "category": "제도",
@@ -18768,7 +18812,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1823160",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1823160",
       "matchedKeywords": [
         "시장참여자",
         "시장 참여자",
@@ -21568,7 +21612,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "0873155641698fe5",
+      "id": "08410269414fbf10",
       "publishedAt": "2025-09-26",
       "title": "제4차 계획기간 국가 배출권 할당계획(안) 설명회 개최 공고",
       "category": "제도",
@@ -21576,7 +21620,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1768870",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1768870",
       "matchedKeywords": [
         "할당계획",
         "할당대상업체",
@@ -22170,7 +22214,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "5cf0d1575746981f",
+      "id": "5f579d1e8fa62b44",
       "publishedAt": "2025-09-10",
       "title": "배출권거래법 위반에 따른 과태료 부과 고지서 공시송달",
       "category": "제도",
@@ -22178,7 +22222,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1764950",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1764950",
       "matchedKeywords": [
         "배출권",
         "온실가스 배출권"
@@ -22590,7 +22634,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "70ce79175ffcc841",
+      "id": "23bf824129393836",
       "publishedAt": "2025-08-29",
       "title": "제4차 계획기간 국가 배출권 할당계획(안) 및 제3차 계획기간 국가 배출권 할당계획 변경(안) 공청회 개최 공고(내용 추가)",
       "category": "제도",
@@ -22598,7 +22642,7 @@
       "source": "기후부 공지·공고",
       "sourceType": "official",
       "section": "notice",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1761570",
+      "url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C&menuId=10524&orgCd=&boardMasterId=39&boardId=1761570",
       "matchedKeywords": [
         "할당계획",
         "배출허용총량",
@@ -102451,8 +102495,8 @@
     }
   ],
   "collectionMode": "incremental",
-  "queryStartDate": "2026-10-28",
-  "queryEndDate": "2026-12-27",
+  "queryStartDate": "2026-10-29",
+  "queryEndDate": "2026-12-28",
   "climateKeywordExpansion": {
     "version": "2026-09-11-v1-38-topics",
     "sharedWith": "산업부 보도자료·공지사항",
@@ -102573,8 +102617,8 @@
       ]
     },
     "collectionMode": "incremental",
-    "queryStartDate": "2026-10-28",
-    "queryEndDate": "2026-12-27"
+    "queryStartDate": "2026-10-29",
+    "queryEndDate": "2026-12-28"
   },
   "policyEventTaxonomy": {
     "version": "2026-09-11-v1-user-38-events",
@@ -102587,8 +102631,8 @@
     "krxRule": "배출권시장 전용 공지 전체를 direct로 보존하고 세부 이벤트를 태깅"
   },
   "retentionAudit": {
-    "previousUnique": 1748,
-    "currentUnique": 1748,
+    "previousUnique": 1749,
+    "currentUnique": 1749,
     "missing": 0
   }
 }
