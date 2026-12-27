@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-27T18:17:53+09:00",
+  "generatedAt": "2026-12-27T20:27:24+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 3575,
@@ -174,13 +174,15 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "e-platform.net",
         "weeklytrade.co.kr",
-        "mtnews.net"
+        "mtnews.net",
+        "etnews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 4,
       "region": "해외"
     },
     {
