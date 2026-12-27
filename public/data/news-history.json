@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-27T10:16:48+09:00",
+  "generatedAt": "2026-12-27T13:19:35+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3563,
+  "itemCount": 3569,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-27",
   "sourceCommitsScanned": 0,
@@ -53,6 +53,30 @@
       ],
       "duplicateSources": [
         "news2day.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "abb6996121ebb13d",
+      "publishedAt": "2026-12-27",
+      "title": "녹색기업 해외 진출에 70억원 지원…과제당 최대 5억원",
+      "category": "제도",
+      "summary": "일본에서는 자스텍엠이 700억원 규모의 실증사업과 운송 분야 배출권 거래제 시장 진입을 추진한다. 리셋컴퍼니는 폐태양광 패널 자동 해체 로봇의 현지 유통 계약을 모색 중이다. 사업 세부 내용은 모집일부터...",
+      "source": "dailian.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dailian.co.kr/news/view/1732194/?sc=Naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "dailian.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -111,6 +135,30 @@
       "region": "국내"
     },
     {
+      "id": "35f73b0b7cd4b5d1",
+      "publishedAt": "2026-12-27",
+      "title": "거래소·예탁원 이전 효과 이어질까…부산 금융중심지 도약은 '진행형'",
+      "category": "제도",
+      "summary": "한국거래소는 부산을 중심으로 파생상품 시장 을 비롯해 석유전자상거래 시장 , 금현물 시장 , 탄소 배출권 시장 등을 운영하며 금융 인프라를 확충했다. 청산결제본부와 장외파생상품 거래정보저장소(TR)도 부산에 구축했다....",
+      "source": "g-enews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.g-enews.com/view.php?ud=202612241331107007153ddfb15a_1",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "g-enews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "ad2f43cd4f3ad850",
       "publishedAt": "2026-12-27",
       "title": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 28일 ~ 1월 1일)",
@@ -133,6 +181,101 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "5427c1cda3f2b8f6",
+      "publishedAt": "2026-12-27",
+      "title": "[기후테크 현장을 가다] 한국전력기술, 바다로 나간 원전…해양 SMR '반...",
+      "category": "제도",
+      "summary": "세계적인 경쟁력을 확보한 우리나라 원자력과 조선산업의 기술을 융합해 글로벌 해양 탈 탄소 시장 을 선점하는 것이 목표다. 한국전력기술이 독자 개발 중인 해양 소형모듈원자로(SMR) '반디(BANDI)'가 주인공이다. 수십...",
+      "source": "etnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etnews.com/20261227000012",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "etnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "cb8fd81f6ebe73ff",
+      "publishedAt": "2026-12-27",
+      "title": "[기획]\"이상기후 일상화, 생산·공급망 관리체계 재편해야\"",
+      "category": "제도",
+      "summary": "이시형 대한상공회의소 과장은 \"그동안 기업들이 배출권 거래제와 ESG(환경·사회·지배구조) 공시 등 제도적 변화에 대응하는 데 주력했다면, 앞으로는 실제 기후변화에 따른 물리적 위험을 줄이는 데에도 역량을 집중해야...",
+      "source": "m-i.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035168",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "m-i.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "be823c536dcc7745",
+      "publishedAt": "2026-12-27",
+      "title": "K-철강, 수출 비용 변수 예고..EU, 내년 2월 탄소배출 인증서 판매",
+      "category": "유상경매",
+      "summary": "올해 수입 물량에 적용되는 인증서 단가는 EU 배출권거래제 (EU ETS)의 분기별 경매가격을 기준으로 책정된다. EU 집행위원회가 공개한 이산화탄소 1t당 인증서 가격은 올해 1분기 75.36유로에서 2분기 75.28유로로 소폭...",
+      "source": "kpenews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://kpenews.com/View.aspx?No=4375383",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "kpenews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "d60dcfa979be7033",
+      "publishedAt": "2026-12-27",
+      "title": "K-녹색기술 수출 2100억원 역대 최대…정부, 해외 실증에 70억원 투입",
+      "category": "제도",
+      "summary": "일본 국책연구기관의 700억원 규모 실증사업 참여와 운송 분야 배출권거래제(GX- ETS ) 시장 진입을 추진한다. 리셋컴퍼니는 일본 야마구치현에서 무인 폐태양광 패널 자동 해체 로봇을 시연하고 현지 재활용 전문기업과...",
+      "source": "etnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etnews.com/20261226000003",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "etnews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "11e1534d051d79b3",
@@ -4099,7 +4242,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "배출권거래제"
+        "배출권거래제",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "esgeconomy.com",
