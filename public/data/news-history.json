@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-27T20:27:24+09:00",
+  "generatedAt": "2026-12-27T22:56:47+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3575,
+  "itemCount": 3576,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-27",
   "sourceCommitsScanned": 0,
@@ -252,6 +252,30 @@
       ],
       "duplicateSources": [
         "g-enews.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "96700b7736856604",
+      "publishedAt": "2026-12-27",
+      "title": "[한국보건산업진흥원 2026년 창업도약패키지 선정기업] 아파트 등 공동...",
+      "category": "제도",
+      "summary": "향후에는 충전 데이터를 활용한 자발적 탄소 배출권 사업 및 스마트 차징·VPP(가상발전소) 등 신규 에너지... 탄소 배출권 발행 사업을 본격 가동할 계획이다. 나아가 VPP(가상발전소), 스마트 차징 등 전력망 안정화에...",
+      "source": "magazine.hankyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://magazine.hankyung.com/job-joy/article/202612262715d",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "magazine.hankyung.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
