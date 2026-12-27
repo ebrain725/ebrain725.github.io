@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-28T03:18:21+09:00",
+  "generatedAt": "2026-12-28T08:15:31+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3579,
+  "itemCount": 3585,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-28",
   "sourceCommitsScanned": 0,
@@ -55,6 +55,148 @@
       ],
       "duplicateSources": [
         "joongang.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "55fadaeb8f3b5977",
+      "publishedAt": "2026-12-28",
+      "title": "[이번주 재정경제부 등 경제부처 일정]",
+      "category": "시장안정",
+      "summary": "(10:00) ※ 온실가스 배출권 가격 급등락 막는'한국형 시장안정화예비분' 내년 본격 시행(16:30) ▲10:00 장관 국무회의(정부세종청사) ▲10:30 차관 제11차 재정투자평가위원회(비공개) ▲12:00 차관 재정집행...",
+      "source": "einfomax.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451381",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "einfomax.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "6306fdd729589648",
+      "publishedAt": "2026-12-28",
+      "title": "[오늘의 주요일정·28일] 노동부, 정보보호 긴급대응 대책회의",
+      "category": "제도",
+      "summary": "제22차 배출권 할당위원회(14:50 무역보험공사) ▲ 금융위, IFRS17 도입 점검회의(14:00... 제22차 배출권 할당위원회(15:00 서울) ▲ 교육부, 국가교육위원회 전체회의(10:30 서울 과학기술컨벤션센터) ▲ 교육부...",
+      "source": "safetimes.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=249000",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "safetimes.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "59345f8e3cdc3c67",
+      "publishedAt": "2026-12-28",
+      "title": "[오늘의 주요일정]기후에너지환경부(12월28일 월요일)",
+      "category": "제도",
+      "summary": "장관, 국가기상센터 방문 및 기상청 업무보고(서울) ▲14:00 이호현 기후에너지환경부 2차관, 원자력 안전 및 진흥의 날 기념식(서울) ▲15:00 이호현 기후에너지환경부 2차관, 제22차 배출권 할당위원회(서울)",
+      "source": "newsis.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newsis.com/view/NISX20261227_0003924729",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "newsis.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "d58f98703cdc423e",
+      "publishedAt": "2026-12-28",
+      "title": "[오늘의 주요일정]경제(12월28일 월요일)",
+      "category": "제도",
+      "summary": "제22차 배출권 할당위원회(무역보험공사) ▲15:00 송미령 농림축산식품부 장관, 직원 조회(세종) ▲15:00... 부위원장, 현안점검 간부회의(세종) ▲15:00 이호현 기후에너지환경부 2차관, 제22차 배출권 할당위원회(서울)",
+      "source": "newsis.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newsis.com/view/NISX20261227_0003924731",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "newsis.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "57ecef1ea896ef79",
+      "publishedAt": "2026-12-28",
+      "title": "[신탁의 세계]①god 노래부터 반려견·코인까지…신탁에 담기는 별난 재...",
+      "category": "제도",
+      "summary": "미쓰비시상사는 2008년 탄소 배출권 을 신탁해 수익권을 발행했다. 2023년부터는 도쿄증권거래소에서 탄소 배출권 신탁의 수익증권이 거래되고 있다. 2022년 10월에는 신탁은행이 가상자산을 맡는 길도 관리형 신탁에 한해...",
+      "source": "view.asiae.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://view.asiae.co.kr/article/2026122315243828416",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "view.asiae.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "c840e6fa0a2ff356",
+      "publishedAt": "2026-12-28",
+      "title": "SK렌터카, 전기차·데이터로 모빌리티 사업 확장",
+      "category": "상쇄·외부사업",
+      "summary": "모빌리티 시장 에서 경쟁력 확보에 나서고 있다. 정부는 내년부터 내연기관차를 전기차로 교체하는 렌터... 2025년 12월에는 전기차 활용 온실가스 배출권거래제 외부사업 첫해 순 감축량 1921톤 CO₂-eq(이산화 탄소 환산량)...",
+      "source": "cstimes.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=733345",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "cstimes.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
