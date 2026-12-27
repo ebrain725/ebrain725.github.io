@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-27T08:19:19+09:00",
+  "generatedAt": "2026-12-27T10:16:48+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3560,
+  "itemCount": 3563,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-27",
   "sourceCommitsScanned": 0,
@@ -37,6 +37,30 @@
       "region": "국내"
     },
     {
+      "id": "dcb3f495657debb4",
+      "publishedAt": "2026-12-27",
+      "title": "철강 내수·수출 반등에도 기저효과 그쳐…무역장벽·원가 부담 지속",
+      "category": "제도",
+      "summary": "산업연구원은 '2027년 경제·산업 전망'에서 세계 철강 수요 1.7%, 국내 내수 1.6%, 수출액 1.2%(물량 0.1%) 증가를 예상하면서도 주거용 건축 부진과 중국산 과잉공급, 전기료·탄소 배출권 부담을 변수로 꼽았다. EU...",
+      "source": "news2day.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.news2day.co.kr/article/20261227500010",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "news2day.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
       "id": "43d9fe74f898b353",
       "publishedAt": "2026-12-27",
       "title": "공시 의무화 앞둔 '보이지 않는 탄소' 스코프 3, 먼저 계산해 보니 18배...",
@@ -53,6 +77,56 @@
       ],
       "duplicateSources": [
         "nocutnews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "94168026288afa26",
+      "publishedAt": "2026-12-27",
+      "title": "고로 돌리면 탄소값, 전기로 돌리면 전기료…불황속 K철강의 ‘이중고’",
+      "category": "시장·가격",
+      "summary": "배출권 값 3배…내년부터 ‘탄소 청구서’ 26일 한국거래소에 따르면 국내 탄소 배출권 (KAU26) 가격은 올해 첫 거래일인 1월 2일 t당 1만400원에서 지난 23일 3만2400원으로 3배 넘게 올랐다. 올해 배출권 거래제 4차 계획기간...",
+      "source": "joongang.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.joongang.co.kr/article/25491011",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "joongang.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "ad2f43cd4f3ad850",
+      "publishedAt": "2026-12-27",
+      "title": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 28일 ~ 1월 1일)",
+      "category": "시장안정",
+      "summary": "선정 △ 온실가스 배출권 가격 급등락 막는 한국형 시장안정화예비분 내년 본격 시행 29일(화) △기획처 장관 10:00 국무회의(세종청사) △기획처 차관 10:30 제11차 재정투자평가위원회(비공개), 12:00 재정집행...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2665448",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "etoday.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -7477,8 +7551,8 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "koreareport.co.kr",
         "biztribune.co.kr",
+        "koreareport.co.kr",
         "lawissue.co.kr",
         "thefirstmedia.net",
         "todayeconomic.com",
