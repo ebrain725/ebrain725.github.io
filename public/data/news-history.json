@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-28T13:19:31+09:00",
+  "generatedAt": "2026-12-28T15:16:42+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3598,
+  "itemCount": 3600,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-28",
   "sourceCommitsScanned": 0,
@@ -51,6 +51,31 @@
       ],
       "duplicateCount": 1,
       "duplicateSources": [
+        "seoulfn.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "b841457f34aabaaf",
+      "publishedAt": "2026-12-28",
+      "title": "한국거래소 KDM 개편…데이터 60여종 한곳에",
+      "category": "제도",
+      "summary": "KDM이 다루는 데이터는 주식과 채권, 증권상품, 파생상품에 석유·금· 배출권 시장까지 걸쳐 있다. 거래소 홈페이지에 따르면 1996년부터 쌓아 온 시장 데이터를 바탕으로 60개가 넘는 데이터 상품과 500개 이상의 지수...",
+      "source": "jnilbo.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000099690",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 3,
+      "duplicateSources": [
+        "businessplus.kr",
+        "jnilbo.com",
         "seoulfn.com"
       ],
       "searchProviders": [
@@ -388,6 +413,31 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "027920c1161c61ac",
+      "publishedAt": "2026-12-28",
+      "title": "[2026 국내10대 뉴스] K-에너지 대전환 원년",
+      "category": "제도",
+      "summary": "제4차 배출권 거래제 개막 2026년은 2030년까지 5년간 적용되는 '제4차 온실가스 배출권 거래제 계획기간'의 원년으로, 국내 산업계와 발전 부문의 탈탄소 전환 압력이 한층 거세진 해였다. 2030년 국가 온실가스 감축목표...",
+      "source": "todayenergy.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307534",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "todayenergy.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
