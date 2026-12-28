@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-29T05:22:59+09:00",
+  "generatedAt": "2026-12-29T08:17:13+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3628,
+  "itemCount": 3630,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-29",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,56 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "13fb2c60080290dd",
+      "publishedAt": "2026-12-29",
+      "title": "전기료까지 밀어올릴라…4배 뛴 탄소값에 정부 비축분 푼다[Pick코노미]",
+      "category": "제도",
+      "summary": "발전 부문의 배출권 유상할당 비율은 지난해 10%에서 올해 15%, 내년 20%로 높아진다. 이후 2028년 30%, 2029년 40%를 거쳐 2030년에는 50%까지 올라간다. 지난해까지만 해도 발전 부문에 할당되는 배출권의 90%를 정부가...",
+      "source": "sedaily.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.sedaily.com/article/20131767?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "sedaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "afaedcd9dd052859",
+      "publishedAt": "2026-12-29",
+      "title": "배출권 경매 낙찰가, 상단 도달시 예비분 풀고 하단 미만시 수량 축소",
+      "category": "유상경매",
+      "summary": "2026년 배출권( KAU26 ) 기준 발동가격은 하단 2만원, 1단계 상단 4만 5000원, 2단계 상단 6만원이며 매년 '5%+3년 이동평균 물가상승률'만큼 인상된다. 예비분 공급 물량은 4기 총량인 8527만톤을 이행연도별로 균등 배분하며...",
+      "source": "e-platform.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.e-platform.net/news/articleView.html?idxno=108267",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "에너지플랫폼뉴스",
+        "e-platform.net"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
     {
       "id": "fa3b228188a22719",
       "publishedAt": "2026-12-29",
@@ -3377,7 +3427,6 @@
         "pinpointnews.co.kr",
         "seoultimes.news",
         "industrynews.co.kr",
-        "etoday.co.kr",
         "m-i.kr",
         "popcornnews.net",
         "megaeconomy.co.kr",
@@ -3385,6 +3434,7 @@
         "press9.kr",
         "sedaily.com",
         "ftoday.co.kr",
+        "etoday.co.kr",
         "newsis.com",
         "mt.co.kr",
         "view.asiae.co.kr",
