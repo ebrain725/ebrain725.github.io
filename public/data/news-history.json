@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-28T08:15:31+09:00",
+  "generatedAt": "2026-12-28T10:24:24+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3585,
+  "itemCount": 3593,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-28",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,76 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "0c05fc4723e2539f",
+      "publishedAt": "2026-12-28",
+      "title": "한국거래소, 시세·지수 데이터 상품 한곳에…증시 통계는 로그인 없이",
+      "category": "제도",
+      "summary": "주식과 채권, 선물·옵션 등 파생상품 외에도 석유와 금, 배출권 등 일반상품 시장의 거래 정보를 제공한다. 과거 시장의 거래 정보를 가공해 판매하는 히스토리컬 데이터의 경우 필요한 기간을 선택해 구매할 수 있다....",
+      "source": "businessplus.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=122124",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "businessplus.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "0baa7e88bed026db",
+      "publishedAt": "2026-12-28",
+      "title": "한국거래소, 데이터 포털 개편···국내외 투자자 접근성 강화",
+      "category": "제도",
+      "summary": "KDM은 주식·채권·증권상품·파생상품뿐 아니라 석유·금· 배출권 등 거래소가 운영하는 시장의 데이터를 제공하는 플랫폼이다. 거래소 홈페이지에 따르면 1996년부터 축적된 시장 데이터를 기반으로 60개 이상의 데이터...",
+      "source": "seoulfn.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646936",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "seoulfn.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "f9b24d964a8c0238",
+      "publishedAt": "2026-12-28",
+      "title": "정부, 'K-녹색기술' 해외 현지실증에 70억 원 투입",
+      "category": "제도",
+      "summary": "및 배출권 거래제 진입 추진) △리셋컴퍼니(일본 무인 폐 태양광 패널 자동 해체 로봇 시연 및 유통 계약... • GX-ETS (녹색전환 배출권 거래제)= 일본 정부가 탈탄소 사회로의 전환(GX, Green Transformation)을 위해 도입한...",
+      "source": "todayenergy.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307550",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "todayenergy.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
     {
       "id": "0af07d45f6281f8d",
       "publishedAt": "2026-12-28",
@@ -72,6 +142,30 @@
       "sourceType": "news",
       "section": "news",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451381",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "einfomax.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "f040d308ed91abe5",
+      "publishedAt": "2026-12-28",
+      "title": "[오늘의 채권ㆍ외환 메모] (12월28일)",
+      "category": "시장안정",
+      "summary": "(10:00) ※ 온실가스 배출권 가격 급등락 막는\"한국형 시장안정화예비분\" 내년 본격 시행(16:30) ◇한국은행 ▲10:00 부총재 금융위원회(정부서울청사) ※2026년 11월중 거주자외화예금 동향(12:00)...",
+      "source": "einfomax.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451425",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
@@ -156,27 +250,49 @@
       "region": "국내"
     },
     {
-      "id": "57ecef1ea896ef79",
+      "id": "1d984b3c47793592",
       "publishedAt": "2026-12-28",
-      "title": "[신탁의 세계]①god 노래부터 반려견·코인까지…신탁에 담기는 별난 재...",
+      "title": "[산업부·기후부 장차관 일정(2026년 12월 28일)]",
       "category": "제도",
-      "summary": "미쓰비시상사는 2008년 탄소 배출권 을 신탁해 수익권을 발행했다. 2023년부터는 도쿄증권거래소에서 탄소 배출권 신탁의 수익증권이 거래되고 있다. 2022년 10월에는 신탁은행이 가상자산을 맡는 길도 관리형 신탁에 한해...",
-      "source": "view.asiae.co.kr",
+      "summary": "기후부 ▲ 장관: 09:30 국립기상박물관(서울기상관측소) 방문 (서울) 10:40 국가기상센터 방문 및 기상청 업무보고 (서울) ▲ 2차관: 14:00 원자력 안전 및 진흥의 날 기념식 (서울) 15:00 제22차 배출권 할당위원회 (서울)",
+      "source": "e-platform.net",
       "sourceType": "news",
       "section": "news",
-      "url": "https://view.asiae.co.kr/article/2026122315243828416",
+      "url": "http://www.e-platform.net/news/articleView.html?idxno=108241",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권",
-        "탄소배출권"
+        "배출권"
       ],
+      "duplicateCount": 1,
       "duplicateSources": [
-        "view.asiae.co.kr"
+        "e-platform.net"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "4a8c98b53f0d514e",
+      "publishedAt": "2026-12-28",
+      "title": "[2026 해외 10대 뉴스] 호르무즈 쇼크에 '탈화석' 가속",
+      "category": "제도",
+      "summary": "탄소시장 (VCM·ETS) 신뢰성 재정립 2026년 글로벌 기후·에너지 통계에서는 지난 30여 년간 이어져 온 선진국의 구조적 온실가스 감축 추세가 일시적으로 꺾이는 이례적인 현상이 포착됐다. 이상기후로 인한 북반구의...",
+      "source": "todayenergy.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307535",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
       "duplicateCount": 1,
+      "duplicateSources": [
+        "todayenergy.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -197,6 +313,30 @@
       ],
       "duplicateSources": [
         "cstimes.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "57ecef1ea896ef79",
+      "publishedAt": "2026-12-28",
+      "title": "1주당 저작권료 81.5배 뛴 god '눈이 내린다' 무슨 일이…신탁에 담기는...",
+      "category": "제도",
+      "summary": "미쓰비시상사는 2008년 탄소 배출권 을 신탁해 수익권을 발행했다. 2023년부터는 도쿄증권거래소에서 탄소 배출권 신탁의 수익증권이 거래되고 있다. 2022년 10월에는 신탁은행이 가상자산을 맡는 길도 관리형 신탁에 한해...",
+      "source": "view.asiae.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://view.asiae.co.kr/article/2026122315243828416",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "view.asiae.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -341,12 +481,13 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "kbsm.net"
+        "kbsm.net",
+        "yna.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "해외"
     },
     {
@@ -398,6 +539,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 4,
+      "region": "해외"
+    },
+    {
+      "id": "693795af96625050",
+      "publishedAt": "2026-12-27",
+      "title": "관세 50% 맞고도 북미 57%↑? 한국 철강에 AI가 뭐길래",
+      "category": "제도",
+      "summary": "6%, 1.2%로 점쳤다. 수출 물량 증가율은 0.1%에 그칠 전망이다. 중국산 저가 공세와 전기료·탄소 배출권 등 생산비 부담이 겹쳐 본격적인 업황 반등은 2028년 이후에야 가능할 것이라는 진단이다.",
+      "source": "viva100.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.viva100.com/article/20261227500177",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "viva100.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "해외"
     },
     {
@@ -734,6 +899,31 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "1d36a0d82f1fe9f0",
+      "publishedAt": "2026-12-26",
+      "title": "[취준생을 위하여(330)] 발전 5사 통합 앞둔 한국남동발전, 에너지 전환...",
+      "category": "제도",
+      "summary": "탄소 배출권 확보 등으로 사업 범위를 넓히며 에너지 전환에 적극 대응하고 있다. 이를 바탕으로... 이를 통해 배출권 거래제 대응과 재생에너지 확대는 물론, 기후변화에 따른 재난·안전 리스크까지 함께 점검할...",
+      "source": "news2day.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.news2day.co.kr/article/20261222500375",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "news2day.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
