@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-28T12:05:18+09:00",
+  "generatedAt": "2026-12-28T13:19:31+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3596,
+  "itemCount": 3598,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-28",
   "sourceCommitsScanned": 0,
@@ -59,6 +59,31 @@
       "region": "국내"
     },
     {
+      "id": "99b664906db3182c",
+      "publishedAt": "2026-12-28",
+      "title": "최태원의 질문…한국은 지속가능한 성장의 길을 찾을 수 있을까",
+      "category": "제도",
+      "summary": "탄소 배출권 거래제(ETS)나 탄소세 등은 배출에 비용을 부과해 감축을 유도한다. 반면 탄소감축 기술에 대한 투자 지원과 성과 기반 인센티브는 감축에 성공한 기업에 경제적 보상을 제공한다. 철강과 시멘트, 석유화학 등...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17924",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "f9b24d964a8c0238",
       "publishedAt": "2026-12-28",
       "title": "정부, 'K-녹색기술' 해외 현지실증에 70억 원 투입",
@@ -103,6 +128,29 @@
       ],
       "searchProviders": [
         "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "70416b2a87cf1bff",
+      "publishedAt": "2026-12-28",
+      "title": "수소 1kg 탄소비용 300원대...그린수소로 돌리려면 배출권 108만 원은 돼야",
+      "category": "제도",
+      "summary": "수소 1kg 탄소비용 300원대...그린수소로 돌리려면 배출권 108만 원은 돼야 월간수소경제",
+      "source": "월간수소경제",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNdWtQaXllaWdET0J1b09DendaVGlkUHVOTEJTZmx4YjMwa0FzODRQMGZ4NUhSVk5SSEtxM0c1TUcwT2lGUUlWTG5UNW1VeUpBX1NjSzNYOU9fbzhDMy1fdDA3YUEwZw?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "월간수소경제"
+      ],
+      "searchProviders": [
+        "Google News RSS"
       ],
       "region": "국내"
     },
