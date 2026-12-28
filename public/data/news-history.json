@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-28T10:24:24+09:00",
+  "generatedAt": "2026-12-28T12:05:18+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3593,
+  "itemCount": 3596,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-28",
   "sourceCommitsScanned": 0,
@@ -74,13 +74,37 @@
         "배출권거래제"
       ],
       "duplicateSources": [
-        "todayenergy.kr"
+        "todayenergy.kr",
+        "esgeconomy.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "해외"
+    },
+    {
+      "id": "7ca057ad8d17d361",
+      "publishedAt": "2026-12-28",
+      "title": "정부 주요 일정 (26. 12. 28. 10시)",
+      "category": "제도",
+      "summary": "농림축산식품부 장관 ▲온라인 정책고객 간담회 11:40 직원 조회 15:00 김영훈 고용노동부 장관 ▲정부혁신·적극행정 우수사례 시상식 및 성과공유회 13:30 박홍근 기획예산처 장관 ▲제22차 배출권 할당위원회 14:50",
+      "source": "ktv.go.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ktv.go.kr/content/view?content_id=766209",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "ktv.go.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
     },
     {
       "id": "0af07d45f6281f8d",
@@ -99,6 +123,29 @@
       ],
       "duplicateSources": [
         "fntimes.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "5bb9c7c9a3139d84",
+      "publishedAt": "2026-12-28",
+      "title": "고수온 피해 넘어 신산업 육성…해수부, 제5차 기후변화대응 종합계획 ...",
+      "category": "제도",
+      "summary": "한편 온실가스 인벤토리는 국가나 기업이 배출·흡수하는 온실가스 양을 산정해 기록·관리하는 통계를, 탄소크레딧은 온실가스 감축 실적을 거래할 수 있도록 발행하는 배출권 을, 총허용어획량(TAC)은 수산자원 보호를...",
+      "source": "news1.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.news1.kr/economy/trend/6399978",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "news1.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -417,6 +464,30 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "b1602af0f25e924a",
+      "publishedAt": "2026-12-27",
+      "title": "철강업계, 내수·수출 반등에도 수익성 악화",
+      "category": "제도",
+      "summary": "산업연구원은 중국의 과잉생산과 국내 전기료·탄소 배출권 등 생산비 부담까지 겹치면서 본격적인 업황 회복 시점이 2028년 이후로 늦춰질 것으로 전망했다. 국내 철강사들은 AI 데이터센터 관련 수요 발굴과...",
+      "source": "sportsworldi.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.sportsworldi.com/newsView/20261227507231",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "sportsworldi.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "dcb3f495657debb4",
