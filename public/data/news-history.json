@@ -1,17 +1,40 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-28T22:41:03+09:00",
+  "generatedAt": "2026-12-29T05:22:59+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3625,
+  "itemCount": 3628,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-28",
+  "latestPublishedAt": "2026-12-29",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "fa3b228188a22719",
+      "publishedAt": "2026-12-29",
+      "title": "[시론] 정책은 언제 실패하는가",
+      "category": "제도",
+      "summary": "정부는 감축 목표와 함께 전력망 접속 일정, 배출권 공급 원칙, 전환 비용의 분담 방식을 밝혀야 한다. 정부의 목표에 맞춰 사람들이 움직일 수 있도록 기대를 실질적으로 변화시킬 정책이 필요하다. 정책 설계 단계부터...",
+      "source": "hankyung.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hankyung.com/article/2026122866251",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "hankyung.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
     {
       "id": "0c05fc4723e2539f",
       "publishedAt": "2026-12-28",
@@ -202,12 +225,14 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "SBS Biz",
         "biz.sbs.co.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -382,6 +407,30 @@
       "region": "국내"
     },
     {
+      "id": "a0622a1010f4ed07",
+      "publishedAt": "2026-12-28",
+      "title": "온실가스 배출권 시장 안정화 제도 본격 시행",
+      "category": "제도",
+      "summary": "온실가스 배출권 시장 안정화 제도 본격 시행 인사이트에너지뉴스",
+      "source": "인사이트에너지뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yb3pQSGZDWmVqSkxiRml2UEI0WEEwYkxyU19IRDNTU1ZPUXVYeVRibk1NeEdhdkdHZFI5TEhmQV92a19veHQ3R1gxd28xTGxnSFQ0RkM2WU5qNUhkaXdHUlI3djQzLWvSAWtBVV95cUxNWTRydThnSVlUZGQtQ1BtdURlVExPdExxSEdjRXg4dGs3U2tRMjBHekFXbkQ0d21oeWdFamQxenBiY1pGdjR1U0J4SWdGbGxWMU53LWZ6NGh3QUhGdV94Z1NzLUhTOXBJeS0yUQ?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "인사이트에너지뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "ce9a9de343fda44b",
       "publishedAt": "2026-12-28",
       "title": "온실가스 배출권 가격 오르면 예비분 추가 공급…내년 1월 시행",
@@ -428,12 +477,14 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
-        "kbs.co.kr"
+        "kbs.co.kr",
+        "KBS 뉴스"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -560,6 +611,30 @@
       "region": "국내"
     },
     {
+      "id": "5c6047778bd60e49",
+      "publishedAt": "2026-12-28",
+      "title": "배출권 경매 물량, 내년부터 가격 기준 따라 조절",
+      "category": "유상경매",
+      "summary": "2026년 배출권( KAU26 )을 기준으로 산정한 발동가격은 하단 2만원, 1단계 상단 4만5000원, 2단계 상단 6만원이다. 발동가격은 해마다 5%에 최근 3년간 물가상승률 이동평균을 더한 만큼 인상된다. 올해 기준값을 내년...",
+      "source": "vegannews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=432480",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "vegannews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "fc45a530dc0c120a",
       "publishedAt": "2026-12-28",
       "title": "박홍근 기획처 장관, 배출권 시장 안정화 방안 의결 주도",
@@ -628,30 +703,32 @@
         "todayenergy.kr",
         "nocutnews.co.kr",
         "bizwork.co.kr",
-        "mt.co.kr",
-        "newsis.com",
-        "fnnews.com",
-        "산경e뉴스",
-        "etnews.com",
+        "세계환경신문",
         "에너지신문",
         "energy-news.co.kr",
-        "뉴스;트리",
+        "mt.co.kr",
+        "newsis.com",
         "ajunews.com",
+        "fnnews.com",
+        "산경e뉴스",
         "newspim.com",
-        "파이낸셜뉴스",
-        "hankyung.com",
+        "https://www.sisaworld.kr/",
+        "etnews.com",
         "etoday.co.kr",
         "dailian.co.kr",
+        "view.asiae.co.kr",
         "메트로신문",
         "metroseoul.co.kr",
-        "view.asiae.co.kr",
-        "에너지타임즈"
+        "에너지타임즈",
+        "뉴스;트리",
+        "파이낸셜뉴스",
+        "hankyung.com"
       ],
       "searchProviders": [
         "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 22,
+      "duplicateCount": 24,
       "region": "국내"
     },
     {
@@ -4811,10 +4888,10 @@
         "온실가스 배출권"
       ],
       "duplicateSources": [
+        "dkilbo.com",
         "kbsm.net",
         "세명일보",
         "kyongbuk.co.kr",
-        "dkilbo.com",
         "kmib.co.kr",
         "dtnews24.com",
         "웹플러스뉴스"
