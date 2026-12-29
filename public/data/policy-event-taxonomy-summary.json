@@ -201,7 +201,7 @@
     "krx_notice": 316,
     "motie_notice": 955,
     "motie_press": 1900,
-    "notice": 450,
+    "notice": 451,
     "press": 984
   },
   "previousSectionCounts": {
@@ -215,7 +215,7 @@
     "krx_notice": 0,
     "motie_notice": 0,
     "motie_press": 0,
-    "notice": 3,
+    "notice": 4,
     "press": 10
   },
   "scopeCounts": {
@@ -232,7 +232,7 @@
       "related": 1870
     },
     "notice": {
-      "direct": 223,
+      "direct": 224,
       "related": 220
     },
     "press": {
@@ -242,12 +242,12 @@
   },
   "eventCounts": {
     "재생에너지·RPS": 926,
-    "배출권·배출권거래제·ETS": 902,
+    "배출권·배출권거래제·ETS": 903,
     "원자력발전·원전": 831,
-    "온실가스·배출량·명세서": 734,
+    "온실가스·배출량·명세서": 735,
     "탄소중립 선언·기본계획": 587,
-    "유상할당 비율": 361,
-    "시장안정화·MSR": 273,
+    "유상할당 비율": 362,
+    "시장안정화·MSR": 274,
     "중국 증설·반덤핑·관세": 238,
     "추가할당·할당취소": 221,
     "할당계획·할당량": 201,
@@ -367,18 +367,18 @@
       }
     },
     "notice": {
-      "records": 450,
+      "records": 451,
       "earliest": "2015-01-07",
-      "latest": "2026-12-24",
+      "latest": "2026-12-29",
       "scopeCounts": {
-        "direct": 223,
+        "direct": 224,
         "related": 220
       },
       "eventCounts": {
-        "배출권·배출권거래제·ETS": 211,
-        "온실가스·배출량·명세서": 128,
-        "유상할당 비율": 121,
-        "시장안정화·MSR": 117,
+        "배출권·배출권거래제·ETS": 212,
+        "온실가스·배출량·명세서": 129,
+        "유상할당 비율": 122,
+        "시장안정화·MSR": 118,
         "추가할당·할당취소": 111,
         "탄소중립 선언·기본계획": 64,
         "할당계획·할당량": 50,
@@ -448,13 +448,13 @@
     }
   },
   "validation": {
-    "officialItemCount": 4605,
-    "dashboardOfficialCount": 4605,
+    "officialItemCount": 4606,
+    "dashboardOfficialCount": 4606,
     "sectionCounts": {
       "krx_notice": 316,
       "motie_notice": 955,
       "motie_press": 1900,
-      "notice": 450,
+      "notice": 451,
       "press": 984
     },
     "scopeCounts": {
@@ -471,7 +471,7 @@
         "related": 1870
       },
       "notice": {
-        "direct": 223,
+        "direct": 224,
         "related": 220
       },
       "press": {
@@ -481,12 +481,12 @@
     },
     "eventCounts": {
       "재생에너지·RPS": 926,
-      "배출권·배출권거래제·ETS": 902,
+      "배출권·배출권거래제·ETS": 903,
       "원자력발전·원전": 831,
-      "온실가스·배출량·명세서": 734,
+      "온실가스·배출량·명세서": 735,
       "탄소중립 선언·기본계획": 587,
-      "유상할당 비율": 361,
-      "시장안정화·MSR": 273,
+      "유상할당 비율": 362,
+      "시장안정화·MSR": 274,
       "중국 증설·반덤핑·관세": 238,
       "추가할당·할당취소": 221,
       "할당계획·할당량": 201,
@@ -520,7 +520,7 @@
       "대량 매도·보유물량 출회": 1
     },
     "duplicateKeys": 0,
-    "taxonomyMatchedItemCount": 4587,
+    "taxonomyMatchedItemCount": 4588,
     "retainedUnmatchedItemCount": 18,
     "retainedUnmatchedKeys": [
       "climate|1882780",
@@ -546,13 +546,13 @@
   },
   "lastRunDateKst": "2026-12-10",
   "lastRunSlot": "2026-12-10-AM",
-  "publicationVerifiedAt": "2026-12-29T08:24:05+09:00",
+  "publicationVerifiedAt": "2026-12-29T10:30:52+09:00",
   "policySource": {
     "file": "data/policies.json",
-    "sha256": "6c70441becca18b8163ffe120eb46408e7b9527eef7a13f31fb47448498c5ba4",
-    "lastSync": "2026-12-29T08:17:09+09:00",
+    "sha256": "145aa6f9e8ba7039953af40b04871cabe7e28974b6fb4a994093584e5880c1ce",
+    "lastSync": "2026-12-29T10:21:50+09:00",
     "taxonomyVersion": "2026-09-11-v1-user-38-events",
-    "officialItemCount": 4605,
-    "latestOfficialPublishedAt": "2026-12-28"
+    "officialItemCount": 4606,
+    "latestOfficialPublishedAt": "2026-12-29"
   }
 }

@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-29T08:17:13+09:00",
+  "generatedAt": "2026-12-29T10:21:53+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3630,
+  "itemCount": 3636,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-29",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,30 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "fd2e4b5022b7895f",
+      "publishedAt": "2026-12-29",
+      "title": "트럼프, 반도체 수출통제법 거부권 행사 포기…내년 1월 1일 발효",
+      "category": "시장·가격",
+      "summary": "탄소 배출권 4.5만원 땐 비축분 풀고…2만원 밑돌면 공급 보류 - 핵심 요약: 한국 정부가 탄소 배출권 가격이 톤당 4만 5000원에 도달하면 680만 톤, 6만 원에 도달하면 추가 1020만 톤의 비축 물량을 단계적으로 공급하는...",
+      "source": "sedaily.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.sedaily.com/article/20131962?ref=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "sedaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "13fb2c60080290dd",
       "publishedAt": "2026-12-29",
@@ -63,6 +87,81 @@
       "region": "국내"
     },
     {
+      "id": "9f081f3efbb2d2f2",
+      "publishedAt": "2026-12-29",
+      "title": "배출권 가격 1년 새 3배 뛰어도 4년을 끌었다…뒤늦은 ‘안정화 장치’...",
+      "category": "시장안정",
+      "summary": "기후부에 따르면 발동 기준은 2026년 배출권( KAU26 ) 가격을 기준으로 하단 2만원, 1단계 상단 4만5000원, 2단계 상단 6만원으로 정해졌다. 매년 '5%+3년 이동평균 물가상승률'만큼 기준선을 올린다. 예비분 물량은 제4차...",
+      "source": "dailyt.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dailyt.co.kr/article/view/dlt202612290004",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "dailyt.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "5bb32fa56037c1fe",
+      "publishedAt": "2026-12-29",
+      "title": "내년 탄소배출권 물량 '자동 조절' 가격 급등락 막는다",
+      "category": "유상경매",
+      "summary": "올해 배출권( KAU26 ) 기준 발동가격은 톤당 △하단 2만원 △상단 4만5000원·6만원이다. 경매 낙찰가격이 4만5000원에 도달하면 예비분 약 680만톤을 공급하고 6만원에 이르면 1020만톤을 추가 공급한다. 반대로 2만원 아래로...",
+      "source": "safetimes.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=249042",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "safetimes.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "31fa56a9e6eece00",
+      "publishedAt": "2026-12-29",
+      "title": "【데일리 ESG 정책 브리핑】배출권 가격안정화 제도 내년 1월 시행·지속...",
+      "category": "유상경매",
+      "summary": "유상 할당 경매 수입은 제2차 계획기간 4852억원에서 제3차 계획기간 1조3322억원으로 증가했다. 2. 지속가능항공유 2030년 혼합비율 3% 확정 정부가 지속가능항공유(SAF)의 의무 혼합비율을 2027~2029년 1%, 2030년 3%로 확정했다....",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=31281",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "임팩트온",
+        "impacton.net"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
       "id": "fa3b228188a22719",
       "publishedAt": "2026-12-29",
       "title": "[시론] 정책은 언제 실패하는가",
@@ -83,6 +182,59 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "669fb894d8bbcea7",
+      "publishedAt": "2026-12-29",
+      "title": "[기자수첩] 탄소에도 가격이 있다…장바구니에서 시작되는 탄소중립",
+      "category": "유상경매",
+      "summary": "제3차 계획기간 배출권 유상 할당 경매 수입은 1조 3,322억 원에 달한다. 이러한 재원을 중소기업의 노후 설비 교체와 에너지 효율 개선, 저탄소 기술개발 등에 효과적으로 활용할 필요가 있다. 기업도 탄소배출 비용을...",
+      "source": "newswhoplus.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=78252",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "newswhoplus.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "0ada304c6fba525f",
+      "publishedAt": "2026-12-29",
+      "title": "'27년 한국 탄소시장 대전환...배출권 2만원 밑돌면 공급 줄인다",
+      "category": "시장안정",
+      "summary": "이미지=챗 GPT 한국의 온실가스 배출권거래제( K-ETS )가 새로운 전환점을 맞고 있다. 정부가 배출권 가격에 따라 시장에 공급하는 배출권 물량을 조절하는 한국형 시장안정화제도(K-MSR·Korean Market Stability Reserve)를...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17935",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소시장",
+        "배출권거래제",
+        "온실가스 배출권",
+        "K-ETS"
+      ],
+      "duplicateSources": [
+        "ESG경제",
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -601,7 +753,8 @@
       "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281532120870040",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "온실가스 배출권"
       ],
       "duplicateSources": [
         "dnews.co.kr"
@@ -649,13 +802,15 @@
       "matchedKeywords": [
         "배출권"
       ],
-      "duplicateCount": 12,
+      "duplicateCount": 14,
       "duplicateSources": [
+        "연합뉴스",
         "yna.co.kr",
         "newsis.com",
         "news1.kr"
       ],
       "searchProviders": [
+        "Google News RSS",
         "NAVER API HUB"
       ],
       "region": "국내"
@@ -13841,9 +13996,9 @@
         "탄소배출권"
       ],
       "duplicateSources": [
-        "에너지데일리",
         "energydaily.co.kr",
         "newsdream.kr",
+        "에너지데일리",
         "ccdn.co.kr",
         "ppss.kr",
         "sisaon.co.kr",
@@ -13868,8 +14023,8 @@
         "fnnews.com"
       ],
       "searchProviders": [
-        "Google News RSS",
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "duplicateCount": 25,
       "region": "국내"
