@@ -201,7 +201,7 @@
     "krx_notice": 316,
     "motie_notice": 955,
     "motie_press": 1900,
-    "notice": 451,
+    "notice": 452,
     "press": 984
   },
   "previousSectionCounts": {
@@ -215,7 +215,7 @@
     "krx_notice": 0,
     "motie_notice": 0,
     "motie_press": 0,
-    "notice": 4,
+    "notice": 5,
     "press": 10
   },
   "scopeCounts": {
@@ -232,7 +232,7 @@
       "related": 1870
     },
     "notice": {
-      "direct": 224,
+      "direct": 225,
       "related": 220
     },
     "press": {
@@ -242,7 +242,7 @@
   },
   "eventCounts": {
     "재생에너지·RPS": 926,
-    "배출권·배출권거래제·ETS": 903,
+    "배출권·배출권거래제·ETS": 904,
     "원자력발전·원전": 831,
     "온실가스·배출량·명세서": 735,
     "탄소중립 선언·기본계획": 587,
@@ -367,15 +367,15 @@
       }
     },
     "notice": {
-      "records": 451,
+      "records": 452,
       "earliest": "2015-01-07",
       "latest": "2026-12-29",
       "scopeCounts": {
-        "direct": 224,
+        "direct": 225,
         "related": 220
       },
       "eventCounts": {
-        "배출권·배출권거래제·ETS": 212,
+        "배출권·배출권거래제·ETS": 213,
         "온실가스·배출량·명세서": 129,
         "유상할당 비율": 122,
         "시장안정화·MSR": 118,
@@ -448,13 +448,13 @@
     }
   },
   "validation": {
-    "officialItemCount": 4606,
-    "dashboardOfficialCount": 4606,
+    "officialItemCount": 4607,
+    "dashboardOfficialCount": 4607,
     "sectionCounts": {
       "krx_notice": 316,
       "motie_notice": 955,
       "motie_press": 1900,
-      "notice": 451,
+      "notice": 452,
       "press": 984
     },
     "scopeCounts": {
@@ -471,7 +471,7 @@
         "related": 1870
       },
       "notice": {
-        "direct": 224,
+        "direct": 225,
         "related": 220
       },
       "press": {
@@ -481,7 +481,7 @@
     },
     "eventCounts": {
       "재생에너지·RPS": 926,
-      "배출권·배출권거래제·ETS": 903,
+      "배출권·배출권거래제·ETS": 904,
       "원자력발전·원전": 831,
       "온실가스·배출량·명세서": 735,
       "탄소중립 선언·기본계획": 587,
@@ -520,7 +520,7 @@
       "대량 매도·보유물량 출회": 1
     },
     "duplicateKeys": 0,
-    "taxonomyMatchedItemCount": 4588,
+    "taxonomyMatchedItemCount": 4589,
     "retainedUnmatchedItemCount": 18,
     "retainedUnmatchedKeys": [
       "climate|1882780",
@@ -546,13 +546,13 @@
   },
   "lastRunDateKst": "2026-12-10",
   "lastRunSlot": "2026-12-10-AM",
-  "publicationVerifiedAt": "2026-12-29T10:30:52+09:00",
+  "publicationVerifiedAt": "2026-12-29T13:26:02+09:00",
   "policySource": {
     "file": "data/policies.json",
-    "sha256": "145aa6f9e8ba7039953af40b04871cabe7e28974b6fb4a994093584e5880c1ce",
-    "lastSync": "2026-12-29T10:21:50+09:00",
+    "sha256": "f752215216a70b7605ddb218c030ed48c1f750353925a06b247646d4e1349aba",
+    "lastSync": "2026-12-29T13:17:02+09:00",
     "taxonomyVersion": "2026-09-11-v1-user-38-events",
-    "officialItemCount": 4606,
+    "officialItemCount": 4607,
     "latestOfficialPublishedAt": "2026-12-29"
   }
 }

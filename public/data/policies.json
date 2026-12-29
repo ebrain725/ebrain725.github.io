@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-29T10:21:50+09:00",
+  "lastSync": "2026-12-29T13:17:02+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-29T10:21:50+09:00",
+    "generatedAt": "2026-12-29T13:17:02+09:00",
     "basisLatestDate": "2026-12-29",
     "basisCount": 10,
     "source": "fallback",
@@ -1478,6 +1478,55 @@
       "region": "국내"
     },
     {
+      "id": "5d028537fe5f267a",
+      "publishedAt": "2026-12-29",
+      "title": "탄소배출권 3만원 시대…기업 감축투자 늘어날까",
+      "category": "제도",
+      "summary": "발전 부문의 유상할당 비율은 올해 15%에서 내년 20%, 2028년 30%, 2029년 40%, 2030년 50%로 높아진다. 발전 외 부문에서도 유상할당 대상 업종의 비율이 기존 10%에서 15%로 상향됐다. 다만 철강 등 탄소배출 규제에 따른 해외...",
+      "source": "hansbiz.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899290",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "hansbiz.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "8c3be42ca727ac43",
+      "publishedAt": "2026-12-29",
+      "title": "증권사 토큰증권 사업 구체화…국내 협력·해외 RWA 진출 확대",
+      "category": "제도",
+      "summary": "비정형증권 분야에서는 탄소 배출권 사업 수익과 연계한 투자계약증권 발행을 추진 중이다. 국내 제도권 안착 준비와 맞물려 해외 토큰화 자산 시장 진출도 확대되는 추세다. 글로벌 주요 기관들은 2030년 토큰화 자산...",
+      "source": "dnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271351200770877",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "dnews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "13fb2c60080290dd",
       "publishedAt": "2026-12-29",
       "title": "전기료까지 밀어올릴라…4배 뛴 탄소값에 정부 비축분 푼다[Pick코노미]",
@@ -1535,7 +1584,8 @@
             "유상 할당"
           ],
           "matchedFields": [
-            "content"
+            "content",
+            "evidence"
           ]
         },
         {
@@ -1578,7 +1628,8 @@
           ],
           "matchedFields": [
             "title",
-            "content"
+            "content",
+            "evidence"
           ]
         }
       ],
@@ -1598,10 +1649,34 @@
       "keywordScope": "direct",
       "matchedFields": [
         "content",
-        "title",
-        "evidence"
+        "evidence",
+        "title"
       ],
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
+    },
+    {
+      "id": "6ee815c27b946e36",
+      "publishedAt": "2026-12-29",
+      "title": "변호사, 회계사도 자금세탁방지 의무…금전제재는 유예 [1분 브리프]",
+      "category": "시장안정",
+      "summary": "유예 ■ 온실가스 배출권 가격 급등락 막는다…내년부터 공급량 자동 조절 ○정부, 한국형 시장안정화예비분 제도 운영방안 확정 ○t당 2만원 미만 땐 공급 축소…4만5000원 도달 땐 추가 공급 ○기업 경영...",
+      "source": "view.asiae.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://view.asiae.co.kr/article/2026122813524235091",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "view.asiae.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
     },
     {
       "id": "afaedcd9dd052859",
@@ -1670,7 +1745,33 @@
         "KAU26"
       ],
       "duplicateSources": [
-        "safetimes.co.kr"
+        "safetimes.co.kr",
+        "세이프타임즈"
+      ],
+      "searchProviders": [
+        "NAVER API HUB",
+        "Google News RSS"
+      ],
+      "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "a9b0706e1713383a",
+      "publishedAt": "2026-12-29",
+      "title": "中, 제강슬래그·폐콘크리트에 CO₂ 저장하면 탄소크레딧 발급 추진",
+      "category": "상쇄·외부사업",
+      "summary": "배출권 거래제(ETS) 적용 기업은 이를 구매해 연간 배출권 제출 의무량의 최대 5%를 상쇄할 수 있다. 생태환경부는 탄소크레딧 거래로 사업성이 개선되면 2035년 중국에서 산업폐기물을 활용한 이산화탄소 저장 사업으로 연간...",
+      "source": "impacton.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.impacton.net/news/articleView.html?idxno=31280",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "impacton.net"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1702,6 +1803,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "3ad5cabfc89cd926",
+      "publishedAt": "2026-12-29",
+      "title": "“온실가스 배출권 가격 급등락 막는다”",
+      "category": "시장·가격",
+      "summary": "“온실가스 배출권 가격 급등락 막는다” 에너지데일리",
+      "source": "에너지데일리",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EdGU2UGpHXzZnNkRrN01NX3owZi10M0M2VGo0WF90ajBMZV9ZLS05UjZqMUw2YVkzNm5ha1JBWlJYVGJYRE03aGJpTjFXOXlnQkk4WjdJUHlJT0ZtY3hUaElLbmJQcUtoVGF3b2hTVWZnZw?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "에너지데일리"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
       "region": "국내"
     },
     {
@@ -1744,6 +1869,149 @@
       ],
       "duplicateSources": [
         "newswhoplus.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "b1965fdfdc1d8dbc",
+      "publishedAt": "2026-12-29",
+      "title": "[生기업TALK] 신한자산운용, 2027년 AI 성장 방향성 유효하나 변동성 확...",
+      "category": "제도",
+      "summary": "기업과 배출권 거래제 적용 기업을 중심으로 156개 사에 보냈다. 이 가운데 120개 사가 답해 역대 최고 회신율인 76.9%를 기록했다. 회신 기업 120개 사 중 110개 사(91.7%)가 온실가스 감축목표를 세웠고, 이 중 104개 사는...",
+      "source": "sisacast.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.sisacast.kr/news/articleView.html?idxno=102438",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "sisacast.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "b63920c0c7f2c312",
+      "publishedAt": "2026-12-29",
+      "title": "[ESGX 이슈 5] 탄소배출권 가격 급등락 막는다…내년부터 경매 물량 자동...",
+      "category": "유상경매",
+      "summary": "28일 기획예산처에 따르면 2026년 배출권( KAU26 ) 기준 경매 낙찰가격이 t당 2만원 미만으로 떨어지면 공급량을 줄이고 4만5000원과 6만원에 도달하면 단계적으로 예비분을 추가 공급한다. 발동가격은 매년 5%에 최근 3년간...",
+      "source": "etoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etoday.co.kr/news/view/2666283",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "etoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "8fdf9f0fefd3a812",
+      "publishedAt": "2026-12-29",
+      "title": "K-MSR 발동가격 확정···급등·급락 '촘촘하게' 막고 '빨리' 올린다",
+      "category": "유상경매",
+      "summary": "2026년 배출권( KAU26 ) 기준으로 하단은 톤당 2만원이다. 낙찰가격이 하단보다 낮으면 예정된 경매 물량을 줄이거나 공급을 미룬다. 1단계 상단은 4만5000원이다. 낙찰가격이 1단계 상단에 닿으면 그해 비축 물량의 40%(약...",
+      "source": "seoulfn.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=647089",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "seoulfn.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "e2c0568983fe1340",
+      "publishedAt": "2026-12-29",
+      "title": "3차 계획기간 배출권거래제 운영결과 보고서 공고",
+      "category": "제도",
+      "summary": "(기후에너지환경부공고 제2026-1173호) 3차 계획기간 배출권거래제 운영결과 보고서 공고 '3차 계획기간 배출권거래제 운영결과 보고서'를 붙임과 같이 공고합니다. 자세한 사항은 첨부파일을 참고하시기 바랍니다.",
+      "source": "기후부 공지·공고",
+      "sourceType": "official",
+      "section": "notice",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EB%B0%B0%EC%B6%9C%EA%B6%8C%EA%B1%B0%EB%9E%98%EC%A0%9C&menuId=10524&orgCd=&boardMasterId=39&boardId=1918800",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "eventMatches": [
+        {
+          "id": "ets_system",
+          "label": "배출권·배출권거래제·ETS",
+          "scope": "direct",
+          "matchedTerms": [
+            "배출권",
+            "배출권거래제"
+          ],
+          "matchedFields": [
+            "title",
+            "content",
+            "evidence"
+          ]
+        }
+      ],
+      "eventIds": [
+        "ets_system"
+      ],
+      "eventTypes": [
+        "배출권·배출권거래제·ETS"
+      ],
+      "eventPrimary": "배출권·배출권거래제·ETS",
+      "keywordScope": "direct",
+      "matchedFields": [
+        "title",
+        "content",
+        "evidence"
+      ],
+      "taxonomyVersion": "2026-09-11-v1-user-38-events"
+    },
+    {
+      "id": "26611af2cf17ac62",
+      "publishedAt": "2026-12-29",
+      "title": "'고지서 사진 한 장으로 탄소배출량 산정'… 경기대 SW상상기업 팀, 2026...",
+      "category": "제도",
+      "summary": "여기에 △문서 이미지 보정 및 저신뢰 결과의 AI 교차검증 △기업별 자동 승인 기준 설정 △자체 GPU 서버 운영을 통한 AI API 비용 부담 완화 △국내 배출권거래제( K-ETS ) 기준에 맞춘 배출계수·산정 로직 연계를 더해...",
+      "source": "etnews.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.etnews.com/20261229000260",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "K-ETS"
+      ],
+      "duplicateSources": [
+        "etnews.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1967,7 +2235,8 @@
       "matchedKeywords": [
         "배출권",
         "탄소배출권",
-        "배출권거래제"
+        "배출권거래제",
+        "온실가스 배출권"
       ],
       "duplicateSources": [
         "SBS Biz",
@@ -2143,12 +2412,14 @@
         "KAU26"
       ],
       "duplicateSources": [
-        "fnnews.com"
+        "fnnews.com",
+        "파이낸셜뉴스"
       ],
       "searchProviders": [
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -2608,6 +2879,7 @@
         "mt.co.kr",
         "newsis.com",
         "ajunews.com",
+        "파이낸셜뉴스",
         "fnnews.com",
         "산경e뉴스",
         "newspim.com",
@@ -2616,11 +2888,10 @@
         "etoday.co.kr",
         "dailian.co.kr",
         "view.asiae.co.kr",
-        "메트로신문",
         "metroseoul.co.kr",
         "에너지타임즈",
         "뉴스;트리",
-        "파이낸셜뉴스",
+        "메트로신문",
         "hankyung.com"
       ],
       "searchProviders": [
@@ -5399,13 +5670,13 @@
         "pinpointnews.co.kr",
         "seoultimes.news",
         "industrynews.co.kr",
-        "m-i.kr",
         "popcornnews.net",
         "megaeconomy.co.kr",
-        "joongangenews.com",
-        "press9.kr",
         "sedaily.com",
         "ftoday.co.kr",
+        "m-i.kr",
+        "joongangenews.com",
+        "press9.kr",
         "etoday.co.kr",
         "newsis.com",
         "mt.co.kr",
@@ -326146,18 +326417,18 @@
   "policyRetention": {
     "policy": "append-only",
     "status": "verified",
-    "previousNonNewsCount": 4605,
-    "generatedNonNewsCount": 4606,
-    "finalNonNewsCount": 4606,
-    "previousScheduleCount": 43,
+    "previousNonNewsCount": 4606,
+    "generatedNonNewsCount": 4607,
+    "finalNonNewsCount": 4607,
+    "previousScheduleCount": 44,
     "finalScheduleCount": 44
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-29T10:21:53+09:00",
-    "itemCount": 3636,
-    "archiveBefore": 3630,
-    "currentBefore": 3384,
+    "lastMergedAt": "2026-12-29T13:17:06+09:00",
+    "itemCount": 3645,
+    "archiveBefore": 3636,
+    "currentBefore": 3393,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
@@ -326165,16 +326436,16 @@
     "configFile": "config/policy_event_taxonomy.json",
     "summaryFile": "data/policy-event-taxonomy-summary.json",
     "eventCount": 38,
-    "officialItemCount": 4606,
-    "taxonomyMatchedItemCount": 4588,
+    "officialItemCount": 4607,
+    "taxonomyMatchedItemCount": 4589,
     "retainedUnmatchedItemCount": 18,
     "scopeCounts": {
-      "direct": 1082,
+      "direct": 1083,
       "related": 3506
     },
     "eventCounts": {
       "재생에너지·RPS": 926,
-      "배출권·배출권거래제·ETS": 903,
+      "배출권·배출권거래제·ETS": 904,
       "원자력발전·원전": 831,
       "온실가스·배출량·명세서": 735,
       "탄소중립 선언·기본계획": 587,
