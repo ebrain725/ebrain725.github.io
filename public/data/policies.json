@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-29T18:19:33+09:00",
+  "lastSync": "2026-12-30T00:22:22+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-29T18:19:33+09:00",
+    "generatedAt": "2026-12-30T00:22:22+09:00",
     "basisLatestDate": "2026-12-29",
     "basisCount": 10,
     "source": "fallback",
@@ -1831,6 +1831,31 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
+      "id": "bd459ba2e3872c8a",
+      "publishedAt": "2026-12-29",
+      "title": "온실가스 배출권 가격 급등락 막는다…내년부터 제도 시행",
+      "category": "시장·가격",
+      "summary": "온실가스 배출권 가격 급등락 막는다…내년부터 제도 시행 KBS 뉴스",
+      "source": "KBS 뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SWE8tOHMzZFhiVW9VUW9pam52Q21kVGRXWnYzLUs1bV9WejVOLVRPOFNoSnVOdU5id1Q3MVg4LWQzZHJxV2xQMzIwc21HY25OVXhTd3NuTlh1Z0U?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 2,
+      "duplicateSources": [
+        "KBS 뉴스",
+        "에너지데일리"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "6ee815c27b946e36",
       "publishedAt": "2026-12-29",
       "title": "변호사, 회계사도 자금세탁방지 의무…금전제재는 유예 [1분 브리프]",
@@ -2075,6 +2100,31 @@
       "region": "국내"
     },
     {
+      "id": "4e03f038a45ac61f",
+      "publishedAt": "2026-12-29",
+      "title": "[온실가스 배출권] 12월 29일 KAU26, 연말 맞아 폭풍 상승…전일 比 700원↑",
+      "category": "시장·가격",
+      "summary": "[온실가스 배출권] 12월 29일 KAU26, 연말 맞아 폭풍 상승…전일 比 700원↑ 데일리e뉴스",
+      "source": "데일리e뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wUm1ZOVZjVzR5dTcxWkxleU02Vko3UmhFSkpGUWRLWHdiYi14OXRFc3cwSzkxU3dRdVRsaTR2X2pCNGxTWFhRYjFrWm1KcFNSd2Q4UmNRVGNzUlE0RDNNZjhaRXFMRjBWWWZqY0k5UQ?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "데일리e뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "d0421cb7fb2e31bf",
       "publishedAt": "2026-12-29",
       "title": "[안희민의 에너지산책] 배출권 시장 안정 예비분 정비…가격 현실화 '시...",
@@ -2296,7 +2346,8 @@
           ],
           "matchedFields": [
             "title",
-            "content"
+            "content",
+            "evidence"
           ]
         },
         {
@@ -2342,7 +2393,8 @@
             "이행연도"
           ],
           "matchedFields": [
-            "content"
+            "content",
+            "evidence"
           ]
         },
         {
@@ -2355,7 +2407,8 @@
           ],
           "matchedFields": [
             "title",
-            "content"
+            "content",
+            "evidence"
           ]
         }
       ],
@@ -3388,6 +3441,7 @@
         "mt.co.kr",
         "newsis.com",
         "ajunews.com",
+        "파이낸셜뉴스",
         "fnnews.com",
         "산경e뉴스",
         "newspim.com",
@@ -3399,7 +3453,6 @@
         "metroseoul.co.kr",
         "에너지타임즈",
         "뉴스;트리",
-        "파이낸셜뉴스",
         "메트로신문",
         "hankyung.com"
       ],
@@ -326950,18 +327003,18 @@
   "policyRetention": {
     "policy": "append-only",
     "status": "verified",
-    "previousNonNewsCount": 4607,
+    "previousNonNewsCount": 4608,
     "generatedNonNewsCount": 4608,
     "finalNonNewsCount": 4608,
-    "previousScheduleCount": 44,
+    "previousScheduleCount": 45,
     "finalScheduleCount": 45
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-29T18:19:37+09:00",
-    "itemCount": 3661,
-    "archiveBefore": 3651,
-    "currentBefore": 3410,
+    "lastMergedAt": "2026-12-30T00:22:25+09:00",
+    "itemCount": 3663,
+    "archiveBefore": 3661,
+    "currentBefore": 3411,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {

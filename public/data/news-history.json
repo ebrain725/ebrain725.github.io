@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-29T18:19:37+09:00",
+  "generatedAt": "2026-12-30T00:22:25+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3661,
+  "itemCount": 3663,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-29",
   "sourceCommitsScanned": 0,
@@ -255,6 +255,31 @@
       "region": "국내"
     },
     {
+      "id": "bd459ba2e3872c8a",
+      "publishedAt": "2026-12-29",
+      "title": "온실가스 배출권 가격 급등락 막는다…내년부터 제도 시행",
+      "category": "시장·가격",
+      "summary": "온실가스 배출권 가격 급등락 막는다…내년부터 제도 시행 KBS 뉴스",
+      "source": "KBS 뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SWE8tOHMzZFhiVW9VUW9pam52Q21kVGRXWnYzLUs1bV9WejVOLVRPOFNoSnVOdU5id1Q3MVg4LWQzZHJxV2xQMzIwc21HY25OVXhTd3NuTlh1Z0U?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 2,
+      "duplicateSources": [
+        "KBS 뉴스",
+        "에너지데일리"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "6ee815c27b946e36",
       "publishedAt": "2026-12-29",
       "title": "변호사, 회계사도 자금세탁방지 의무…금전제재는 유예 [1분 브리프]",
@@ -492,6 +517,31 @@
       "duplicateCount": 1,
       "duplicateSources": [
         "에너지데일리"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
+      "id": "4e03f038a45ac61f",
+      "publishedAt": "2026-12-29",
+      "title": "[온실가스 배출권] 12월 29일 KAU26, 연말 맞아 폭풍 상승…전일 比 700원↑",
+      "category": "시장·가격",
+      "summary": "[온실가스 배출권] 12월 29일 KAU26, 연말 맞아 폭풍 상승…전일 比 700원↑ 데일리e뉴스",
+      "source": "데일리e뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wUm1ZOVZjVzR5dTcxWkxleU02Vko3UmhFSkpGUWRLWHdiYi14OXRFc3cwSzkxU3dRdVRsaTR2X2pCNGxTWFhRYjFrWm1KcFNSd2Q4UmNRVGNzUlE0RDNNZjhaRXFMRjBWWWZqY0k5UQ?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "데일리e뉴스"
       ],
       "searchProviders": [
         "Google News RSS"
@@ -1496,6 +1546,7 @@
         "mt.co.kr",
         "newsis.com",
         "ajunews.com",
+        "파이낸셜뉴스",
         "fnnews.com",
         "산경e뉴스",
         "newspim.com",
@@ -1507,7 +1558,6 @@
         "metroseoul.co.kr",
         "에너지타임즈",
         "뉴스;트리",
-        "파이낸셜뉴스",
         "메트로신문",
         "hankyung.com"
       ],
