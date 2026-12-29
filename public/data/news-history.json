@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-29T15:16:20+09:00",
+  "generatedAt": "2026-12-29T18:19:37+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3651,
+  "itemCount": 3661,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-29",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,53 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "0669c6e8e3f85397",
+      "publishedAt": "2026-12-29",
+      "title": "현대제철, 루이지애나 투자·탄소비용 이중고…'H ONE' 형강·3세대 차강...",
+      "category": "제도",
+      "summary": "미국 루이지애나 제철소를 비롯한 대형 투자에 탄소 배출권 비용까지 더해졌기 때문이다. 벌어들이는... 한화투자증권은 지난 15일 보고서를 통해 현대제철이 2027년 배출권 구매와 전기요금 속 간접비용으로 약...",
+      "source": "lkp.news",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.lkp.news/news/articleView.html?idxno=87695",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "lkp.news"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "dc21e9229fd411a6",
+      "publishedAt": "2026-12-29",
+      "title": "한국표준협회, 국제표준 기반 탄소 중립 검증 국내 첫 완료",
+      "category": "상쇄·외부사업",
+      "summary": "연구원은 미감소 온실가스 배출량을 상쇄하기 위해 국제 탄소크레딧 인증기준인 베라(Verra)의 자발적 탄소시장 표준(VCS)을 충족한 크레딧을 구매하고 소각했다. 문동민 한국표준협회 회장은 “기업의 탄소중립 선언이...",
+      "source": "donga.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.donga.com/news/Economy/article/all/20261229/135284173/1",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "donga.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
     {
       "id": "fd2e4b5022b7895f",
       "publishedAt": "2026-12-29",
@@ -29,6 +76,30 @@
       ],
       "duplicateSources": [
         "sedaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "d000b09af23c66a5",
+      "publishedAt": "2026-12-29",
+      "title": "토큰증권 시장 개막 코앞…증권사 선점경쟁 '치열'",
+      "category": "제도",
+      "summary": "기관 중심 초기 시장 ·유통 제도 한계…투자비 회수 관건 내년 2월 토큰증권 제도 시행을 앞두고 국내... 기존 탄소 배출권 사업 경험을 활용해 개인투자자가 참여할 수 있는 금융상품을 개발하는 방식이다....",
+      "source": "srtimes.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=221575",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "srtimes.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -86,6 +157,30 @@
       "region": "국내"
     },
     {
+      "id": "707f9ee5fd086912",
+      "publishedAt": "2026-12-29",
+      "title": "철강부터 해운까지…새해 ' 탄소 청구서' 날아온다",
+      "category": "제도",
+      "summary": "실제 국내 해운사들의 탄소배출권 관련 재무 부담도 커지고 있다. HMM 분기보고서에 따르면 올해 3분기 말 EU ETS 관련 배출충당부채는 총 581억5700만원으로 전년 동기보다 60% 증가했다. 팬오션 경우 135억2900만원으로...",
+      "source": "ddaily.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ddaily.co.kr/page/view/2026122916244312608",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "ddaily.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
       "id": "8c3be42ca727ac43",
       "publishedAt": "2026-12-29",
       "title": "증권사 토큰증권 사업 구체화…국내 협력·해외 RWA 진출 확대",
@@ -107,6 +202,32 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "fa12e0b604b48dfc",
+      "publishedAt": "2026-12-29",
+      "title": "정부 배출권 가격 안정책에…기후단체 “기업 감축 투자 저해” 반발",
+      "category": "시장·가격",
+      "summary": "2026년 배출권( KAU26 ) 기준 발동가격은 하단 2만원, 1단계 상단 4만5000원, 2단계 상단 6만원으로 설정됐다. 기준가격은 매년 ‘5%+최근 3년 평균 물가상승률’만큼 인상된다. 정부는 이를 통해 배출권 가격의 급등락을 막고...",
+      "source": "newstree.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newstree.kr/article/view/ntr202612290016",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "뉴스;트리",
+        "newstree.kr"
+      ],
+      "searchProviders": [
+        "Google News RSS",
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 2,
       "region": "국내"
     },
     {
@@ -158,6 +279,29 @@
       "region": "국내"
     },
     {
+      "id": "78ba3029a992defa",
+      "publishedAt": "2026-12-29",
+      "title": "베트남 증시, 21년 만에 '단일 거래소' 통합…299개 종목 호치민으로 대...",
+      "category": "제도",
+      "summary": "향후 HNX는 채권과 파생상품, 비상장주식시장(UPCoM), 탄소시장 등 특화 분야 육성에 집중한다. 거래소는 종목 통합과 함께 상장기업 품질 관리를 위한 2단 분류 제도도 가동했다. 지난 9일 VNX가 확정한 규정에...",
+      "source": "jemin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=856012",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "jemin.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "해외"
+    },
+    {
       "id": "afaedcd9dd052859",
       "publishedAt": "2026-12-29",
       "title": "배출권 경매 낙찰가, 상단 도달시 예비분 풀고 하단 미만시 수량 축소",
@@ -184,6 +328,29 @@
       "region": "국내"
     },
     {
+      "id": "b5b3994129ac7d32",
+      "publishedAt": "2026-12-29",
+      "title": "배출권 가격 안정화 제도 내년 시행",
+      "category": "시장·가격",
+      "summary": "배출권 가격 안정화 제도 내년 시행 환경일보",
+      "source": "환경일보",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLRFJiQ2UxcXRYUWJVYlozMUtFbGRLbmJqSVBJWXJabVlBdjV1ejAzRGJZRE1oVFVSSHltSm9sdkFvMTFfOVNtRW9UaXdjNElEd2hQQ0wxd2pIM0R6ZEh0ejFHWm5nWFJy?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "환경일보"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "9f081f3efbb2d2f2",
       "publishedAt": "2026-12-29",
       "title": "배출권 가격 1년 새 3배 뛰어도 4년을 끌었다…뒤늦은 ‘안정화 장치’...",
@@ -205,6 +372,29 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "fafcb9eeb1fe5fb8",
+      "publishedAt": "2026-12-29",
+      "title": "몽골, 국제감축사업 주요 유치국 부상...\"다양한 감축 잠재력 보유\"",
+      "category": "제도",
+      "summary": "풍부한 재생에너지 자원과 다양한 온실가스 감축 및 흡수 잠재력을 보유한 가운데, 지난 7월 '기후변화법' 제정을 통해 국제 탄소시장 참여를 위한 제도적 기반도 마련했기 때문이다. 정부도 몽골과 중앙아시아를...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17948",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "탄소시장"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -320,7 +510,8 @@
       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1439699",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "배출권"
+        "배출권",
+        "유상할당"
       ],
       "duplicateSources": [
         "daily.hankooki.com"
@@ -352,6 +543,29 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "20088bd351bcae77",
+      "publishedAt": "2026-12-29",
+      "title": "[기자의눈] 철강에 드리운 탄소판 '토법고로' 그림자",
+      "category": "제도",
+      "summary": "정부의 탄소 중립 목표 얘기다.정부는 지난해 2035년 국가 온실가스 감축 목표를 2018년 대비 53~61%로... 배출권 값은 올해 1월 말 t당 1만2400원에서 이달 24일 3만2950원으로 2.7배 뛰었다. 그런데 정부는 지난 28일 제22차...",
+      "source": "asiatoday.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011492",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateSources": [
+        "asiatoday.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -395,6 +609,30 @@
       ],
       "duplicateSources": [
         "sisacast.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "07633083c39c0874",
+      "publishedAt": "2026-12-29",
+      "title": "[ETF 시황] 태양광·방산 ETF 급등…코스피 상승에 인버스는 하락",
+      "category": "시장·가격",
+      "summary": "65%), 코스닥TOP10(5.15%), 2차전지(4.70%), 코스닥글로벌(4.26%) 테마가 강세를 보였다. 희토류(-1.74%), 베트남(-1.73%), 알리바바(-1.44%), 핀테크(-1.33%), 탄소 배출권 (-1.26%) 관련 ETF는 하락 마감했다.",
+      "source": "newspim.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspim.com/news/view/20261229000927",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "newspim.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1258,7 +1496,6 @@
         "mt.co.kr",
         "newsis.com",
         "ajunews.com",
-        "파이낸셜뉴스",
         "fnnews.com",
         "산경e뉴스",
         "newspim.com",
@@ -1270,6 +1507,7 @@
         "metroseoul.co.kr",
         "에너지타임즈",
         "뉴스;트리",
+        "파이낸셜뉴스",
         "메트로신문",
         "hankyung.com"
       ],
@@ -3927,8 +4165,9 @@
         "seoultimes.news",
         "popcornnews.net",
         "megaeconomy.co.kr",
-        "sedaily.com",
+        "thevaluenews.co.kr",
         "ftoday.co.kr",
+        "sedaily.com",
         "industrynews.co.kr",
         "m-i.kr",
         "joongangenews.com",
@@ -3939,7 +4178,6 @@
         "view.asiae.co.kr",
         "businessplus.kr",
         "pointe.co.kr",
-        "thevaluenews.co.kr",
         "hansbiz.co.kr"
       ],
       "searchProviders": [
