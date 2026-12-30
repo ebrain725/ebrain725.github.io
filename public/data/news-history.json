@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-31T04:56:43+09:00",
+  "generatedAt": "2026-12-31T08:20:54+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3693,
+  "itemCount": 3697,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-31",
   "sourceCommitsScanned": 0,
@@ -12,6 +12,104 @@
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "87d3b0073b8617f4",
+      "publishedAt": "2026-12-31",
+      "title": "낮에도 나스닥 200호가·토큰증권 ‘승부수’",
+      "category": "상쇄·외부사업",
+      "summary": "전기 시내버스 전환 사업 온실가스 감축실적 매각 수익과 연계한 ‘ 탄소배출권 투자계약증권’ 등 대체자산 상품화도 추진하며, 카카오그룹과의 제휴로 유통·전자지갑 확장 발판도 다지고 있다. 업계에서는 시간대...",
+      "source": "seoul.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/31/20261231023005?wlog_tag3=naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "seoul.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "c884a57dda84ada9",
+      "publishedAt": "2026-12-31",
+      "title": "과열된 지구에 불 지핀 인류…인공지능·전쟁이 불쏘시개로",
+      "category": "제도",
+      "summary": "온실가스 배출권 거래제 같은 주요 규제에 연동되는 하한선이 2050년까지 일정한 비율로 줄이는 ‘선형 감축’이기 때문이죠. 선형 감축은 미래 세대에 부담을 떠넘기는 경로란 지적을 받습니다. ■ 7분, 그리고 4568명...",
+      "source": "hani.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.hani.co.kr/arti/science/science_general/1294442.html",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "hani.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "9499caebe5279993",
+      "publishedAt": "2026-12-31",
+      "title": "“멀쩡한 화장품 원료, 왜 버려야 하죠?”, 윤종원 리본코리아 대표가 ...",
+      "category": "제도",
+      "summary": "제품 구매만으로 공식적인 온실가스 감축 실적이나 탄소 배출권 을 인정받는 것은 아니며, 리본코리아는 자발적 탄소시장(VCM)에서의 크레딧 발급을 위한 중장기 프로젝트도 추진 중이다. “친환경이라는 말보다 실제로...",
+      "source": "venturesquare.net",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.venturesquare.net/1124015/",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권",
+        "탄소시장"
+      ],
+      "duplicateSources": [
+        "venturesquare.net"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "54eba9976a91e841",
+      "publishedAt": "2026-12-31",
+      "title": "[신탁의 세계]④14년 만의 법 개정 시동…한국형 신탁 해법은",
+      "category": "제도",
+      "summary": "신탁법은 모든 재산을 맡길 수 있는 포괄주의를 취하지만, 자본 시장 법은 수탁 가능 재산을 7가지로 제한해 가상자산이나 탄소 배출권, 영업권 등의 편입이 불가능하다. 개정안은 우선 신탁재산과 직접 관련된 채무와...",
+      "source": "view.asiae.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://view.asiae.co.kr/article/2026123010490514864",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "view.asiae.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
     {
       "id": "f11dcfff4659ec02",
       "publishedAt": "2026-12-31",
@@ -301,12 +399,13 @@
         "gukjenews.com",
         "businesskorea.co.kr",
         "todayenergy.kr",
-        "venturesquare.net"
+        "venturesquare.net",
+        "hellot.net"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 4,
+      "duplicateCount": 5,
       "region": "국내"
     },
     {
