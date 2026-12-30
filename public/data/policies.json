@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-30T12:42:34+09:00",
+  "lastSync": "2026-12-30T13:25:11+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -27,10 +27,10 @@
     "Google News RSS",
     "NAVER API HUB"
   ],
-  "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
+  "warning": "기후부 보도자료: 키워드별 공식검색과 기본 RSS 복구에 모두 실패했습니다: 배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 배출권거래제: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상할당: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상경매: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 탄소시장: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 시장안정화: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 상쇄배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기본 RSS 복구: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기후부 공지·공고: 키워드별 공식검색과 기본 RSS 복구에 모두 실패했습니다: 배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 배출권거래제: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상할당: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상경매: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 탄소시장: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 시장안정화: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 상쇄배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기본 RSS 복구: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-30T12:42:34+09:00",
+    "generatedAt": "2026-12-30T13:25:11+09:00",
     "basisLatestDate": "2026-12-29",
     "basisCount": 10,
     "source": "fallback",
@@ -284,6 +284,37 @@
       "duplicateCount": 1,
       "contentFingerprint": "6c5ab8477be7723baa3f39ffdfba88cedbbaf2d5",
       "contentSignature": "온실가스배출권가격급등락막는다내년부터제도시행내년부터온실가스배출권경매가격이일정수준이상오르면정부가비축한예비분을추가로공급하고기획예산처는오늘28일무역보험공사에서박홍근장관주재로제22차배출권할당위원회를열고한국형"
+    },
+    {
+      "id": "b1e4e5a7019f8fdd",
+      "title": "오늘 의결된 방안은 배출권거래제가 한 단계 더 성숙하고 예측 가능한 시장으로 도약하는 중요한 초석이 될 것",
+      "sourceTitle": "온실가스 배출권 가격 급등락 막는 ‘한국형 시장 안정화 제도’ 내년 본격 시행",
+      "eventType": "시행",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "dateInference": "relative",
+      "startTime": "",
+      "timezone": "Asia/Seoul",
+      "organizer": "기후에너지환경부",
+      "location": "",
+      "status": "confirmed",
+      "evidence": "박 장관은 마무리 말씀을 통해 “오늘 의결된 방안은 배출권거래제가 한 단계 더 성숙하고 예측 가능한 시장으로 도약하는 중요한 초석이 될 것”이라며, 시장안정화예비분 제도가 내년 1월 경매부터 시행되는 만큼 기후에너지환경부를 비롯한 관계부처에게 신속한 후속 절차 진행을 당부하였다.",
+      "publishedAt": "2026-12-28",
+      "source": "기후부 보도자료",
+      "sourceType": "official",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10598&orgCd=&boardMasterId=939&boardId=1918460",
+      "sourceItemIds": [
+        "02aebdbb687b4add"
+      ],
+      "sourceUrls": [
+        "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10598&orgCd=&boardMasterId=939&boardId=1918460"
+      ],
+      "sources": [
+        "기후부 보도자료"
+      ],
+      "duplicateCount": 1,
+      "contentFingerprint": "da7117f46adcddbc8aabfa5fd6c2ac8fb5b3e3d7",
+      "contentSignature": "온실가스배출권가격급등락막는한국형시장안정화제도내년본격시행박홍근장관제22차배출권할당위원회개최사전공고된가격기준에따라경매물량을자동조절하는한국형시장안정화제도kmsr운영방안확정기획예산처는12월28일월14시50분무역보험공사에서박홍근기획예산처장관주재로제22차배출권할당위원회를개최하고한국형시장안정화예비분kmarketstabilityreserve제도운영방안과제3차계획기간배출권잔여량처리방안을심의의결하였다일시장소261228월14501630무역보험공사참석정부위원기획처장관주재산업부기후부등관계부처위원민간위원오형나위원경희대교수김선숙위원아주대교수김태영위원경상국립대교수김하나위원카이스트교수김성진위원환경연이재윤위원산업연이번회의는기획예산처출범이후처음개최되는배출권할당위원회이자제7기민간위원위촉후첫공식회의로신임위원에게위촉장을수여한후본회의를진행하였다박홍근장관은회의모두말씀을통해올해는제4차계획기간2630년이시작된첫해로서배출허용총량축소와유상할당비율확대등시장구조의근본적변화가본격화되고있다며적정수준의탄소가격형성은기업의자발적감축투자를이끄는필수신호이지만과도한가격변동성은기업경영의불확실성을키울수있다고강조하였다아울러국가중장기전략과재정운용의기반위에서배출권거래제가시장원리에따라안정적으로작동하고기업의저탄소전환투자를실질적으로뒷받침할수있도록위원들의전문성을바탕으로한적극적인의견제시를당부하였다이날위원회에서는내년1월경매부터새롭게도입되는한국형시장안정화예비분제도의세부운영기준을확정하였다한국형시장안정화예비분제도는배출권경매가격이사전에설정공고된기준발동가격을벗어날경우자동으로경매공급량을조절하는제도다기존에는거래시장상황에따라정부가재량적사후적으로개입하는방식이었다면신규제도는경매시장에서사전에공개된준칙에따라투명하고예측가능한방식으로경매공급량을조절함으로써기업의가격변동성에따른불확실성을완화하는데목적이있다구체적으로경매낙찰가격이상단기준에도달하면비축해둔예비분을경매에추가공급하여가격급등압력을완화하고하단기준미만으로하락하면예정된경매수량을축소유보하여가격급락을방어한다2026년배출권kau26기준발동가격은하단2만원1단계상단45만원2단계상단6만원이며매년53년이동평균물가상승률만큼인상된다예비분공급물량은4기총량인8527만톤을이행연도별로균등배분하며연도별물량은1단계상단40약680만톤2단계상단60약1020만톤로나누어공급한다아울러매월경매과정에서발생하는유찰물량은기업의배출권확보여건을고려해분기별1회재경매를실시하고최종유찰량은예비분으로편입할계획이다또한제3차계획기간2125년경매유찰량2600만톤을예비분으로이월하여제도시행초기의대응물량을확보한다한편위원회는제3차계획기간배출권거"
     },
     {
       "id": "a2682c0e859dc016",
@@ -1564,6 +1595,30 @@
       "searchProviders": [
         "Google News RSS"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "863f78e270cb0b92",
+      "publishedAt": "2026-12-30",
+      "title": "버려지는 재선충 감염목, 땅속 '탄소 자산'으로 바꾸자",
+      "category": "상쇄·외부사업",
+      "summary": "2026년 12월 국내 배출권 거래제 외부사업에 농경지 활용 바이오차 방법론이 처음 등록됐지만, 산림 현장의 이동식 탄화·임지 살포와 우드볼팅까지 감축 실적으로 인정받으려면 추가적인 제도 정비가 필요하다. 자발적...",
+      "source": "newspenguin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22660",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "newspenguin.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -6922,7 +6977,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "배출권거래제"
+        "배출권거래제",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "news2day.co.kr"
@@ -327538,14 +327594,14 @@
     "generatedNonNewsCount": 4612,
     "finalNonNewsCount": 4612,
     "previousScheduleCount": 46,
-    "finalScheduleCount": 46
+    "finalScheduleCount": 47
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-30T12:42:37+09:00",
-    "itemCount": 3677,
-    "archiveBefore": 3669,
-    "currentBefore": 3425,
+    "lastMergedAt": "2026-12-30T13:25:14+09:00",
+    "itemCount": 3678,
+    "archiveBefore": 3677,
+    "currentBefore": 3426,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {

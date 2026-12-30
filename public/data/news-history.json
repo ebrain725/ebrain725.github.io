@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-30T12:42:37+09:00",
+  "generatedAt": "2026-12-30T13:25:14+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3677,
+  "itemCount": 3678,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-30",
   "sourceCommitsScanned": 0,
@@ -61,6 +61,30 @@
       "searchProviders": [
         "Google News RSS"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "863f78e270cb0b92",
+      "publishedAt": "2026-12-30",
+      "title": "버려지는 재선충 감염목, 땅속 '탄소 자산'으로 바꾸자",
+      "category": "상쇄·외부사업",
+      "summary": "2026년 12월 국내 배출권 거래제 외부사업에 농경지 활용 바이오차 방법론이 처음 등록됐지만, 산림 현장의 이동식 탄화·임지 살포와 우드볼팅까지 감축 실적으로 인정받으려면 추가적인 제도 정비가 필요하다. 자발적...",
+      "source": "newspenguin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22660",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "newspenguin.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -4724,7 +4748,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "배출권거래제"
+        "배출권거래제",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "news2day.co.kr"
