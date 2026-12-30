@@ -1,17 +1,41 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-30T21:12:45+09:00",
+  "generatedAt": "2026-12-31T02:23:09+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3692,
+  "itemCount": 3693,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-30",
+  "latestPublishedAt": "2026-12-31",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "f11dcfff4659ec02",
+      "publishedAt": "2026-12-31",
+      "title": "21셰어스, TETH·TSOL·TDOG 청산…문 닫는 9개 펀드 자산은 전체 2%에 불...",
+      "category": "제도",
+      "summary": "TSOL의 12월 28일 순자산가치는 주당 5.82달러였으며, 입금 시점은 공개되지 않았다.업계 정리 국면에서 나온 연쇄 폐쇄같은 날 미국 SEC 공시에서는 테우크리움 트레이딩이 7RCC 현물 비트코인·탄소 배출권 선물...",
+      "source": "wikitree.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.wikitree.co.kr/articles/1187854",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "wikitree.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
     {
       "id": "3f940178af681696",
       "publishedAt": "2026-12-30",
@@ -276,12 +300,13 @@
       "duplicateSources": [
         "gukjenews.com",
         "businesskorea.co.kr",
-        "todayenergy.kr"
+        "todayenergy.kr",
+        "venturesquare.net"
       ],
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 3,
+      "duplicateCount": 4,
       "region": "국내"
     },
     {
@@ -2249,7 +2274,6 @@
         "KAU26"
       ],
       "duplicateSources": [
-        "투데이에너지",
         "todayenergy.kr",
         "nocutnews.co.kr",
         "bizwork.co.kr",
@@ -2270,13 +2294,14 @@
         "metroseoul.co.kr",
         "에너지타임즈",
         "뉴스;트리",
+        "투데이에너지",
         "파이낸셜뉴스",
         "메트로신문",
         "hankyung.com"
       ],
       "searchProviders": [
-        "Google News RSS",
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "duplicateCount": 24,
       "region": "국내"
