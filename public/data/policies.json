@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-30T13:25:11+09:00",
+  "lastSync": "2026-12-30T15:19:39+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "기후부 보도자료: 키워드별 공식검색과 기본 RSS 복구에 모두 실패했습니다: 배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 배출권거래제: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상할당: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상경매: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 탄소시장: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 시장안정화: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 상쇄배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기본 RSS 복구: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기후부 공지·공고: 키워드별 공식검색과 기본 RSS 복구에 모두 실패했습니다: 배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 배출권거래제: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상할당: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상경매: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 탄소시장: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 시장안정화: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 상쇄배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기본 RSS 복구: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-30T13:25:11+09:00",
+    "generatedAt": "2026-12-30T15:19:39+09:00",
     "basisLatestDate": "2026-12-29",
     "basisCount": 10,
     "source": "fallback",
@@ -1562,6 +1562,7 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "dailian.co.kr",
         "todayenergy.kr",
         "discoverynews.kr",
         "queen.co.kr"
@@ -1569,7 +1570,7 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
-      "duplicateCount": 3,
+      "duplicateCount": 4,
       "region": "국내"
     },
     {
@@ -1696,6 +1697,29 @@
       "region": "국내"
     },
     {
+      "id": "e6abd175af79b932",
+      "publishedAt": "2026-12-30",
+      "title": "국내 증시 31일 휴장…내년 1월 4일 오전 10시 첫 개장",
+      "category": "제도",
+      "summary": "다만 돈육선물은 기존 거래시간을 유지하며, 야간거래도 오후 6시부터 정상 운영된다. 금시장은 개장 시간이 오전 10시로 한 시간 늦춰진다. 석유시장과 배출권 시장은 기존 거래시간을 유지한다.",
+      "source": "einfomax.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451929",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "einfomax.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "f1304b90628e7792",
       "publishedAt": "2026-12-30",
       "title": "[해외브리핑] 올해 극한기상 대부분 악화…인간 대응방식도 피해 키워",
@@ -1707,7 +1731,10 @@
       "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17952",
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
-        "탄소시장"
+        "탄소시장",
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
       ],
       "duplicateSources": [
         "esgeconomy.com"
@@ -1784,6 +1811,30 @@
       ],
       "duplicateSources": [
         "businesspost.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "d6df56d5fea58b1c",
+      "publishedAt": "2026-12-30",
+      "title": "[2027 기후·멸종과제] ④ 790조 규모 기후금융, 감축 성적표는 깜깜이",
+      "category": "제도",
+      "summary": "정부가 기후금융 공급 계획을 790조 원까지 확대했지만, 정작 금융 지원이 온실가스 감축으로 얼마나... 기후금융이 실제 산업 전환으로 이어지려면 자금 지원과 함께 배출권 거래제, 녹색 제품의 공공조달, 재생에너지...",
+      "source": "newspenguin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22644",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "newspenguin.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1881,6 +1932,54 @@
       ],
       "duplicateSources": [
         "jemin.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
+    },
+    {
+      "id": "03ba15e1eaadba0c",
+      "publishedAt": "2026-12-30",
+      "title": "2027년 탄소 배출권 준거가격 1만6988원···4년 연속 하락 끝 84% 반등",
+      "category": "시장안정",
+      "summary": "국내 탄소 배출권 의 2027년 준거가격이 4년 연속 하락을 끝내고 크게 올랐다. 탄소 배출권 전문 리서치 업체 나무이엔알(NAMU EnR)은 2027년 탄소 배출권 시장안정화조치 준거가격이 톤당 1만6988원으로 산정됐다고 30일...",
+      "source": "seoulfn.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=647260",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "seoulfn.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "35fd9b536958df48",
+      "publishedAt": "2026-12-30",
+      "title": "'끝나지 않은 위기' K-철강, 생존 전략 마련 '사활'",
+      "category": "제도",
+      "summary": "이와 함께 산업연구원은 중국의 과잉생산과 국내 기업들의 전기료· 탄소 배출권 등 생산비 부담 역시 부정적인 요인으로 짚었다. 본격적 업황 회복은 2028년 이후로 늦어질 것으로 예상했다. 이에 업계는 생존 전략...",
+      "source": "newsprime.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=761245",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "newsprime.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -6813,9 +6912,9 @@
         "배출권거래제"
       ],
       "duplicateSources": [
+        "ftoday.co.kr",
         "seoultimes.news",
         "thevaluenews.co.kr",
-        "ftoday.co.kr",
         "fnnews.com",
         "pinpointnews.co.kr",
         "megaeconomy.co.kr",
@@ -327593,15 +327692,15 @@
     "previousNonNewsCount": 4612,
     "generatedNonNewsCount": 4612,
     "finalNonNewsCount": 4612,
-    "previousScheduleCount": 46,
+    "previousScheduleCount": 47,
     "finalScheduleCount": 47
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-30T13:25:14+09:00",
-    "itemCount": 3678,
-    "archiveBefore": 3677,
-    "currentBefore": 3426,
+    "lastMergedAt": "2026-12-30T15:19:42+09:00",
+    "itemCount": 3682,
+    "archiveBefore": 3678,
+    "currentBefore": 3430,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
