@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "requestedStartDate": "2015-01-01",
   "startedAt": "2026-09-09T19:46:11+09:00",
-  "generatedAt": "2026-12-30T05:55:27+09:00",
+  "generatedAt": "2026-12-31T05:22:10+09:00",
   "scope": {
     "ministry": "기후부 보도자료·공지사항: 핵심 키워드는 제목·본문, 확대 키워드는 제목으로 판정; 이전 이력 보존",
     "krx": "한국거래소 배출권시장 공지사항 일반 게시물 전체",
@@ -126,7 +126,7 @@
     {
       "source": "기후부 보도자료",
       "section": "press",
-      "requestedStartDate": "2026-10-31",
+      "requestedStartDate": "2026-11-01",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -246,14 +246,14 @@
       "pageSize": 1000,
       "pagesFetched": 1,
       "rawRows": 1000,
-      "inRangeMatchedRows": 40,
-      "itemCount": 40,
+      "inRangeMatchedRows": 41,
+      "itemCount": 41,
       "directCount": 18,
-      "relatedCount": 22,
+      "relatedCount": 23,
       "earliest": "2026-11-02",
-      "latest": "2026-12-29",
+      "latest": "2026-12-30",
       "oldestSeen": "2026-02-12",
-      "newestSeen": "2026-12-29",
+      "newestSeen": "2026-12-30",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
       "complete": true,
@@ -305,7 +305,7 @@
         "급전": 0,
         "경제급전": 0,
         "계통운영": 0,
-        "석탄발전": 2,
+        "석탄발전": 3,
         "석탄화력": 0,
         "LNG발전": 0,
         "가스발전": 0,
@@ -372,7 +372,7 @@
     {
       "source": "기후부 공지·공고",
       "section": "notice",
-      "requestedStartDate": "2026-10-31",
+      "requestedStartDate": "2026-11-01",
       "transport": "unfiltered-rss-local-split-keyword-filter",
       "keywordRule": {
         "titleAndContent": [
@@ -492,14 +492,14 @@
       "pageSize": 200,
       "pagesFetched": 1,
       "rawRows": 200,
-      "inRangeMatchedRows": 14,
-      "itemCount": 14,
+      "inRangeMatchedRows": 16,
+      "itemCount": 16,
       "directCount": 8,
-      "relatedCount": 6,
+      "relatedCount": 8,
       "earliest": "2026-11-04",
-      "latest": "2026-12-29",
+      "latest": "2026-12-31",
       "oldestSeen": "2026-09-03",
-      "newestSeen": "2026-12-29",
+      "newestSeen": "2026-12-31",
       "crossedRequestedStart": true,
       "stopReason": "date-boundary",
       "complete": true,
@@ -558,8 +558,8 @@
         "SMP": 0,
         "계통한계가격": 0,
         "원자력발전": 0,
-        "원전": 0,
-        "재생에너지": 4,
+        "원전": 1,
+        "재생에너지": 5,
         "신재생에너지": 0,
         "RPS": 0,
         "수소발전": 0,
@@ -635,11 +635,11 @@
   ],
   "warnings": [],
   "coverage": {
-    "itemCount": 1757,
+    "itemCount": 1760,
     "counts": {
       "krx_notice": 316,
-      "notice": 453,
-      "press": 988
+      "notice": 455,
+      "press": 989
     },
     "earliest": {
       "krx_notice": "2015-01-07",
@@ -648,16 +648,16 @@
     },
     "latest": {
       "krx_notice": "2026-10-14",
-      "notice": "2026-12-29",
-      "press": "2026-12-29"
+      "notice": "2026-12-31",
+      "press": "2026-12-30"
     },
     "directCounts": {
-      "press": 461,
+      "press": 460,
       "notice": 233
     },
     "relatedCounts": {
-      "press": 527,
-      "notice": 220
+      "press": 529,
+      "notice": 222
     },
     "labels": {
       "press": "기후부 보도자료",
@@ -666,6 +666,60 @@
     }
   },
   "items": [
+    {
+      "id": "86607d4fdaf6b28c",
+      "publishedAt": "2026-12-31",
+      "title": "(기후부고시2026-350호) 재생에너지 공급의무화제도 및 연료 혼합의무화제도 관리운영지침",
+      "category": "제도",
+      "summary": "기후에너지환경부 고시 제2026?350호 「재생에너지 공급의무화제도 및 연료 혼합의무화제도 관리·운영지침(기후에너지환경부 고시 제2026-350호)」을 개정하고, 다음과 같이 고시합니다. 2026년 12월 31일 기후에너지환경부장관",
+      "source": "기후부 공지·공고",
+      "sourceType": "official",
+      "section": "notice",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=200&maxIndexPages=10&searchKey=&searchValue=&menuId=10524&orgCd=&boardMasterId=39&boardId=1918500",
+      "matchedKeywords": [
+        "재생에너지"
+      ],
+      "matchedFields": [
+        "title"
+      ],
+      "keywordScope": "related"
+    },
+    {
+      "id": "db7a5fb1e38c9c67",
+      "publishedAt": "2026-12-30",
+      "title": "기후에너지환경부와 고용노동부, 석탄발전 노동자 고용안정 위해 힘 모은다",
+      "category": "제도",
+      "summary": "▷ 기후부,노동부와 11개 기관, 석탄발전 노동자 고용안정 위한 업무협약 체결 ▷ 발전소 폐지일정 적시 안내, 고용정보 데이터베이스(DB) 구축, 노동자 개인별 밀착 지원 등 추진 기후에너지환경부(장관 김성환)와 고용노동부(장관 김영훈)는 12월 30일(수) 한국전력 남서울본부(서울 영등포구 소재)에서 한국남동발전 등 발전 5사, 지방 고용노동관서 및 고용노동부 6개 산하기관 등과 함께 [석탄발전 노동자 고용안정을 위한 업무협약]을 체결한다. ㅇ 일시: 2026.12.30.(수) 14:50~15:30 ㅇ 장소: 한국전력공사 남서울본부 9층 대강당(서울 영등포구 여의동로7길 5) ㅇ 참석: (정부) 기후에너지환경부, 고용노동부, 부산·대전지방고용노동청(산하기관) 한국남동발전, 한국중부발전, 한국서부발전, 한국남부발전, 한국동서발전, 한국산업안전보건공단, 한국산업인력공단, 한국고용정보원, 한국폴리텍대학, 노사발전재단, 한국사회적기업진흥원, 이번 협약은 탄소중립 이행에 따른 석탄화력발전소 단계적 폐지를 앞두고, 관계기관 간 긴밀한 협력체계를 구축하여 발전산업 전환 과정에서 노동자의 고용안정을 빈틈없이 지원하기 위해 마련되었다. 올해 12월 16일 발표된 [석탄발전 폐지 및 지원 로드맵]에 따르면, 지난해 태안 1호기를 시작으로 내년에는 하동,보령,삼천포에서 석탄화력발전소 7기가 폐지되며 2040년까지 총 60기가 순차적으로 폐지될 예정이다. 석탄화력발전소 노동자 및 폐지지역 지원 특별법 시행이 내년 9월로 예정되어 있으나, 고용노동부와 기후에너지환경부 및 11개 관계기관은 법 시행 이전부터 노동자의 고용안정 지원에 공백이 발생하지 않도록 선제적으로 지원체계를 구축해야 한다는 데 뜻을 모았다. 이번 협약의 주요 내용은 다음과 같다. 첫째, 석탄화력발전소 폐지 일정을 체계적으로 수립하고 노동자들에게 적시에 안내한다. 발전소별 폐지 일정을 구체화하고 영향이 예상되는 노동자들에게 사전 안내하고 의견을 수렴하여, 향후 고용변화에 대한 불확실성을 줄이고 체계적인 대응 기반을 마련한다. 둘째, 발전소 폐지에 따른 영향을 받는 노동자 현황을 상세히 파악하고 발전사 및 협력사의 차질 없는 인재 운용을 지원한다. 폐지가 예정된 발전소와 그 협력사에 종사하는 노동자 현황을 면밀하게 파악하고, 직무전환, 재배치 등 인재 운용계획을 수립·점검한다. 발전사 및 협력사 간 인재 운용을 연계하는 공동 전환체계 구축을 지원하고, 개인별 찾아가는 고용서비스를 제공할 수 있도록 노사와 함께 고용정보 데이터베이스(DB)를 구축한다. 셋째, 현장 수요에 기반한 맞춤형 지원방안을 마련한다. 직무훈련, 이,전직 지원, 창업 지원, 상담 및 프로파일링* 등 현장 수요를 기반으로 맞춤형 지원을 제공한다. 특히, 지난 8일 신청 접수를 시작한 정의로운전환 특별지구, 제도를 중심으로, 지역이 원하는 고용안정,대체산업 육성 등을 관계부처가 일괄로 지원한다. 발전소 폐지 예정 지역의 고용노동관서는 ‘고용안정추진단’을 구성 운영해, 고용정보 데이터베이스(DB)를 기반으로 한 명의 노동자도 놓치지 않는 촘촘한 현장 밀착형 지원을 제공한다. * (프로파일링) 노동자의 직무경험, 자격 등을 토대로 개인의 취업 역량을 분석 넷째, 노사,지역 등 이해관계자 대화를 위한 소통·협력체계를 운영한다. 중앙과 지역 단위의 중층적 소통,협력 체계를 구축해 석탄발전산업 전환에 따른 영향을 받는 당사자들의 목소리를 경청한다. ‘국가기후위기대응위원회’, ‘산업전환고용안정전문위원회’, ‘정의로운전환협의체’, ‘지역 노사민정협의회’ 등 대화기구 간 유기적 연계를 강화하고, 논의 결과의 정책 반영을 통해 대화의 효능감을 높여 나간다. 한편, 이번 협약은 중앙부처 뿐 아니라, 고용노동부 6개 산하기관 및 발전 5사, 지방 고용노동관서가 협력해 가용 정책수단을 결집한 포괄적 지원체계를 마련한다는 데 의미가 크다. 각 기관은 소관 기능과 전문성을 바탕으로, 석탄발전 노동자의 고용안정을 위해 다각적인 지원을 추진할 예정이다. 김성환 기후에너지환경부 장관은 “석탄발전 폐지는 단순히 발전소의 문을 닫는 것이 아니라 지역산업과 일자리를 지속가능한 방향으로 전환하는 과정”이라며 “이번 협약을 시작으로 기존 석탄발전 인프라를 활용한 재생에너지 중심의 대체사업을 적극 발굴하고, 노동자들이 쌓아온 숙련과 경험이 새로운 일자리로 이어질 수 있도록 고용노동부 및 발전공기업과 긴밀히 협력해 나가겠다”라고 밝혔다. 김영훈 고용노동부 장관은 “석탄발전 산업이 전환되더라도, 노동자의 일자리와 삶은 흔들리지 않아야 한다.”며, “발전사와 협력사 노동자 모두가 쌓아온 숙련과 경험을 살려 앞으로도 계속 일하실 수 있도록 정부가 든든하게 뒷받침하겠다.”고 밝혔다. 붙임. 석탄발전 노동자 고용안정을 위한 업무협약서. 끝.",
+      "source": "기후부 보도자료",
+      "sourceType": "official",
+      "section": "press",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=1000&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1918980",
+      "matchedKeywords": [
+        "석탄발전"
+      ],
+      "matchedFields": [
+        "title"
+      ],
+      "keywordScope": "related"
+    },
+    {
+      "id": "e3a97e4766c126c8",
+      "publishedAt": "2026-12-30",
+      "title": "[공고]신규원전(대형) 전원개발사업 예정구역 지정전략환경영향평가서(초안) 및 기후변화영향평가서(초안) 주민 등의 의견 수렴 결과 및 반영 여부 공개",
+      "category": "제도",
+      "summary": "기후에너지환경부 공고 제2026-1157호 신규원전(대형) 전원개발사업 예정구역 지정 전략환경영향평가서(초안) 및 기후변화영향평가서(초안) 주민 등의 의견 수렴 결과 및 반영 여부 공개 신규원전(대형) 전원개발사업 예정구역 지정 전략환경영향평가서(초안) 및 기후변화영향평가서(초안)에 대하여 「환경영향평가법」 제13조 및 「기후위기 대응을 위한 탄소중립·녹색성장 기본법」 제23조에 따라 공고·공람 및 설명회 등을 통해 주민 등의 의견을 수렴하고, 「환경영향평가법 시행령」 제19조에 따라 주민 등의 의견 수렴 결과 및 반영 여부를 다음과 같이 공개합니다. 2026년 12월 30일 기후에너지환경부장관 1. 계획의 개요 가. 계 획 명 : 신규원전(대형) 전원개발사업 예정구역 지정 나. 위 치 : 경상북도 영덕군 영덕읍 석리?노물리?매정리, 축산면 경정리 일원 다. 규 모 : 발전용량 2.8GW(1.4GW급 × 2기), 면적 3,247,130㎡ 라. 사 업 자 : 한국수력원자력(주) 마. 계획수립기관·승인기관 : 기후에너지환경부 2. 공개 기간 및 방법 가. 공개기간 : 2026. 12. 30.～2027. 1. 13. 나. 공개방법 : 기후에너지환경부 홈페이지(www.mcee.go.kr) 및 환경영향평가 정보지원시스템(www.eiass.go.kr)에 게시 다. 공개내용 : 주민 등의 의견 수렴 결과 및 반영 여부(붙임 참조) ※ 그 밖의 자세한 사항은 기후에너지환경부 원전산업정책과(☎044-201-7818)로 문의하시기 바랍니다. 붙임 주민 등의 의견수렴 결과 및 반영 여부 1부. 끝.",
+      "source": "기후부 공지·공고",
+      "sourceType": "official",
+      "section": "notice",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=200&maxIndexPages=10&searchKey=&searchValue=&menuId=10524&orgCd=&boardMasterId=39&boardId=1919150",
+      "matchedKeywords": [
+        "원전"
+      ],
+      "matchedFields": [
+        "title"
+      ],
+      "keywordScope": "related"
+    },
     {
       "id": "3c8401b25b7fe34e",
       "publishedAt": "2026-12-29",
@@ -682,7 +736,28 @@
       "matchedFields": [
         "title"
       ],
-      "keywordScope": "related"
+      "keywordScope": "related",
+      "eventMatches": [
+        {
+          "id": "renewables_rps",
+          "label": "재생에너지·RPS",
+          "scope": "related",
+          "matchedTerms": [
+            "재생에너지"
+          ],
+          "matchedFields": [
+            "title"
+          ]
+        }
+      ],
+      "eventIds": [
+        "renewables_rps"
+      ],
+      "eventTypes": [
+        "재생에너지·RPS"
+      ],
+      "eventPrimary": "재생에너지·RPS",
+      "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
       "id": "0bb5265ef0720bbf",
@@ -804,10 +879,30 @@
         "재생에너지"
       ],
       "matchedFields": [
-        "content",
         "title"
       ],
-      "keywordScope": "direct"
+      "keywordScope": "related",
+      "eventMatches": [
+        {
+          "id": "renewables_rps",
+          "label": "재생에너지·RPS",
+          "scope": "related",
+          "matchedTerms": [
+            "재생에너지"
+          ],
+          "matchedFields": [
+            "title"
+          ]
+        }
+      ],
+      "eventIds": [
+        "renewables_rps"
+      ],
+      "eventTypes": [
+        "재생에너지·RPS"
+      ],
+      "eventPrimary": "재생에너지·RPS",
+      "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
       "id": "834ee518539efd8d",
@@ -978,7 +1073,7 @@
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
-      "id": "8ad8f4ec02dc5e94",
+      "id": "02aebdbb687b4add",
       "publishedAt": "2026-12-28",
       "title": "온실가스 배출권 가격 급등락 막는 ‘한국형 시장 안정화 제도’ 내년 본격 시행",
       "category": "유상경매",
@@ -986,7 +1081,7 @@
       "source": "기후부 보도자료",
       "sourceType": "official",
       "section": "press",
-      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=1000&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1918460",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=30&maxIndexPages=10&searchKey=titleOrContent&searchValue=%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%99%94&menuId=10598&orgCd=&boardMasterId=939&boardId=1918460",
       "matchedKeywords": [
         "유상할당",
         "유상 할당",
@@ -1010,6 +1105,12 @@
         "이월",
         "MSR"
       ],
+      "matchedFields": [
+        "content",
+        "evidence",
+        "title"
+      ],
+      "keywordScope": "direct",
       "eventMatches": [
         {
           "id": "paid_allocation_ratio",
@@ -1097,7 +1198,8 @@
           "matchedTerms": [
             "배출권",
             "배출권거래제",
-            "온실가스 배출권"
+            "온실가스 배출권",
+            "K-ETS"
           ],
           "matchedFields": [
             "title",
@@ -1125,12 +1227,6 @@
         "배출권·배출권거래제·ETS"
       ],
       "eventPrimary": "유상할당 비율",
-      "keywordScope": "direct",
-      "matchedFields": [
-        "content",
-        "evidence",
-        "title"
-      ],
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
@@ -1145,12 +1241,37 @@
       "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=1000&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardId=1918250",
       "matchedKeywords": [
         "이월",
-        "의무이행"
+        "의무이행",
+        "이행실적"
       ],
       "matchedFields": [
-        "content"
+        "content",
+        "evidence"
       ],
-      "keywordScope": "direct"
+      "keywordScope": "direct",
+      "eventMatches": [
+        {
+          "id": "compliance_settlement_deadline",
+          "label": "이행·정산·제출기한",
+          "scope": "direct",
+          "matchedTerms": [
+            "이행실적",
+            "의무이행"
+          ],
+          "matchedFields": [
+            "content",
+            "evidence"
+          ]
+        }
+      ],
+      "eventIds": [
+        "compliance_settlement_deadline"
+      ],
+      "eventTypes": [
+        "이행·정산·제출기한"
+      ],
+      "eventPrimary": "이행·정산·제출기한",
+      "taxonomyVersion": "2026-09-11-v1-user-38-events"
     },
     {
       "id": "493d714e9841125d",
@@ -1168,7 +1289,16 @@
       "matchedFields": [
         "content"
       ],
-      "keywordScope": "direct"
+      "keywordScope": "direct",
+      "previousTaxonomyClassification": {
+        "keywordScope": "direct"
+      },
+      "taxonomyRetention": {
+        "status": "retained_unmatched",
+        "reason": "NO_CURRENT_TAXONOMY_MATCH",
+        "taxonomyVersion": "2026-09-11-v1-user-38-events",
+        "recordKey": "climate|1918300"
+      }
     },
     {
       "id": "e13236e3ce1004bf",
@@ -102999,8 +103129,8 @@
     }
   ],
   "collectionMode": "incremental",
-  "queryStartDate": "2026-10-31",
-  "queryEndDate": "2026-12-30",
+  "queryStartDate": "2026-11-01",
+  "queryEndDate": "2026-12-31",
   "climateKeywordExpansion": {
     "version": "2026-09-11-v1-38-topics",
     "sharedWith": "산업부 보도자료·공지사항",
@@ -103121,8 +103251,8 @@
       ]
     },
     "collectionMode": "incremental",
-    "queryStartDate": "2026-10-31",
-    "queryEndDate": "2026-12-30"
+    "queryStartDate": "2026-11-01",
+    "queryEndDate": "2026-12-31"
   },
   "policyEventTaxonomy": {
     "version": "2026-09-11-v1-user-38-events",
@@ -103135,8 +103265,8 @@
     "krxRule": "배출권시장 전용 공지 전체를 direct로 보존하고 세부 이벤트를 태깅"
   },
   "retentionAudit": {
-    "previousUnique": 1753,
-    "currentUnique": 1757,
+    "previousUnique": 1757,
+    "currentUnique": 1760,
     "missing": 0
   }
 }
