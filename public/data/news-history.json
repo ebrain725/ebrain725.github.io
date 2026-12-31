@@ -1,17 +1,40 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2027-01-01T02:32:07+09:00",
+  "generatedAt": "2027-01-01T08:20:20+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3715,
+  "itemCount": 3718,
   "earliestPublishedAt": "2026-08-06",
-  "latestPublishedAt": "2026-12-31",
+  "latestPublishedAt": "2027-01-01",
   "sourceCommitsScanned": 0,
   "sourceSnapshotsScanned": 0,
   "historicalRowsScanned": 0,
   "historicalMaxSnapshotCount": 0,
   "recoveredFromGitHistory": 0,
   "items": [
+    {
+      "id": "1171d9d73b86894c",
+      "publishedAt": "2027-01-01",
+      "title": "전기차 충전소 헛걸음 줄인다…고장 정보 실시간 확인 [2027 달라지는 것...",
+      "category": "시장안정",
+      "summary": "배출권 가격 급등락 시 별도의 심의를 거쳐 안정화 조치를 시행하던 기존 방식에서 사전에 설정한 기준에 따라 공급 물량을 자동으로 조절하는 방식으로 바뀐다. 가격 급등 시 예비분을 추가 공급하고 급락하면 경매...",
+      "source": "dailian.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.dailian.co.kr/news/view/1734225/?sc=Naver",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "dailian.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
+    },
     {
       "id": "da1e1ba1af8b2b17",
       "publishedAt": "2026-12-31",
@@ -79,6 +102,30 @@
       ],
       "duplicateSources": [
         "kor.theasian.asia"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "1a7a83155b3a55ad",
+      "publishedAt": "2026-12-31",
+      "title": "콘크리트 대신 '나무'로 짓는 LH 아파트… 탄소 배출 9분의 1로 줄어",
+      "category": "제도",
+      "summary": "40% 온실가스 감축(NDC)을 목표로 하고 있으며, 건물 부문도 32.8%가 할당돼 있다. 하지만 여전히 철근과... 탄소세 또는 배출권 거래제와 연계해 목재 사용으로 절감된 탄소량에 경제적 가치를 부여하고, 친환경 목조 주택에...",
+      "source": "straightnews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319037",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "straightnews.co.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -518,6 +565,31 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "b935fce81bd802c5",
+      "publishedAt": "2026-12-31",
+      "title": "'27년 ESG, 규제 대응 넘어 산업 경쟁력과 기업가치 좌우한다",
+      "category": "시장안정",
+      "summary": "국내에서는 제4차 배출권 거래제 계획기간에 접어들면서 유상할당 확대와 시장안정화 제도 변화에 대한 대응이 요구된다. 전력 확보 경쟁도 심화할 전망이다. 국제에너지기구(IEA)는 세계 데이터센터 전력 소비량이...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17980",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
