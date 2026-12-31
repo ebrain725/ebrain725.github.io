@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-31T10:23:38+09:00",
+  "generatedAt": "2026-12-31T12:55:52+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3705,
+  "itemCount": 3707,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-31",
   "sourceCommitsScanned": 0,
@@ -55,6 +55,30 @@
       ],
       "duplicateSources": [
         "dailypop.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "1845607e0a06abbd",
+      "publishedAt": "2026-12-31",
+      "title": "장애인 복지와 탄소중립 연계…정원석 회장, UN피스코 SDGs 대상",
+      "category": "상쇄·외부사업",
+      "summary": "재단은 서울시와 민간기업 등과 협력해 미세먼지 저감과 탄소중립을 위한 산림탄소 상쇄 사업을 진행했다.... 장애인과 시민, 기업이 함께 산림 조성에 참여하도록 했으며, 사업을 통해 확보한 탄소 배출권 은 서울시에...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17974",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -325,6 +349,29 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "22da34dced0e52c9",
+      "publishedAt": "2026-12-31",
+      "title": "\"반도체 산단 용수 공급 비용, 가뭄 대응 비용과 구분해야\"",
+      "category": "제도",
+      "summary": "전기요금과 달리 기후위기 대응 비용 구분 없어 현행 전기요금은 재생에너지 공급 의무 이행과 배출권 거래, 석탄발전 감축 등에 드는 비용을 기후환경요금으로 별도 산정한다. 반면 공업용수 요금은 가뭄 대응에 필요한...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17973",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {

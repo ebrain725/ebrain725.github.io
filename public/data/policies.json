@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-31T10:23:34+09:00",
+  "lastSync": "2026-12-31T12:55:47+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-31T10:23:34+09:00",
+    "generatedAt": "2026-12-31T12:55:47+09:00",
     "basisLatestDate": "2026-12-29",
     "basisCount": 10,
     "source": "fallback",
@@ -1597,6 +1597,30 @@
       "region": "국내"
     },
     {
+      "id": "1845607e0a06abbd",
+      "publishedAt": "2026-12-31",
+      "title": "장애인 복지와 탄소중립 연계…정원석 회장, UN피스코 SDGs 대상",
+      "category": "상쇄·외부사업",
+      "summary": "재단은 서울시와 민간기업 등과 협력해 미세먼지 저감과 탄소중립을 위한 산림탄소 상쇄 사업을 진행했다.... 장애인과 시민, 기업이 함께 산림 조성에 참여하도록 했으며, 사업을 통해 확보한 탄소 배출권 은 서울시에...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17974",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "f52a3f30e9d15f4d",
       "publishedAt": "2026-12-31",
       "title": "배출권 가격 급등락 땐 수급 조절…단기예보 정교해진다[새해 달라지는...",
@@ -1901,6 +1925,29 @@
       ],
       "eventPrimary": "재생에너지·RPS",
       "taxonomyVersion": "2026-09-11-v1-user-38-events"
+    },
+    {
+      "id": "22da34dced0e52c9",
+      "publishedAt": "2026-12-31",
+      "title": "\"반도체 산단 용수 공급 비용, 가뭄 대응 비용과 구분해야\"",
+      "category": "제도",
+      "summary": "전기요금과 달리 기후위기 대응 비용 구분 없어 현행 전기요금은 재생에너지 공급 의무 이행과 배출권 거래, 석탄발전 감축 등에 드는 비용을 기후환경요금으로 별도 산정한다. 반면 공업용수 요금은 가뭄 대응에 필요한...",
+      "source": "esgeconomy.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17973",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "region": "국내"
     },
     {
       "id": "3f940178af681696",
@@ -328382,10 +328429,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-31T10:23:38+09:00",
-    "itemCount": 3705,
-    "archiveBefore": 3697,
-    "currentBefore": 3453,
+    "lastMergedAt": "2026-12-31T12:55:52+09:00",
+    "itemCount": 3707,
+    "archiveBefore": 3705,
+    "currentBefore": 3455,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
