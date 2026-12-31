@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-31T15:15:31+09:00",
+  "lastSync": "2026-12-31T18:20:06+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -27,10 +27,10 @@
     "Google News RSS",
     "NAVER API HUB"
   ],
-  "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
+  "warning": "기후부 보도자료: 키워드별 공식검색과 기본 RSS 복구에 모두 실패했습니다: 배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 배출권거래제: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상할당: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상경매: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 탄소시장: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 시장안정화: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 상쇄배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기본 RSS 복구: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기후부 공지·공고: 키워드별 공식검색과 기본 RSS 복구에 모두 실패했습니다: 배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 배출권거래제: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상할당: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 유상경매: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 탄소시장: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 시장안정화: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 상쇄배출권: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 기본 RSS 복구: www.mcee.go.kr: <urlopen error timed out> / mcee.go.kr: <urlopen error timed out> | 한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden | 배출권시장 뉴스: news.google.com: HTTP Error 429: Too Many Requests",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2026-12-31T15:15:31+09:00",
+    "generatedAt": "2026-12-31T18:20:06+09:00",
     "basisLatestDate": "2026-12-29",
     "basisCount": 10,
     "source": "fallback",
@@ -1597,6 +1597,30 @@
       "region": "국내"
     },
     {
+      "id": "2e91f96e2daece4b",
+      "publishedAt": "2026-12-31",
+      "title": "탄소 배출권 허브 싱가포르, 아세안 전력망 확장 나선다",
+      "category": "상쇄·외부사업",
+      "summary": "이에 뜻있는 국가들이 그 공백을 메우기 위해 나서고 있다.싱가포르는 역내·국제 탄소 배출권 거래... 싱가포르의 탄소세 적용을 받는 배출 기업들이 배출량 일부를 상쇄 하기 위해 탄소크레딧을 사들이는데, 그 돈이...",
+      "source": "kor.theasian.asia",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://kor.theasian.asia/archives/428406",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "kor.theasian.asia"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
       "id": "1845607e0a06abbd",
       "publishedAt": "2026-12-31",
       "title": "장애인 복지와 탄소중립 연계…정원석 회장, UN피스코 SDGs 대상",
@@ -1637,6 +1661,30 @@
       ],
       "duplicateSources": [
         "businessplus.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "abe1d451e6bfddf8",
+      "publishedAt": "2026-12-31",
+      "title": "송전망 막혀 투자비도 못 건졌는데 조기폐지…민간 석탄발전 4사 “손실...",
+      "category": "제도",
+      "summary": "보전 재원으로는 배출권 유상할당 수입과 기후대응기금, 전력산업기반기금 등 기존 재원을 우선 활용해 전기요금 부담을 최소화해야 한다는 입장이다. ◇ 발전소 문 닫더라도 부지·전력망 활용…대체사업 우선권 요구...",
+      "source": "ekn.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ekn.kr/web/view.php?key=20261231020090221",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "유상할당"
+      ],
+      "duplicateSources": [
+        "ekn.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -1737,6 +1785,31 @@
       "searchProviders": [
         "NAVER API HUB"
       ],
+      "region": "국내"
+    },
+    {
+      "id": "4024d04b57528c3f",
+      "publishedAt": "2026-12-31",
+      "title": "기후위기가 바꾼 세계 경제질서…韓, 녹색대전환으로 탈탄소 전환 시험...",
+      "category": "제도",
+      "summary": "목표 달성을 위해 기업의 감축 노력을 유도하는 온실가스 배출권 거래제도 개편됐다. 올해부터 시행된 제4기 배출권 거래제의 적용 기간은 2026년부터 2030년까지다. 이 기간 전체 배출허용총량은 25억3730만톤으로...",
+      "source": "ekoreanews.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89933",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "ekoreanews.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
       "region": "국내"
     },
     {
@@ -3265,13 +3338,15 @@
       ],
       "duplicateSources": [
         "에너지플랫폼뉴스",
-        "e-platform.net"
+        "e-platform.net",
+        "투데이에너지",
+        "todayenergy.kr"
       ],
       "searchProviders": [
         "Google News RSS",
         "NAVER API HUB"
       ],
-      "duplicateCount": 2,
+      "duplicateCount": 4,
       "region": "국내"
     },
     {
@@ -4475,6 +4550,44 @@
         "Google News RSS"
       ],
       "duplicateCount": 2,
+      "region": "국내"
+    },
+    {
+      "id": "4c53bff05736312b",
+      "publishedAt": "2026-12-28",
+      "title": "온실가스 배출권 가격 급등락 막는다…내년부터 공급량 자동 조절",
+      "category": "시장안정",
+      "summary": "2026년 배출권( KAU26 ) 기준 발동가격은 t당 하단 2만원, 1단계 상단 4만5000원, 2단계 상단 6만원으로 설정했다. 발동가격은 매년 5%에 최근 3년 이동평균 물가상승률을 더한 만큼 인상된다. 제4차 계획기간(2026~2030년) 예비분...",
+      "source": "view.asiae.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://view.asiae.co.kr/article/2026122818291968236",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권",
+        "KAU26"
+      ],
+      "duplicateSources": [
+        "todayenergy.kr",
+        "nocutnews.co.kr",
+        "bizwork.co.kr",
+        "mt.co.kr",
+        "newsis.com",
+        "fnnews.com",
+        "etnews.com",
+        "energy-news.co.kr",
+        "ajunews.com",
+        "newspim.com",
+        "etoday.co.kr",
+        "dailian.co.kr",
+        "view.asiae.co.kr",
+        "metroseoul.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 14,
       "region": "국내"
     },
     {
@@ -7066,7 +7179,8 @@
       "searchProvider": "NAVER API HUB",
       "matchedKeywords": [
         "배출권",
-        "배출권거래제"
+        "배출권거래제",
+        "유상할당"
       ],
       "duplicateSources": [
         "ekn.kr"
@@ -328501,10 +328615,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2026-12-31T15:15:33+09:00",
-    "itemCount": 3710,
-    "archiveBefore": 3707,
-    "currentBefore": 3458,
+    "lastMergedAt": "2026-12-31T18:20:09+09:00",
+    "itemCount": 3714,
+    "archiveBefore": 3710,
+    "currentBefore": 3461,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
