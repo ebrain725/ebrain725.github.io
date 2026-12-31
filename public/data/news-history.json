@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-31T21:41:10+09:00",
+  "generatedAt": "2027-01-01T02:32:07+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3714,
+  "itemCount": 3715,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-31",
   "sourceCommitsScanned": 0,
@@ -84,6 +84,30 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "749e42d5444d1e86",
+      "publishedAt": "2026-12-31",
+      "title": "코스피 제친 탄소배출권…올해 122.5% 벌고 덜 흔들려",
+      "category": "제도",
+      "summary": "코스피 제친 탄소배출권…올해 122.5% 벌고 덜 흔들려 자본시장뉴스",
+      "source": "자본시장뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yRjExNjBDZWdUSHRmVGZVRy1IeEpvR0RINmdiM1dkN3ptTE9Vd01YcnU4WDhna2FGSGQ2dHBYYkhBaVF5RTZkck1hcmNfSklhZGtXWWZvNEZkbDFMV0lCRTRKczVXMFUz?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권",
+        "탄소배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "자본시장뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
       "region": "국내"
     },
     {
@@ -2800,6 +2824,7 @@
         "KAU26"
       ],
       "duplicateSources": [
+        "투데이에너지",
         "todayenergy.kr",
         "nocutnews.co.kr",
         "bizwork.co.kr",
@@ -2820,14 +2845,13 @@
         "metroseoul.co.kr",
         "에너지타임즈",
         "뉴스;트리",
-        "투데이에너지",
         "파이낸셜뉴스",
         "메트로신문",
         "hankyung.com"
       ],
       "searchProviders": [
-        "NAVER API HUB",
-        "Google News RSS"
+        "Google News RSS",
+        "NAVER API HUB"
       ],
       "duplicateCount": 24,
       "region": "국내"
