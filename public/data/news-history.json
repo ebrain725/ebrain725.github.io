@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-31T13:20:05+09:00",
+  "generatedAt": "2026-12-31T15:15:33+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3707,
+  "itemCount": 3710,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2026-12-31",
   "sourceCommitsScanned": 0,
@@ -79,6 +79,54 @@
       ],
       "duplicateSources": [
         "esgeconomy.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "ad1092d31deb6322",
+      "publishedAt": "2026-12-31",
+      "title": "에듀피디, 전나훈 교수의 온실가스관리기사 필기 온라인 강의 선보여",
+      "category": "제도",
+      "summary": "온실가스관리기사는 사업장의 온실가스 배출량을 산정해 보고하고, 온실가스 감축 활동과 배출권 거래를... 기후변화의 개념과 국내외 정책에서 시작해 배출원 분석, 배출량 산정과 검증, 감축 방법, 배출권 거래제...",
+      "source": "businessplus.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=122404",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "businessplus.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "bb069fc98542dad4",
+      "publishedAt": "2026-12-31",
+      "title": "새해부터는④…종이팩 분리배출 의무화·GMO 완전표시제",
+      "category": "유상경매",
+      "summary": "온실가스 배출권 시장에는 가격에 따라 공급량을 자동 조절하는 제도가 도입된다. 1월부터 배출권 경매 가격이 일정 수준 이상으로 오르면 정부가 비축 물량을 추가 공급하고, 반대로 가격이 일정 수준 아래로...",
+      "source": "newstree.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newstree.kr/article/view/ntr202612310015",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "온실가스 배출권"
+      ],
+      "duplicateSources": [
+        "newstree.kr"
       ],
       "searchProviders": [
         "NAVER API HUB"
@@ -303,6 +351,30 @@
       ],
       "duplicateCount": 1,
       "region": "국내"
+    },
+    {
+      "id": "5e0f662c15d2f697",
+      "publishedAt": "2026-12-31",
+      "title": "EU 탄소규제에…조선업, 선박 건조서 개조·AI 운항까지 탈탄소 경쟁",
+      "category": "제도",
+      "summary": "EU는 2024년 해운업에 배출권거래제 (ETS)를 도입한 이후 선사가 온실가스 배출량에 따라 제출해야 하는 배출권 비율을 단계적으로 높여왔다. 2024년 배출분의 40%, 지난해 배출분의 70%에 이어 올해 배출분부터는 규제 대상...",
+      "source": "4th.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "http://www.4th.kr/news/articleView.html?idxno=2125319",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "4th.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "해외"
     },
     {
       "id": "f11dcfff4659ec02",
