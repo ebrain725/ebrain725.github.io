@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2027-01-01T15:18:18+09:00",
+  "generatedAt": "2027-01-01T18:17:07+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3726,
+  "itemCount": 3728,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2027-01-01",
   "sourceCommitsScanned": 0,
@@ -81,6 +81,29 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "d89529d87da1d319",
+      "publishedAt": "2027-01-01",
+      "title": "박홍근 장관 \"민생 뒷전 안 돼…양극화 해소·민생 성과에 모든 역량\"",
+      "category": "제도",
+      "summary": "박홍근 기획예산처 장관이 28일 서울 종로구 한국무역보험공사에서 열린 제22차 배출권 할당위원회에서 발언하고 있다. 2026.12.28 [기획예산처 제공. 재판매 및 DB 금지] 사진=연합뉴스 박홍근 기획예산처 장관이 1일...",
+      "source": "cbci.co.kr",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640606",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "cbci.co.kr"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -3020,6 +3043,29 @@
       "region": "국내"
     },
     {
+      "id": "7b35a9197a61ec9f",
+      "publishedAt": "2026-12-28",
+      "title": "박홍근 장관, 제22차 배출권할당위원회",
+      "category": "제도",
+      "summary": "박홍근 장관, 제22차 배출권할당위원회 연합뉴스",
+      "source": "연합뉴스",
+      "sourceType": "news",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oSHgwcWNlQjdaMWVyWDlsaWJHRE9XMTBSOUdjT0FXOENWOXFjYnB6Mm5ONDVDd25pRl9BUUFzQlJJaFVqYU8xaTlBTjF4VWJ5VE9sOEVTX2tZSE3SAWBBVV95cUxPWDZPaVVacHJsMmJUU3VCV1JpZlVtSm9PR0w0LTI2V2g0a05mcFFIMXdxSnVQV0NPQ3NMWjZhLWJmSF9UaFBJaUxhUFBZeXl6RERXMEZVd0t1Vng2eVFfd0s?oc=5",
+      "searchProvider": "Google News RSS",
+      "matchedKeywords": [
+        "배출권"
+      ],
+      "section": "news",
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "연합뉴스"
+      ],
+      "searchProviders": [
+        "Google News RSS"
+      ],
+      "region": "국내"
+    },
+    {
       "id": "fc45a530dc0c120a",
       "publishedAt": "2026-12-28",
       "title": "박홍근 기획처 장관, 배출권 시장 안정화 방안 의결 주도",
@@ -3094,6 +3140,7 @@
         "mt.co.kr",
         "newsis.com",
         "ajunews.com",
+        "파이낸셜뉴스",
         "fnnews.com",
         "산경e뉴스",
         "newspim.com",
@@ -3103,10 +3150,9 @@
         "dailian.co.kr",
         "view.asiae.co.kr",
         "metroseoul.co.kr",
+        "메트로신문",
         "에너지타임즈",
         "뉴스;트리",
-        "파이낸셜뉴스",
-        "메트로신문",
         "hankyung.com"
       ],
       "searchProviders": [
