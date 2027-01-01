@@ -1,5 +1,5 @@
 {
-  "lastSync": "2027-01-01T13:23:16+09:00",
+  "lastSync": "2027-01-01T15:18:14+09:00",
   "keywords": [
     "배출권",
     "배출권거래제",
@@ -30,7 +30,7 @@
   "warning": "한국거래소 배출권 공지사항: 한국거래소 공지 목록을 해석하지 못했습니다. 1페이지: HTTP Error 403: Forbidden",
   "aiInsight": {
     "summary": "최근 공식자료에서 시장안정화 조치의 실제 발동 또는 공급물량 조정이 확인됩니다. 현물 수급에 직접 영향을 줄 수 있으므로 발동 시점, 조정물량과 시장 흡수 여부를 우선 점검해야 합니다.",
-    "generatedAt": "2027-01-01T13:23:16+09:00",
+    "generatedAt": "2027-01-01T15:18:14+09:00",
     "basisLatestDate": "2026-12-29",
     "basisCount": 10,
     "source": "fallback",
@@ -1686,6 +1686,29 @@
         "NAVER API HUB"
       ],
       "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "0e18ec59e59c5a7a",
+      "publishedAt": "2027-01-01",
+      "title": "Going green costs Korea's steelmakers. So does standing still.",
+      "category": "시장·가격",
+      "summary": "The price of Korea’s emissions permits, known as KAU26 , more than tripled from 10,400 won ($8) per ton on Jan. 2, 2026, the first trading day of that year, to 32,950 won on Thursday, according...",
+      "source": "koreajoongangdaily.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.koreajoongangdaily.com/business/going-green-costs-koreas-steelmakers-so-does-standing-still/13039609",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "KAU26"
+      ],
+      "duplicateCount": 1,
+      "duplicateSources": [
+        "koreajoongangdaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
       "region": "국내"
     },
     {
@@ -328877,10 +328900,10 @@
   },
   "newsRetention": {
     "policy": "append-only",
-    "lastMergedAt": "2027-01-01T13:23:20+09:00",
-    "itemCount": 3725,
-    "archiveBefore": 3724,
-    "currentBefore": 3472,
+    "lastMergedAt": "2027-01-01T15:18:18+09:00",
+    "itemCount": 3726,
+    "archiveBefore": 3725,
+    "currentBefore": 3473,
     "gitRecoveryEnabled": false
   },
   "policyEventTaxonomy": {
