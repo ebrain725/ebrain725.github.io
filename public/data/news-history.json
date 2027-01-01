@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2027-01-01T13:04:57+09:00",
+  "generatedAt": "2027-01-01T13:23:20+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3724,
+  "itemCount": 3725,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2027-01-01",
   "sourceCommitsScanned": 0,
@@ -122,6 +122,31 @@
       ],
       "duplicateSources": [
         "koreadaily.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "154cc1587d24f5c7",
+      "publishedAt": "2027-01-01",
+      "title": "[2027 전망] 불황 터널 길어진 철강…현지화·고부가 재편 '화두'",
+      "category": "시장·가격",
+      "summary": "국내에서도 탄소배출권 거래제 등 규제가 시행 중임에 따라 생산 활동 제약이 있을 것으로 예상된다\"고 설명했다. ◇저탄소 프리미엄 vs 가격 경쟁력…'K-스틸법' 보완 시급 국내 철강사들은 저탄소 설비 투자에 나서고...",
+      "source": "daily.hankooki.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440677",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제",
+        "탄소배출권"
+      ],
+      "duplicateSources": [
+        "daily.hankooki.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
