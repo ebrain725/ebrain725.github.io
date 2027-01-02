@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2027-01-02T08:15:34+09:00",
+  "generatedAt": "2027-01-02T10:16:24+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
-  "itemCount": 3732,
+  "itemCount": 3733,
   "earliestPublishedAt": "2026-08-06",
   "latestPublishedAt": "2027-01-02",
   "sourceCommitsScanned": 0,
@@ -53,6 +53,30 @@
       ],
       "duplicateSources": [
         "segye.com"
+      ],
+      "searchProviders": [
+        "NAVER API HUB"
+      ],
+      "duplicateCount": 1,
+      "region": "국내"
+    },
+    {
+      "id": "c2a384b70b988af6",
+      "publishedAt": "2027-01-02",
+      "title": "[기후·멸종 콕콕] \"김성환 기후부 장관, 직무유기!\"",
+      "category": "시장·가격",
+      "summary": "\"2030 NDC를 달성하기 위한 정책 수단 가운데 이행을 강제할 수 있는 수단은 배출권 거래제가 사실상 유일하다. 해당 제도의 틀 안에서 배출권 가격이 높아져서 기업들이 비용을 부담하고 감축 투자를 확대시키는 것이...",
+      "source": "newspenguin.com",
+      "sourceType": "news",
+      "section": "news",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22666",
+      "searchProvider": "NAVER API HUB",
+      "matchedKeywords": [
+        "배출권",
+        "배출권거래제"
+      ],
+      "duplicateSources": [
+        "newspenguin.com"
       ],
       "searchProviders": [
         "NAVER API HUB"
