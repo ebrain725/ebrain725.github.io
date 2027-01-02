@@ -8,7 +8,7 @@
     "trade_date": "2026-12-30",
     "source_type": "authorized_open_api",
     "source_url": "https://data-dbg.krx.co.kr/svc/apis/gen/ets_bydd_trd",
-    "workflow_run_id": "53085436886",
+    "workflow_run_id": "53243315838",
     "sha256": "e91be9dd799f20d74167e2b30a50d813e936eda7ea4ee9000e7fa64e0e9c7554",
     "symbol_count": 5
   },
@@ -29,13 +29,13 @@
     "full_quote_comparison": "unavailable"
   },
   "last_quote_attempt": {
-    "status": "no_matching_rows",
-    "requested_trade_date": "2027-01-02",
-    "observed_trade_date": null,
+    "status": "collected",
+    "requested_trade_date": "2027-01-01",
+    "observed_trade_date": "2026-12-30",
     "source_type": "authorized_open_api",
-    "detail": "HTTP_200_EMPTY_PRICE_LIST; site=HTTP_403",
-    "attempted_at": "2027-01-02T00:15:45+09:00",
-    "workflow_run_id": "53157187772"
+    "detail": null,
+    "attempted_at": "2027-01-02T12:49:14+09:00",
+    "workflow_run_id": "53243315838"
   },
-  "collected_at": "2027-01-02T00:15:46+09:00"
+  "collected_at": "2027-01-02T12:49:14+09:00"
 }
