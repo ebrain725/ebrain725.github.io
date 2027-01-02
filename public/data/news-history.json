@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2027-01-02T13:17:07+09:00",
+  "generatedAt": "2027-01-02T15:19:49+09:00",
   "retentionPolicy": "append-only",
   "source": "policies.json + persistent archive + Git history recovery",
   "itemCount": 3733,
@@ -3250,7 +3250,6 @@
         "KAU26"
       ],
       "duplicateSources": [
-        "투데이에너지",
         "todayenergy.kr",
         "nocutnews.co.kr",
         "bizwork.co.kr",
@@ -3272,12 +3271,13 @@
         "metroseoul.co.kr",
         "에너지타임즈",
         "뉴스;트리",
+        "투데이에너지",
         "메트로신문",
         "hankyung.com"
       ],
       "searchProviders": [
-        "Google News RSS",
-        "NAVER API HUB"
+        "NAVER API HUB",
+        "Google News RSS"
       ],
       "duplicateCount": 24,
       "region": "국내"
